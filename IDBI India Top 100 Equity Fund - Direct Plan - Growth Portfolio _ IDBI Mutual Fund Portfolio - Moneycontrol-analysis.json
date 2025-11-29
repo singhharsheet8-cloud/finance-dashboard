@@ -1,0 +1,972 @@
+{
+  "file": "IDBI India Top 100 Equity Fund - Direct Plan - Growth Portfolio _ IDBI Mutual Fund Portfolio - Moneycontrol.html",
+  "jsonData": [
+    {
+      "size": 666,
+      "keys": [
+        "@context",
+        "@type",
+        "name",
+        "description",
+        "keywords",
+        "speakable",
+        "url"
+      ],
+      "sample": "{\"@context\":\"https://schema.org/\",\"@type\":\"WebPage\",\"name\":\"IDBI India Top 100 Equity Fund - Direct Plan - Growth Portfolio | IDBI Mutual Fund Portfolio - Moneycontrol\",\"description\":\"Get detailed Portfolio analysis for IDBI India Top 100 Equity Fund. Check detailed stocks and debt portfolio holding, changes in portfolio, list of stocks bought/sold, risk analysis of debt holding, sector and market cap level analysis and more.\",\"keywords\":\"\",\"speakable\":{\"@type\":\"SpeakableSpecification\"},\"url\":\"h"
+    },
+    {
+      "size": 1101,
+      "keys": [
+        "@context",
+        "@type",
+        "itemListElement"
+      ],
+      "sample": "{\"@context\":\"http://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.moneycontrol.com/\",\"name\":\"Moneycontrol\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https://www.moneycontrol.com/mutualfundindia/\",\"name\":\"Mutual Funds\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/large-cap-fund.html\",\"name\":\"Large Cap Fund\"}},{\"@type\":\"ListItem\",\"position\":4,\"ite"
+    }
+  ],
+  "tables": [
+    {
+      "index": 0,
+      "rows": 1,
+      "headers": [],
+      "sampleRows": [
+        [
+          ""
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "rows": 5,
+      "headers": [
+        "Particulars",
+        "This Scheme",
+        "Category"
+      ],
+      "sampleRows": [
+        [
+          "No. of Stocks",
+          "50",
+          "50.42"
+        ],
+        [
+          "Top 5 Stock Weight",
+          "31.6%",
+          "31.05%"
+        ],
+        [
+          "Top 10 Stock Weight",
+          "47.68%",
+          "48.21%"
+        ],
+        [
+          "Top 3 Sector Weight",
+          "42.25%",
+          "35.76%"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "rows": 5,
+      "headers": [
+        "Particulars",
+        "This Scheme",
+        "Category"
+      ],
+      "sampleRows": [
+        [
+          "Average mcap (Cr)",
+          "197587.64",
+          "150206.02"
+        ],
+        [
+          "Holdings in large cap stocks",
+          "69.69%",
+          "60.46%"
+        ],
+        [
+          "Holdings in mid cap stocks",
+          "11.08%",
+          "8.2%"
+        ],
+        [
+          "Holdings in small cap stocks",
+          "2.29%",
+          "2.36%"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "rows": 11,
+      "headers": [
+        "Stock Invested in",
+        "Sector",
+        "Value(Mn)",
+        "% of Total Holdings",
+        "1M Change",
+        "1Y Highest Holding",
+        "1Y Lowest Holding",
+        "Quantity",
+        "1M Change in Qty"
+      ],
+      "sampleRows": [
+        [
+          "HDFC Bank Ltd.",
+          "Private sector bank",
+          "522.6",
+          "7.98%",
+          "0.22%",
+          "8.32% (Apr 2023)",
+          "7.25% (Sep 2022)",
+          "3.07 L",
+          "0.00"
+        ],
+        [
+          "ICICI Bank Ltd.",
+          "Private sector bank",
+          "476",
+          "7.27%",
+          "-0.31%",
+          "7.58% (May 2023)",
+          "6.94% (Jul 2022)",
+          "5.09 L",
+          "0.00"
+        ],
+        [
+          "Reliance Industries Ltd.",
+          "Refineries & marketing",
+          "422.8",
+          "6.46%",
+          "0.04%",
+          "7.04% (Nov 2022)",
+          "6.42% (Feb 2023)",
+          "1.66 L",
+          "0.00"
+        ],
+        [
+          "State Bank Of India",
+          "Public sector bank",
+          "324.8",
+          "4.96%",
+          "-0.20%",
+          "5.67% (Dec 2022)",
+          "4.83% (Aug 2022)",
+          "5.67 L",
+          "0.00"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "rows": 54,
+      "headers": [
+        "Stock Invested in",
+        "Sector",
+        "Sector Total",
+        "Value(Mn)",
+        "% of Total Holdings",
+        "1M Change",
+        "1Y Highest Holding",
+        "1Y Lowest Holding",
+        "Quantity",
+        "1M Change in Qty",
+        "M-Cap",
+        "GroupName"
+      ],
+      "sampleRows": [
+        [
+          "HDFC Bank Ltd.",
+          "Private sector bank",
+          "24.76",
+          "522.6",
+          "7.98%",
+          "0.22%",
+          "8.32% (Apr 2023)",
+          "7.25% (Sep 2022)",
+          "3.07 L",
+          "0.00",
+          "Other",
+          "13.82"
+        ],
+        [
+          "ICICI Bank Ltd.",
+          "Private sector bank",
+          "24.76",
+          "476",
+          "7.27%",
+          "-0.31%",
+          "7.58% (May 2023)",
+          "6.94% (Jul 2022)",
+          "5.09 L",
+          "0.00",
+          "Large Cap",
+          "69.69"
+        ],
+        [
+          "Reliance Industries Ltd.",
+          "Refineries & marketing",
+          "6.46",
+          "422.8",
+          "6.46%",
+          "0.04%",
+          "7.04% (Nov 2022)",
+          "6.42% (Feb 2023)",
+          "1.66 L",
+          "0.00",
+          "Large Cap",
+          "69.69"
+        ],
+        [
+          "State Bank Of India",
+          "Public sector bank",
+          "4.96",
+          "324.8",
+          "4.96%",
+          "-0.20%",
+          "5.67% (Dec 2022)",
+          "4.83% (Aug 2022)",
+          "5.67 L",
+          "0.00",
+          "Large Cap",
+          "69.69"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "rows": 2,
+      "headers": [
+        "Stock Invested in",
+        "Sector",
+        "Value(Mn)",
+        "% of Total Holdings",
+        "1M Change",
+        "1Y Highest Holding",
+        "1Y Lowest Holding",
+        "Quantity",
+        "1M Change in Qty"
+      ],
+      "sampleRows": [
+        [
+          "No new entrants in the portfolio in the last month."
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "rows": 4,
+      "headers": [
+        "Stock Invested in",
+        "Sector",
+        "Value(Mn)",
+        "% of Total Holdings",
+        "1M Change",
+        "1Y Highest Holding",
+        "1Y Lowest Holding",
+        "Quantity",
+        "1M Change in Qty"
+      ],
+      "sampleRows": [
+        [
+          "UPL Ltd.",
+          "Pesticides & agrochemicals",
+          "44.7",
+          "0.00%",
+          "-0.70%",
+          "0.82% (Jan 2023)",
+          "0% (Jul 2022)",
+          "0.00",
+          "-65250"
+        ],
+        [
+          "Adani Ports And Special Economic Zone Ltd.",
+          "Port & port services",
+          "53.7",
+          "0.00%",
+          "-0.84%",
+          "1% (Nov 2022)",
+          "0% (Jul 2022)",
+          "0.00",
+          "-72724"
+        ],
+        [
+          "Birlasoft Ltd.",
+          "Computers - software & consulting",
+          "1.4",
+          "0.00%",
+          "-0.02%",
+          "0.64% (Jul 2022)",
+          "0% (Jul 2022)",
+          "0.00",
+          "-4000"
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "rows": 17,
+      "headers": [
+        "Stock",
+        "Jun 2023",
+        "May 2023",
+        "Apr 2023",
+        "Mar 2023",
+        "Feb 2023",
+        "Jan 2023",
+        "Dec 2022",
+        "Nov 2022",
+        "Oct 2022",
+        "Sep 2022",
+        "Aug 2022",
+        "Jul 2022",
+        "Jun 2022"
+      ],
+      "sampleRows": [
+        [
+          "HDFC Bank Ltd.",
+          "7.98%",
+          "7.76%",
+          "8.32%",
+          "8.24%",
+          "8.19%",
+          "8.17%",
+          "8.15%",
+          "7.68%",
+          "7.26%",
+          "7.25%",
+          "7.32%",
+          "7.33%",
+          "7.62%"
+        ],
+        [
+          "ICICI Bank Ltd.",
+          "7.27%",
+          "7.58%",
+          "7.50%",
+          "7.44%",
+          "7.26%",
+          "7.02%",
+          "7.39%",
+          "7.54%",
+          "7.30%",
+          "7.29%",
+          "7.24%",
+          "6.94%",
+          "6.63%"
+        ],
+        [
+          "Reliance Industries Ltd.",
+          "6.46%",
+          "6.42%",
+          "6.44%",
+          "6.44%",
+          "6.42%",
+          "6.47%",
+          "6.88%",
+          "7.04%",
+          "6.67%",
+          "6.55%",
+          "7.01%",
+          "6.92%",
+          "6.87%"
+        ],
+        [
+          "State Bank Of India",
+          "4.96%",
+          "5.16%",
+          "5.26%",
+          "4.95%",
+          "4.94%",
+          "5.20%",
+          "5.67%",
+          "5.31%",
+          "5.13%",
+          "5.00%",
+          "4.83%",
+          "4.99%",
+          "4.86%"
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "rows": 3,
+      "headers": [
+        "Name",
+        "Type of Instrument",
+        "Weight (%)"
+      ],
+      "sampleRows": [
+        [
+          "TREPS",
+          "TREPS",
+          "2.88%"
+        ],
+        [
+          "Net Receivables",
+          "Net Receivables",
+          "0.24%"
+        ]
+      ]
+    }
+  ],
+  "metrics": {
+    "element_0": {
+      "tag": "CIRCLE",
+      "attrs": {
+        "data-name": "Ellipse 745 copy 2"
+      },
+      "text": ""
+    },
+    "element_1": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Shape 37 copy 2"
+      },
+      "text": ""
+    },
+    "element_2": {
+      "tag": "CIRCLE",
+      "attrs": {
+        "data-name": "Ellipse 745 copy 2"
+      },
+      "text": ""
+    },
+    "element_3": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Shape 37 copy 2"
+      },
+      "text": ""
+    },
+    "element_4": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Union 9"
+      },
+      "text": ""
+    },
+    "element_5": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_6": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_7": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_8": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_9": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_10": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_11": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_12": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_13": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_14": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_15": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_16": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_17": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_18": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_19": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_20": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_21": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_22": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_23": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_24": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_25": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_26": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_27": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_28": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_29": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_30": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_31": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_32": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_33": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_34": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_35": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_36": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_37": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_38": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_39": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_40": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_41": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_42": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_43": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_44": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_45": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_46": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_47": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_48": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_49": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_50": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_51": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Group 2"
+      },
+      "text": ""
+    },
+    "element_52": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 1"
+      },
+      "text": ""
+    },
+    "element_53": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 2"
+      },
+      "text": ""
+    },
+    "element_54": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Polygon 1"
+      },
+      "text": ""
+    },
+    "element_55": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 331"
+      },
+      "text": ""
+    },
+    "element_56": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 642"
+      },
+      "text": ""
+    },
+    "element_57": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 643"
+      },
+      "text": ""
+    },
+    "element_58": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 331"
+      },
+      "text": ""
+    },
+    "element_59": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 642"
+      },
+      "text": ""
+    },
+    "element_60": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 643"
+      },
+      "text": ""
+    },
+    "element_61": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 1532"
+      },
+      "text": ""
+    },
+    "element_62": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 1533"
+      },
+      "text": ""
+    },
+    "element_63": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 15"
+      },
+      "text": ""
+    },
+    "element_64": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 31"
+      },
+      "text": ""
+    },
+    "element_65": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Campaign Advertising"
+      },
+      "text": ""
+    },
+    "element_66": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1884"
+      },
+      "text": ""
+    },
+    "element_67": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1886"
+      },
+      "text": ""
+    },
+    "element_68": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1885"
+      },
+      "text": ""
+    },
+    "element_69": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 410"
+      },
+      "text": ""
+    },
+    "element_70": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3591"
+      },
+      "text": ""
+    },
+    "element_71": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1887"
+      },
+      "text": ""
+    },
+    "element_72": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3592"
+      },
+      "text": ""
+    },
+    "element_73": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3594"
+      },
+      "text": ""
+    },
+    "element_74": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3593"
+      },
+      "text": ""
+    },
+    "element_75": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3595"
+      },
+      "text": ""
+    },
+    "element_76": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3597"
+      },
+      "text": ""
+    },
+    "element_77": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3486"
+      },
+      "text": ""
+    }
+  },
+  "selectors": {
+    "NAV": {
+      "selector": "[class*=\"nav\"]",
+      "count": 106,
+      "sample": "English\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tHindi\n\t\t\t\t\t\t\t\tGujarati\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t",
+      "parent": "DIV",
+      "siblings": 7
+    }
+  }
+}

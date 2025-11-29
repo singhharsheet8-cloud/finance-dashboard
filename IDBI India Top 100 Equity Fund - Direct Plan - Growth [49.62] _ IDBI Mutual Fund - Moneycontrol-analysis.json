@@ -1,0 +1,816 @@
+{
+  "file": "IDBI India Top 100 Equity Fund - Direct Plan - Growth [49.62] _ IDBI Mutual Fund - Moneycontrol.html",
+  "jsonData": [
+    {
+      "size": 647,
+      "keys": [
+        "@context",
+        "@type",
+        "name",
+        "description",
+        "keywords",
+        "speakable",
+        "url"
+      ],
+      "sample": "{\"@context\":\"https://schema.org/\",\"@type\":\"WebPage\",\"name\":\"IDBI India Top 100 Equity Fund - Direct Plan - Growth [49.62]  | IDBI Mutual Fund - Moneycontrol\",\"description\":\"Get latest NAV, Returns, SIP Returns, Performance, Ranks, Dividends, Portfolio, CRISIL Rank, Expert Recommendations, and Comparison with gold, stock,ULIP etc. Calculate SIP, VIP Returns. Now invest in IDBI India Top 100 Equity Fund at Moneycontrol.com.\",\"keywords\":\"\",\"speakable\":{\"@type\":\"SpeakableSpecification\"},\"url\":\"https"
+    },
+    {
+      "size": 1101,
+      "keys": [
+        "@context",
+        "@type",
+        "itemListElement"
+      ],
+      "sample": "{\"@context\":\"http://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.moneycontrol.com/\",\"name\":\"Moneycontrol\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https://www.moneycontrol.com/mutualfundindia/\",\"name\":\"Mutual Funds\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/large-cap-fund.html\",\"name\":\"Large Cap Fund\"}},{\"@type\":\"ListItem\",\"position\":4,\"ite"
+    },
+    {
+      "size": 104,
+      "keys": [
+        "@context",
+        "@type",
+        "about"
+      ],
+      "sample": "{\"@context\":\"http://schema.org\",\"@type\":\"Table\",\"about\":\"Fund Size & Expense Ratios\"}"
+    }
+  ],
+  "tables": [
+    {
+      "index": 0,
+      "rows": 1,
+      "headers": [],
+      "sampleRows": [
+        [
+          ""
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "rows": 12,
+      "headers": [
+        "Period Invested for",
+        "₹10000 Invested on",
+        "Latest Value",
+        "Absolute Returns",
+        "Annualised Returns",
+        "Rank within Category"
+      ],
+      "sampleRows": [
+        [
+          "1 Week",
+          "21-Jul-23",
+          "10006.00",
+          "0.06%",
+          "-",
+          "19/31"
+        ],
+        [
+          "1 Month",
+          "28-Jun-23",
+          "10311.70",
+          "3.12%",
+          "-",
+          "26/31"
+        ],
+        [
+          "3 Month",
+          "28-Apr-23",
+          "10953.60",
+          "9.54%",
+          "-",
+          "26/31"
+        ],
+        [
+          "6 Month",
+          "27-Jan-23",
+          "11313.30",
+          "13.13%",
+          "-",
+          "21/31"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "rows": 6,
+      "headers": [
+        "Period Invested for",
+        "₹1000 SIP Started on",
+        "Investments",
+        "Latest Value",
+        "Absolute Returns",
+        "Annualised Returns"
+      ],
+      "sampleRows": [
+        [
+          "1 Year",
+          "28-Jul-22",
+          "12000",
+          "13360.08",
+          "11.33 %",
+          "21.69 %"
+        ],
+        [
+          "2 Year",
+          "28-Jul-21",
+          "24000",
+          "27506.29",
+          "14.61 %",
+          "13.73 %"
+        ],
+        [
+          "3 Year",
+          "28-Jul-20",
+          "36000",
+          "46360.22",
+          "28.78 %",
+          "17.15 %"
+        ],
+        [
+          "5 Year",
+          "27-Jul-18",
+          "60000",
+          "94116.38",
+          "56.86 %",
+          "18.06 %"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "rows": 11,
+      "headers": [
+        "Scheme Name",
+        "Crisil Rank",
+        "Asset Size (Cr)",
+        "1M",
+        "3M",
+        "6M",
+        "1Y",
+        "3Y"
+      ],
+      "sampleRows": [
+        [
+          "Motilal Oswal Large Cap Fund - Direct Plan - Growth",
+          "NA",
+          "2942.26",
+          "0.69",
+          "5.83",
+          "7.16",
+          "14.13",
+          "0.00"
+        ],
+        [
+          "ICICI Prudential Large Cap Fund - Direct Plan - Growth",
+          "5",
+          "75863.08",
+          "1.65",
+          "6.47",
+          "7.33",
+          "11.24",
+          "18.49"
+        ],
+        [
+          "Mirae Asset Large Cap Fund - Direct Plan - Growth",
+          "3",
+          "41087.55",
+          "1.32",
+          "6.27",
+          "7.30",
+          "10.18",
+          "13.96"
+        ],
+        [
+          "PGIM India Large Cap Fund - Direct Plan - Growth",
+          "3",
+          "608.98",
+          "0.83",
+          "5.53",
+          "6.81",
+          "10.05",
+          "13.22"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "rows": 11,
+      "headers": [
+        "Scheme Name",
+        "Crisil Rank",
+        "Asset Size (Cr)",
+        "1M",
+        "3M",
+        "6M",
+        "1Y",
+        "3Y"
+      ],
+      "sampleRows": [
+        [
+          "LIC MF Liquid Fund - Direct Plan - Growth",
+          "2",
+          "11814.50",
+          "0.50",
+          "1.47",
+          "2.98",
+          "6.66",
+          "7.05"
+        ],
+        [
+          "LIC MF Money Market Fund - Direct Plan - Growth",
+          "NA",
+          "3436.22",
+          "0.54",
+          "1.58",
+          "3.33",
+          "7.17",
+          "6.79"
+        ],
+        [
+          "LIC MF Large & Mid Cap Fund - Direct Plan - Growth",
+          "3",
+          "3151.53",
+          "0.01",
+          "4.80",
+          "3.17",
+          "2.55",
+          "17.98"
+        ],
+        [
+          "LIC MF Banking & PSU Fund - Direct Plan - Growth",
+          "4",
+          "1884.15",
+          "0.58",
+          "1.95",
+          "2.47",
+          "8.63",
+          "7.94"
+        ]
+      ]
+    }
+  ],
+  "metrics": {
+    "element_0": {
+      "tag": "CIRCLE",
+      "attrs": {
+        "data-name": "Ellipse 745 copy 2"
+      },
+      "text": ""
+    },
+    "element_1": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Shape 37 copy 2"
+      },
+      "text": ""
+    },
+    "element_2": {
+      "tag": "CIRCLE",
+      "attrs": {
+        "data-name": "Ellipse 745 copy 2"
+      },
+      "text": ""
+    },
+    "element_3": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Shape 37 copy 2"
+      },
+      "text": ""
+    },
+    "element_4": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Union 9"
+      },
+      "text": ""
+    },
+    "element_5": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_6": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_7": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_8": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_9": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_10": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_11": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_12": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_13": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_14": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_15": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_16": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_17": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_18": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_19": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_20": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_21": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_22": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_23": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_24": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_25": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_26": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_27": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_28": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_29": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_30": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_31": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_32": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_33": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_34": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_35": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_36": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_37": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_38": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_39": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_40": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_41": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_42": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_43": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_44": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_45": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_46": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_47": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_48": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_49": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_50": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_51": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Group 2"
+      },
+      "text": ""
+    },
+    "element_52": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 1"
+      },
+      "text": ""
+    },
+    "element_53": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 2"
+      },
+      "text": ""
+    },
+    "element_54": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Polygon 1"
+      },
+      "text": ""
+    },
+    "element_55": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 331"
+      },
+      "text": ""
+    },
+    "element_56": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 642"
+      },
+      "text": ""
+    },
+    "element_57": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 643"
+      },
+      "text": ""
+    },
+    "element_58": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 331"
+      },
+      "text": ""
+    },
+    "element_59": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 642"
+      },
+      "text": ""
+    },
+    "element_60": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 643"
+      },
+      "text": ""
+    },
+    "element_61": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 1532"
+      },
+      "text": ""
+    },
+    "element_62": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 1533"
+      },
+      "text": ""
+    },
+    "element_63": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 15"
+      },
+      "text": ""
+    },
+    "element_64": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 31"
+      },
+      "text": ""
+    },
+    "element_65": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Campaign Advertising"
+      },
+      "text": ""
+    },
+    "element_66": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1884"
+      },
+      "text": ""
+    },
+    "element_67": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1886"
+      },
+      "text": ""
+    },
+    "element_68": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1885"
+      },
+      "text": ""
+    },
+    "element_69": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 410"
+      },
+      "text": ""
+    },
+    "element_70": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3591"
+      },
+      "text": ""
+    },
+    "element_71": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1887"
+      },
+      "text": ""
+    },
+    "element_72": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3592"
+      },
+      "text": ""
+    },
+    "element_73": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3594"
+      },
+      "text": ""
+    },
+    "element_74": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3593"
+      },
+      "text": ""
+    },
+    "element_75": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3595"
+      },
+      "text": ""
+    },
+    "element_76": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3597"
+      },
+      "text": ""
+    },
+    "element_77": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3486"
+      },
+      "text": ""
+    }
+  },
+  "selectors": {
+    "NAV": {
+      "selector": "[class*=\"nav\"]",
+      "count": 47,
+      "sample": "English\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tHindi\n\t\t\t\t\t\t\t\tGujarati\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t",
+      "parent": "DIV",
+      "siblings": 7
+    },
+    "Returns": {
+      "selector": "[class*=\"return\"]",
+      "count": 29,
+      "sample": "3.12%",
+      "parent": "DIV",
+      "siblings": 7
+    }
+  }
+}

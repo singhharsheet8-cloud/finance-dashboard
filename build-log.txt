@@ -1,0 +1,163 @@
+🚀 Starting comprehensive fund mapping build...
+
+This will:
+  1. Extract fund links from all PDFs
+  2. Scrape all performance tracker pages
+  3. Build a complete mapping
+  4. Save to data/fund-mapping.json
+
+[2025-11-29T11:12:25.196Z] [INFO] Building comprehensive fund mapping...
+
+[2025-11-29T11:12:25.198Z] [INFO] Step 1: Extracting fund links from PDFs...
+[2025-11-29T11:12:25.198Z] [INFO] Found 11 PDF files to process
+[2025-11-29T11:12:25.199Z] [INFO] Extracting fund links from PDF: Canara Robeco Large Cap Fund - Direct Plan - Growth [75.82] _ Canara Robeco Mutual Fund - Moneycontrol.pdf
+[2025-11-29T11:12:25.530Z] [INFO]   ✓ Extracted 3 funds from PDF
+[2025-11-29T11:12:25.530Z] [INFO] Extracting fund links from PDF: Historic Returns - dividend yield fund,dividend yield fund Performance Tracker_ Mutual funds with highest returns - Moneycontrol.com.pdf
+[2025-11-29T11:12:25.701Z] [INFO]   ✓ Extracted 19 funds from PDF
+[2025-11-29T11:12:25.701Z] [INFO] Extracting fund links from PDF: Historic Returns - elss,elss fund Performance Tracker_ Mutual funds with highest returns - Moneycontrol.com.pdf
+[2025-11-29T11:12:25.995Z] [INFO]   ✓ Extracted 97 funds from PDF
+[2025-11-29T11:12:25.995Z] [INFO] Extracting fund links from PDF: Historic Returns - flexi cap fund,flexi cap fund Performance Tracker_ Mutual funds with highest returns - Moneycontrol.com.pdf
+[2025-11-29T11:12:26.192Z] [INFO]   ✓ Extracted 82 funds from PDF
+[2025-11-29T11:12:26.192Z] [INFO] Extracting fund links from PDF: Historic Returns - large & mid cap fund,large and mid cap fund Performance Tracker_ Mutual funds with highest returns - Moneycontrol.com.pdf
+[2025-11-29T11:12:26.533Z] [INFO]   ✓ Extracted 61 funds from PDF
+[2025-11-29T11:12:26.533Z] [INFO] Extracting fund links from PDF: Historic Returns - large cap fund,large cap fund Performance Tracker_ Mutual funds with highest returns - Moneycontrol.com.pdf
+[2025-11-29T11:12:26.762Z] [INFO]   ✓ Extracted 33 funds from PDF
+[2025-11-29T11:12:26.762Z] [INFO] Extracting fund links from PDF: Historic Returns - mid cap fund,mid cap fund Performance Tracker_ Mutual funds with highest returns - Moneycontrol.com.pdf
+[2025-11-29T11:12:27.034Z] [INFO]   ✓ Extracted 62 funds from PDF
+[2025-11-29T11:12:27.034Z] [INFO] Extracting fund links from PDF: Historic Returns - sectoral_thematic,sectoralthematic fund Performance Tracker_ Mutual funds with highest returns - Moneycontrol.com.pdf
+[2025-11-29T11:12:27.625Z] [INFO]   ✓ Extracted 397 funds from PDF
+[2025-11-29T11:12:27.625Z] [INFO] Extracting fund links from PDF: Historic Returns - small cap fund,small cap fund Performance Tracker_ Mutual funds with highest returns - Moneycontrol.com.pdf
+[2025-11-29T11:12:27.834Z] [INFO]   ✓ Extracted 64 funds from PDF
+[2025-11-29T11:12:27.834Z] [INFO] Extracting fund links from PDF: Historic Returns - value fund,value fund Performance Tracker_ Mutual funds with highest returns - Moneycontrol.com.pdf
+[2025-11-29T11:12:28.007Z] [INFO]   ✓ Extracted 42 funds from PDF
+[2025-11-29T11:12:28.007Z] [INFO] Extracting fund links from PDF: moneycontrol.com_mutual-funds_performance-tracker_returns_multi-cap-fund.html.pdf
+[2025-11-29T11:12:28.179Z] [INFO]   ✓ Extracted 134 funds from PDF
+[2025-11-29T11:12:28.179Z] [INFO] 
+Extracted 993 unique funds from PDFs
+[2025-11-29T11:12:28.179Z] [INFO]   ✓ Extracted 993 funds from PDFs
+[2025-11-29T11:12:28.180Z] [INFO] 
+Step 2: Scraping performance tracker pages...
+[2025-11-29T11:12:28.180Z] [INFO] Total categories to scrape: 24
+[2025-11-29T11:12:28.180Z] [INFO] [1/24] Scraping category: large-cap-fund
+[2025-11-29T11:12:28.180Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/large-cap-fund.html
+[2025-11-29T11:12:29.340Z] [INFO] Extracted 67 funds from large-cap-fund performance tracker
+[2025-11-29T11:12:29.340Z] [INFO]   ✓ Found 67 funds in large-cap-fund
+[2025-11-29T11:12:31.342Z] [INFO] [2/24] Scraping category: mid-cap-fund
+[2025-11-29T11:12:31.343Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/mid-cap-fund.html
+[2025-11-29T11:12:31.609Z] [INFO] Extracted 62 funds from mid-cap-fund performance tracker
+[2025-11-29T11:12:31.610Z] [INFO]   ✓ Found 62 funds in mid-cap-fund
+[2025-11-29T11:12:33.611Z] [INFO] [3/24] Scraping category: small-cap-fund
+[2025-11-29T11:12:33.611Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/small-cap-fund.html
+[2025-11-29T11:12:34.688Z] [INFO] Extracted 64 funds from small-cap-fund performance tracker
+[2025-11-29T11:12:34.688Z] [INFO]   ✓ Found 64 funds in small-cap-fund
+[2025-11-29T11:12:36.690Z] [INFO] [4/24] Scraping category: large-and-mid-cap-fund
+[2025-11-29T11:12:36.690Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/large-and-mid-cap-fund.html
+[2025-11-29T11:12:37.667Z] [INFO] Extracted 66 funds from large-and-mid-cap-fund performance tracker
+[2025-11-29T11:12:37.667Z] [INFO]   ✓ Found 66 funds in large-and-mid-cap-fund
+[2025-11-29T11:12:39.669Z] [INFO] [5/24] Scraping category: multi-cap-fund
+[2025-11-29T11:12:39.669Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/multi-cap-fund.html
+[2025-11-29T11:12:39.987Z] [INFO] Extracted 72 funds from multi-cap-fund performance tracker
+[2025-11-29T11:12:39.987Z] [INFO]   ✓ Found 72 funds in multi-cap-fund
+[2025-11-29T11:12:41.987Z] [INFO] [6/24] Scraping category: flexi-cap-fund
+[2025-11-29T11:12:41.988Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/flexi-cap-fund.html
+[2025-11-29T11:12:42.288Z] [INFO] Extracted 85 funds from flexi-cap-fund performance tracker
+[2025-11-29T11:12:42.288Z] [INFO]   ✓ Found 85 funds in flexi-cap-fund
+[2025-11-29T11:12:44.288Z] [INFO] [7/24] Scraping category: sectoral-thematic
+[2025-11-29T11:12:44.288Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/sectoral-thematic.html
+[2025-11-29T11:12:45.557Z] [WARN] No funds found in table structure, trying alternative parsing for sectoral-thematic
+[2025-11-29T11:12:45.559Z] [INFO] Extracted 0 funds from sectoral-thematic performance tracker
+[2025-11-29T11:12:45.559Z] [INFO]   ✓ Found 0 funds in sectoral-thematic
+[2025-11-29T11:12:47.560Z] [INFO] [8/24] Scraping category: elss
+[2025-11-29T11:12:47.560Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/elss.html
+[2025-11-29T11:12:48.343Z] [INFO] Extracted 109 funds from elss performance tracker
+[2025-11-29T11:12:48.343Z] [INFO]   ✓ Found 109 funds in elss
+[2025-11-29T11:12:50.345Z] [INFO] [9/24] Scraping category: value-fund
+[2025-11-29T11:12:50.345Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/value-fund.html
+[2025-11-29T11:12:51.140Z] [INFO] Extracted 42 funds from value-fund performance tracker
+[2025-11-29T11:12:51.140Z] [INFO]   ✓ Found 42 funds in value-fund
+[2025-11-29T11:12:53.141Z] [INFO] [10/24] Scraping category: dividend-yield-fund
+[2025-11-29T11:12:53.141Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/dividend-yield-fund.html
+[2025-11-29T11:12:53.503Z] [INFO] Extracted 20 funds from dividend-yield-fund performance tracker
+[2025-11-29T11:12:53.503Z] [INFO]   ✓ Found 20 funds in dividend-yield-fund
+[2025-11-29T11:12:55.506Z] [INFO] [11/24] Scraping category: balanced-hybrid
+[2025-11-29T11:12:55.506Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/balanced-hybrid.html
+[2025-11-29T11:12:56.866Z] [WARN] No funds found in table structure, trying alternative parsing for balanced-hybrid
+[2025-11-29T11:12:56.867Z] [INFO] Extracted 0 funds from balanced-hybrid performance tracker
+[2025-11-29T11:12:56.867Z] [INFO]   ✓ Found 0 funds in balanced-hybrid
+[2025-11-29T11:12:58.869Z] [INFO] [12/24] Scraping category: aggressive-hybrid
+[2025-11-29T11:12:58.869Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/aggressive-hybrid.html
+[2025-11-29T11:13:00.248Z] [WARN] No funds found in table structure, trying alternative parsing for aggressive-hybrid
+[2025-11-29T11:13:00.250Z] [INFO] Extracted 0 funds from aggressive-hybrid performance tracker
+[2025-11-29T11:13:00.250Z] [INFO]   ✓ Found 0 funds in aggressive-hybrid
+[2025-11-29T11:13:02.252Z] [INFO] [13/24] Scraping category: conservative-hybrid
+[2025-11-29T11:13:02.252Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/conservative-hybrid.html
+[2025-11-29T11:13:03.520Z] [WARN] No funds found in table structure, trying alternative parsing for conservative-hybrid
+[2025-11-29T11:13:03.521Z] [INFO] Extracted 0 funds from conservative-hybrid performance tracker
+[2025-11-29T11:13:03.521Z] [INFO]   ✓ Found 0 funds in conservative-hybrid
+[2025-11-29T11:13:05.523Z] [INFO] [14/24] Scraping category: debt-fund
+[2025-11-29T11:13:05.523Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/debt-fund.html
+[2025-11-29T11:13:06.724Z] [WARN] No funds found in table structure, trying alternative parsing for debt-fund
+[2025-11-29T11:13:06.727Z] [INFO] Extracted 0 funds from debt-fund performance tracker
+[2025-11-29T11:13:06.727Z] [INFO]   ✓ Found 0 funds in debt-fund
+[2025-11-29T11:13:08.727Z] [INFO] [15/24] Scraping category: liquid-fund
+[2025-11-29T11:13:08.727Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/liquid-fund.html
+[2025-11-29T11:13:09.259Z] [INFO] Extracted 77 funds from liquid-fund performance tracker
+[2025-11-29T11:13:09.260Z] [INFO]   ✓ Found 77 funds in liquid-fund
+[2025-11-29T11:13:11.261Z] [INFO] [16/24] Scraping category: ultra-short-duration
+[2025-11-29T11:13:11.261Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/ultra-short-duration.html
+[2025-11-29T11:13:12.525Z] [WARN] No funds found in table structure, trying alternative parsing for ultra-short-duration
+[2025-11-29T11:13:12.526Z] [INFO] Extracted 0 funds from ultra-short-duration performance tracker
+[2025-11-29T11:13:12.527Z] [INFO]   ✓ Found 0 funds in ultra-short-duration
+[2025-11-29T11:13:14.527Z] [INFO] [17/24] Scraping category: short-duration
+[2025-11-29T11:13:14.527Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/short-duration.html
+[2025-11-29T11:13:15.796Z] [WARN] No funds found in table structure, trying alternative parsing for short-duration
+[2025-11-29T11:13:15.797Z] [INFO] Extracted 0 funds from short-duration performance tracker
+[2025-11-29T11:13:15.797Z] [INFO]   ✓ Found 0 funds in short-duration
+[2025-11-29T11:13:17.799Z] [INFO] [18/24] Scraping category: medium-duration
+[2025-11-29T11:13:17.799Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/medium-duration.html
+[2025-11-29T11:13:18.946Z] [WARN] No funds found in table structure, trying alternative parsing for medium-duration
+[2025-11-29T11:13:18.947Z] [INFO] Extracted 0 funds from medium-duration performance tracker
+[2025-11-29T11:13:18.947Z] [INFO]   ✓ Found 0 funds in medium-duration
+[2025-11-29T11:13:20.950Z] [INFO] [19/24] Scraping category: long-duration
+[2025-11-29T11:13:20.950Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/long-duration.html
+[2025-11-29T11:13:22.215Z] [WARN] No funds found in table structure, trying alternative parsing for long-duration
+[2025-11-29T11:13:22.217Z] [INFO] Extracted 0 funds from long-duration performance tracker
+[2025-11-29T11:13:22.217Z] [INFO]   ✓ Found 0 funds in long-duration
+[2025-11-29T11:13:24.217Z] [INFO] [20/24] Scraping category: gilt-fund
+[2025-11-29T11:13:24.217Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/gilt-fund.html
+[2025-11-29T11:13:25.158Z] [INFO] Extracted 51 funds from gilt-fund performance tracker
+[2025-11-29T11:13:25.158Z] [INFO]   ✓ Found 51 funds in gilt-fund
+[2025-11-29T11:13:27.159Z] [INFO] [21/24] Scraping category: corporate-bond-fund
+[2025-11-29T11:13:27.160Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/corporate-bond-fund.html
+[2025-11-29T11:13:28.088Z] [INFO] Extracted 41 funds from corporate-bond-fund performance tracker
+[2025-11-29T11:13:28.088Z] [INFO]   ✓ Found 41 funds in corporate-bond-fund
+[2025-11-29T11:13:30.089Z] [INFO] [22/24] Scraping category: credit-risk-fund
+[2025-11-29T11:13:30.089Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/credit-risk-fund.html
+[2025-11-29T11:13:31.099Z] [INFO] Extracted 30 funds from credit-risk-fund performance tracker
+[2025-11-29T11:13:31.099Z] [INFO]   ✓ Found 30 funds in credit-risk-fund
+[2025-11-29T11:13:33.100Z] [INFO] [23/24] Scraping category: dynamic-bond-fund
+[2025-11-29T11:13:33.100Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/dynamic-bond-fund.html
+[2025-11-29T11:13:34.068Z] [INFO] Extracted 44 funds from dynamic-bond-fund performance tracker
+[2025-11-29T11:13:34.068Z] [INFO]   ✓ Found 44 funds in dynamic-bond-fund
+[2025-11-29T11:13:36.070Z] [INFO] [24/24] Scraping category: overnight-fund
+[2025-11-29T11:13:36.070Z] [INFO] Scraping performance tracker: https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/overnight-fund.html
+[2025-11-29T11:13:36.319Z] [INFO] Extracted 70 funds from overnight-fund performance tracker
+[2025-11-29T11:13:36.319Z] [INFO]   ✓ Found 70 funds in overnight-fund
+[2025-11-29T11:13:36.319Z] [INFO] 
+=== Mapping Build Complete ===
+[2025-11-29T11:13:36.319Z] [INFO] Total categories scraped: 24/24
+[2025-11-29T11:13:36.319Z] [INFO] Total unique funds found: 1361
+[2025-11-29T11:13:36.319Z] [INFO] Total fund entries (including duplicates): 1893
+[2025-11-29T11:13:36.352Z] [INFO] 
+Fund mapping saved to: /Users/harsheet.singh/finance dashboard/data/fund-mapping.json
+[2025-11-29T11:13:36.352Z] [INFO] All funds list saved to: /Users/harsheet.singh/finance dashboard/data/all-funds.json
+
+✅ Successfully built fund mapping!
+   Total unique funds: 1361
+   Time taken: 71.16s
+
+📁 Files saved:
+   - data/fund-mapping.json (unique funds)
+   - data/all-funds.json (all entries)
+
+🎉 Done! The mapping is now ready to use.

@@ -1,0 +1,2558 @@
+{
+  "ETL03": {
+    "symbol": "ETL03",
+    "companyName": "Excelsoft Techn",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/it-servicesconsulting/excelsofttechnologies/ETL03",
+    "sector": "it servicesconsulting"
+  },
+  "TCAIL": {
+    "symbol": "TCAIL",
+    "companyName": "Tenneco Clean",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/auto-ancillaries-engine-parts/tennecocleanairindia/TCAIL",
+    "sector": "auto ancillaries engine parts"
+  },
+  "BGV01": {
+    "symbol": "BGV01",
+    "companyName": "Billionbrains G",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/finance-stock-broking/billionbrainsgarageventures/BGV01",
+    "sector": "finance stock broking"
+  },
+  "RI": {
+    "symbol": "RI",
+    "companyName": "Reliance",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/refineries/relianceindustries/RI",
+    "sector": "refineries"
+  },
+  "IC8": {
+    "symbol": "IC8",
+    "companyName": "Vodafone Idea",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunication-service-provider/vodafoneidea/IC8",
+    "sector": "telecommunication service provider"
+  },
+  "IIFLW54277": {
+    "symbol": "IIFLW54277",
+    "companyName": "360 ONE WAM",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/360onewam/360onewam/IIFLW54277",
+    "sector": "360onewam"
+  },
+  "MI42": {
+    "symbol": "MI42",
+    "companyName": "3M India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/diversified/3mindia/MI42",
+    "sector": "diversified"
+  },
+  "AI45": {
+    "symbol": "AI45",
+    "companyName": "Aarti Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/aartiindustries/AI45",
+    "sector": "chemicals"
+  },
+  "AF17": {
+    "symbol": "AF17",
+    "companyName": "AAVAS Financier",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financegeneral/aavasfinanciers/AF17",
+    "sector": "financegeneral"
+  },
+  "ABC9": {
+    "symbol": "ABC9",
+    "companyName": "AB Capital",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeinvestments/adityabirlacapital/ABC9",
+    "sector": "financeinvestments"
+  },
+  "ABB": {
+    "symbol": "ABB",
+    "companyName": "ABB India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/infrastructuregeneral/abbindia/ABB",
+    "sector": "infrastructuregeneral"
+  },
+  "AI51": {
+    "symbol": "AI51",
+    "companyName": "Abbott India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/abbottindia/AI51",
+    "sector": "pharmaceuticals"
+  },
+  "ACC06": {
+    "symbol": "ACC06",
+    "companyName": "ACC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/acc/ACC06",
+    "sector": "cementmajor"
+  },
+  "ACE3": {
+    "symbol": "ACE3",
+    "companyName": "Action Const",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engineeringheavy/actionconstructionequipment/ACE3",
+    "sector": "engineeringheavy"
+  },
+  "AT22": {
+    "symbol": "AT22",
+    "companyName": "Adani Energy",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powertransmissionequipment/adanienergysolutions/AT22",
+    "sector": "powertransmissionequipment"
+  },
+  "AE13": {
+    "symbol": "AE13",
+    "companyName": "Adani Enterpris",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/trading/adanienterprises/AE13",
+    "sector": "trading"
+  },
+  "MPS": {
+    "symbol": "MPS",
+    "companyName": "Adani Ports",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/infrastructuregeneral/adaniportsspecialeconomiczone/MPS",
+    "sector": "infrastructuregeneral"
+  },
+  "AP11": {
+    "symbol": "AP11",
+    "companyName": "Adani Power",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/adanipower/AP11",
+    "sector": "powergenerationdistribution"
+  },
+  "ADG01": {
+    "symbol": "ADG01",
+    "companyName": "Adani Total Gas",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/adanitotalgas/adanitotalgas/ADG01",
+    "sector": "adanitotalgas"
+  },
+  "PFR": {
+    "symbol": "PFR",
+    "companyName": "Aditya Birla F",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/retail/adityabirlafashionretail/PFR",
+    "sector": "retail"
+  },
+  "CTI": {
+    "symbol": "CTI",
+    "companyName": "Aditya Birla Re",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/adityabirlare/adityabirlarealestate/CTI",
+    "sector": "adityabirlare"
+  },
+  "AL9": {
+    "symbol": "AL9",
+    "companyName": "Aegis Logistics",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/transportlogistics/aegislogistics/AL9",
+    "sector": "transportlogistics"
+  },
+  "AI84": {
+    "symbol": "AI84",
+    "companyName": "Aether Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/specialitychemicals/aetherindustries/AI84",
+    "sector": "specialitychemicals"
+  },
+  "AIE01": {
+    "symbol": "AIE01",
+    "companyName": "AIA Engineering",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/castingsforgings/aiaengineering/AIE01",
+    "sector": "castingsforgings"
+  },
+  "AP22": {
+    "symbol": "AP22",
+    "companyName": "Ajanta Pharma",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/ajantapharma/AP22",
+    "sector": "pharmaceuticals"
+  },
+  "ICI": {
+    "symbol": "ICI",
+    "companyName": "Akzo Nobel",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/paintsvarnishes/akzonobelindia/ICI",
+    "sector": "paintsvarnishes"
+  },
+  "AP35": {
+    "symbol": "AP35",
+    "companyName": "Alembic Pharma",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/alembicpharmaceuticals/AP35",
+    "sector": "pharmaceuticals"
+  },
+  "AL05": {
+    "symbol": "AL05",
+    "companyName": "Alkem Lab",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/alkemlaboratories/AL05",
+    "sector": "pharmaceuticals"
+  },
+  "AAC": {
+    "symbol": "AAC",
+    "companyName": "Alkyl Amines",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/alkylamineschemicals/AAC",
+    "sector": "chemicals"
+  },
+  "AI54": {
+    "symbol": "AI54",
+    "companyName": "Alok Industries",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/textilesweaving/alokindustries/AI54",
+    "sector": "textilesweaving"
+  },
+  "ARB": {
+    "symbol": "ARB",
+    "companyName": "Amara Raja",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autoancillaries/amararajaenergymobility/ARB",
+    "sector": "autoancillaries"
+  },
+  "AEI01": {
+    "symbol": "AEI01",
+    "companyName": "Amber Enterpris",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/amberenterprisesindialimited/AEI01",
+    "sector": "miscellaneous"
+  },
+  "AC18": {
+    "symbol": "AC18",
+    "companyName": "Ambuja Cements",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/ambujacements/AC18",
+    "sector": "cementmajor"
+  },
+  "ARI": {
+    "symbol": "ARI",
+    "companyName": "Anant Raj",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/anantraj/anantraj/ARI",
+    "sector": "anantraj"
+  },
+  "AI40": {
+    "symbol": "AI40",
+    "companyName": "Apar Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electricequipment/aparindustries/AI40",
+    "sector": "electricequipment"
+  },
+  "BT09": {
+    "symbol": "BT09",
+    "companyName": "APL Apollo",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steeltubespipes/aplapollotubes/BT09",
+    "sector": "steeltubespipes"
+  },
+  "AHE": {
+    "symbol": "AHE",
+    "companyName": "Apollo Hospital",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hospitalsmedicalservices/apollohospitalsenterprises/AHE",
+    "sector": "hospitalsmedicalservices"
+  },
+  "AT14": {
+    "symbol": "AT14",
+    "companyName": "Apollo Tyres",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/tyres/apollotyres/AT14",
+    "sector": "tyres"
+  },
+  "AIG01": {
+    "symbol": "AIG01",
+    "companyName": "Asahi India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/glassglassproducts/asahiindiaglass/AIG01",
+    "sector": "glassglassproducts"
+  },
+  "AL": {
+    "symbol": "AL",
+    "companyName": "Ashok Leyland",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autolcvshcvs/ashokleyland/AL",
+    "sector": "autolcvshcvs"
+  },
+  "AP31": {
+    "symbol": "AP31",
+    "companyName": "Asian Paints",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/paintsvarnishes/asianpaints/AP31",
+    "sector": "paintsvarnishes"
+  },
+  "APT02": {
+    "symbol": "APT02",
+    "companyName": "Astral Ltd",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/plastics/astrallimited/APT02",
+    "sector": "plastics"
+  },
+  "AZP": {
+    "symbol": "AZP",
+    "companyName": "AstraZeneca",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/astrazenecapharma/AZP",
+    "sector": "pharmaceuticals"
+  },
+  "A06": {
+    "symbol": "A06",
+    "companyName": "Atul",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/atul/A06",
+    "sector": "chemicals"
+  },
+  "ASF02": {
+    "symbol": "ASF02",
+    "companyName": "AU Small Financ",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/ausmallfinancebank/ASF02",
+    "sector": "banksprivatesector"
+  },
+  "AP": {
+    "symbol": "AP",
+    "companyName": "Aurobindo Pharm",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/aurobindopharma/AP",
+    "sector": "pharmaceuticals"
+  },
+  "AII01": {
+    "symbol": "AII01",
+    "companyName": "Authum Invest",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/authuminvest/authuminvestmentinfrastucture/AII01",
+    "sector": "authuminvest"
+  },
+  "AS19": {
+    "symbol": "AS19",
+    "companyName": "Avenue Supermar",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/retail/avenuesupermarts/AS19",
+    "sector": "retail"
+  },
+  "AB16": {
+    "symbol": "AB16",
+    "companyName": "Axis Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/axisbank/AB16",
+    "sector": "banksprivatesector"
+  },
+  "BA10": {
+    "symbol": "BA10",
+    "companyName": "Bajaj Auto",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/auto23wheelers/bajajauto/BA10",
+    "sector": "auto23wheelers"
+  },
+  "BAF": {
+    "symbol": "BAF",
+    "companyName": "Bajaj Finance",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bajajfinance/bajajfinance/BAF",
+    "sector": "bajajfinance"
+  },
+  "BF04": {
+    "symbol": "BF04",
+    "companyName": "Bajaj Finserv",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeinvestments/bajajfinserv/BF04",
+    "sector": "financeinvestments"
+  },
+  "BHI": {
+    "symbol": "BHI",
+    "companyName": "Bajaj Holdings",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeinvestments/bajajholdingsinvestment/BHI",
+    "sector": "financeinvestments"
+  },
+  "BI03": {
+    "symbol": "BI03",
+    "companyName": "Balkrishna Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/tyres/balkrishnaindustries/BI03",
+    "sector": "tyres"
+  },
+  "BCM": {
+    "symbol": "BCM",
+    "companyName": "Balrampur Chini",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/sugar/balrampurchinimills/BCM",
+    "sector": "sugar"
+  },
+  "BB09": {
+    "symbol": "BB09",
+    "companyName": "Bandhan Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/bandhanbank/BB09",
+    "sector": "banksprivatesector"
+  },
+  "BOB": {
+    "symbol": "BOB",
+    "companyName": "Bank of Baroda",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/bankofbaroda/BOB",
+    "sector": "bankspublicsector"
+  },
+  "BOI": {
+    "symbol": "BOI",
+    "companyName": "Bank of India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/bankofindia/BOI",
+    "sector": "bankspublicsector"
+  },
+  "BM05": {
+    "symbol": "BM05",
+    "companyName": "Bank of Mah",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/bankmaharashtra/BM05",
+    "sector": "bankspublicsector"
+  },
+  "BAS": {
+    "symbol": "BAS",
+    "companyName": "BASF",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/basfindia/BAS",
+    "sector": "chemicals"
+  },
+  "BI01": {
+    "symbol": "BI01",
+    "companyName": "Bata India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/leatherproducts/bataindia/BI01",
+    "sector": "leatherproducts"
+  },
+  "BC12": {
+    "symbol": "BC12",
+    "companyName": "Bayer CropScien",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pesticidesagrochemicals/bayercropscience/BC12",
+    "sector": "pesticidesagrochemicals"
+  },
+  "BEM03": {
+    "symbol": "BEM03",
+    "companyName": "BEML",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/infrastructuregeneral/beml/BEM03",
+    "sector": "infrastructuregeneral"
+  },
+  "BPI02": {
+    "symbol": "BPI02",
+    "companyName": "Berger Paints",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/paintsvarnishes/bergerpaintsindia/BPI02",
+    "sector": "paintsvarnishes"
+  },
+  "BDL01": {
+    "symbol": "BDL01",
+    "companyName": "Bharat Dynamics",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bharatdynamics/bharatdynamics/BDL01",
+    "sector": "bharatdynamics"
+  },
+  "BE03": {
+    "symbol": "BE03",
+    "companyName": "Bharat Elec",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bharatelec/bharatelectronics/BE03",
+    "sector": "bharatelec"
+  },
+  "BF03": {
+    "symbol": "BF03",
+    "companyName": "Bharat Forge",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/castingsforgings/bharatforge/BF03",
+    "sector": "castingsforgings"
+  },
+  "BA08": {
+    "symbol": "BA08",
+    "companyName": "Bharti Airtel",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunicationsservice/bhartiairtel/BA08",
+    "sector": "telecommunicationsservice"
+  },
+  "BHE": {
+    "symbol": "BHE",
+    "companyName": "BHEL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/infrastructuregeneral/bharatheavyelectricals/BHE",
+    "sector": "infrastructuregeneral"
+  },
+  "BL03": {
+    "symbol": "BL03",
+    "companyName": "Biocon",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/biocon/BL03",
+    "sector": "pharmaceuticals"
+  },
+  "BC07": {
+    "symbol": "BC07",
+    "companyName": "Birla Corp",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/birlacorporation/BC07",
+    "sector": "cementmajor"
+  },
+  "KPI02": {
+    "symbol": "KPI02",
+    "companyName": "Birlasoft",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftwaremediumsmall/birlasoft/KPI02",
+    "sector": "computerssoftwaremediumsmall"
+  },
+  "BLS": {
+    "symbol": "BLS",
+    "companyName": "BLS Internation",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/blsinternationalservices/BLS",
+    "sector": "miscellaneous"
+  },
+  "BDE": {
+    "symbol": "BDE",
+    "companyName": "Blue Dart",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/couriers/bluedartexpress/BDE",
+    "sector": "couriers"
+  },
+  "BS": {
+    "symbol": "BS",
+    "companyName": "Blue Star",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/consumergoodswhitegoods/bluestar/BS",
+    "sector": "consumergoodswhitegoods"
+  },
+  "BBT": {
+    "symbol": "BBT",
+    "companyName": "Bombay Burmah",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/plantationsteacoffee/bombayburmahtradingcorporation/BBT",
+    "sector": "plantationsteacoffee"
+  },
+  "B05": {
+    "symbol": "B05",
+    "companyName": "Bosch",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autoancillaries/bosch/B05",
+    "sector": "autoancillaries"
+  },
+  "BPC": {
+    "symbol": "BPC",
+    "companyName": "BPCL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/refineries/bharatpetroleumcorporation/BPC",
+    "sector": "refineries"
+  },
+  "BE08": {
+    "symbol": "BE08",
+    "companyName": "Brigade Ent",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingrealestate/brigadeenterprises/BE08",
+    "sector": "constructioncontractingrealestate"
+  },
+  "BI": {
+    "symbol": "BI",
+    "companyName": "Britannia",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/foodprocessing/britanniaindustries/BI",
+    "sector": "foodprocessing"
+  },
+  "CFH": {
+    "symbol": "CFH",
+    "companyName": "Can Fin Homes",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financehousing/canfinhomes/CFH",
+    "sector": "financehousing"
+  },
+  "CB06": {
+    "symbol": "CB06",
+    "companyName": "Canara Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/canarabank/CB06",
+    "sector": "bankspublicsector"
+  },
+  "CPL": {
+    "symbol": "CPL",
+    "companyName": "Caplin Labs",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/caplinpointlaboratories/CPL",
+    "sector": "pharmaceuticals"
+  },
+  "MMF05": {
+    "symbol": "MMF05",
+    "companyName": "Capri Global",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financegeneral/capriglobalcapital/MMF05",
+    "sector": "financegeneral"
+  },
+  "CU": {
+    "symbol": "CU",
+    "companyName": "Carborundum",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/abrasives/carborundumuniversal/CU",
+    "sector": "abrasives"
+  },
+  "CI01": {
+    "symbol": "CI01",
+    "companyName": "Castrol",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/lubricants/castrolindia/CI01",
+    "sector": "lubricants"
+  },
+  "CC10": {
+    "symbol": "CC10",
+    "companyName": "CCL Products",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/plantationsteacoffee/cclproductsindia/CC10",
+    "sector": "plantationsteacoffee"
+  },
+  "C07": {
+    "symbol": "C07",
+    "companyName": "Ceat",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/tyres/ceat/C07",
+    "sector": "tyres"
+  },
+  "CBO01": {
+    "symbol": "CBO01",
+    "companyName": "Central Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/centralbankindia/CBO01",
+    "sector": "bankspublicsector"
+  },
+  "CP9": {
+    "symbol": "CP9",
+    "companyName": "CenturyPlyboard",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/centuryplyboards/CP9",
+    "sector": "miscellaneous"
+  },
+  "CS18": {
+    "symbol": "CS18",
+    "companyName": "Cera Sanitary",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/ceramicsgranite/cerasanitaryware/CS18",
+    "sector": "ceramicsgranite"
+  },
+  "CES": {
+    "symbol": "CES",
+    "companyName": "CESC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/cesc/CES",
+    "sector": "powergenerationdistribution"
+  },
+  "CGC01": {
+    "symbol": "CGC01",
+    "companyName": "CG Consumer",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electricals/cromptongreavesconsumerelectrical/CGC01",
+    "sector": "electricals"
+  },
+  "CG": {
+    "symbol": "CG",
+    "companyName": "CG Power",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electricequipment/cgpowerindustrialsolutions/CG",
+    "sector": "electricequipment"
+  },
+  "CH03": {
+    "symbol": "CH03",
+    "companyName": "Chalet Hotels",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hotels/chalethotels/CH03",
+    "sector": "hotels"
+  },
+  "CFC": {
+    "symbol": "CFC",
+    "companyName": "Chambal Fert",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/fertilisers/chambalfertiliserschemicals/CFC",
+    "sector": "fertilisers"
+  },
+  "CPC02": {
+    "symbol": "CPC02",
+    "companyName": "Chennai Petro",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/refineries/chennaipetroleumcorporation/CPC02",
+    "sector": "refineries"
+  },
+  "TII": {
+    "symbol": "TII",
+    "companyName": "Chola Fin Hold",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/cholamandalamfinancialholdings/TII",
+    "sector": "miscellaneous"
+  },
+  "CDB": {
+    "symbol": "CDB",
+    "companyName": "Chola Invest.",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cholainvest/cholamandalaminvestmentfinancecompany/CDB",
+    "sector": "cholainvest"
+  },
+  "MF19": {
+    "symbol": "MF19",
+    "companyName": "CIEINDIA",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cieindia/cieautomotiveindia/MF19",
+    "sector": "cieindia"
+  },
+  "C": {
+    "symbol": "C",
+    "companyName": "Cipla",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/cipla/C",
+    "sector": "pharmaceuticals"
+  },
+  "CUB": {
+    "symbol": "CUB",
+    "companyName": "City Union Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/cityunionbank/CUB",
+    "sector": "banksprivatesector"
+  },
+  "CST": {
+    "symbol": "CST",
+    "companyName": "Clean Science",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/specialitychemicals/cleansciencetechnology/CST",
+    "sector": "specialitychemicals"
+  },
+  "CI11": {
+    "symbol": "CI11",
+    "companyName": "Coal India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miningminerals/coalindia/CI11",
+    "sector": "miningminerals"
+  },
+  "CS": {
+    "symbol": "CS",
+    "companyName": "Cochin Shipyard",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cochinshipyard/cochinshipyard/CS",
+    "sector": "cochinshipyard"
+  },
+  "NII02": {
+    "symbol": "NII02",
+    "companyName": "COFORGE",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/coforge/NII02",
+    "sector": "computerssoftware"
+  },
+  "CPI": {
+    "symbol": "CPI",
+    "companyName": "Colgate",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/colgatepalmoliveindia/CPI",
+    "sector": "personalcare"
+  },
+  "CCI": {
+    "symbol": "CCI",
+    "companyName": "Container Corp",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/transportlogistics/containercorporationindia/CCI",
+    "sector": "transportlogistics"
+  },
+  "CI45": {
+    "symbol": "CI45",
+    "companyName": "Coromandel Int",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/fertilisers/coromandelinternational/CI45",
+    "sector": "fertilisers"
+  },
+  "CRI": {
+    "symbol": "CRI",
+    "companyName": "CRISIL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/crisil/CRI",
+    "sector": "miscellaneous"
+  },
+  "CI02": {
+    "symbol": "CI02",
+    "companyName": "Cummins",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engines/cumminsindia/CI02",
+    "sector": "engines"
+  },
+  "IE07": {
+    "symbol": "IE07",
+    "companyName": "Cyient",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/cyient/IE07",
+    "sector": "computerssoftware"
+  },
+  "DI": {
+    "symbol": "DI",
+    "companyName": "Dabur India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/daburindia/DI",
+    "sector": "personalcare"
+  },
+  "OCL": {
+    "symbol": "OCL",
+    "companyName": "Dalmia Bharat",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/dalmiabharat/OCL",
+    "sector": "cementmajor"
+  },
+  "DCM02": {
+    "symbol": "DCM02",
+    "companyName": "DCM Shriram",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/diversified/dcmshriram/DCM02",
+    "sector": "diversified"
+  },
+  "DFP": {
+    "symbol": "DFP",
+    "companyName": "Deepak Fert",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/fertilisers/deepakfertilisersandpetrochemicalscorporation/DFP",
+    "sector": "fertilisers"
+  },
+  "DN": {
+    "symbol": "DN",
+    "companyName": "Deepak Nitrite",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/deepaknitrite/DN",
+    "sector": "chemicals"
+  },
+  "DL03": {
+    "symbol": "DL03",
+    "companyName": "Divis Labs",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/divislaboratories/DL03",
+    "sector": "pharmaceuticals"
+  },
+  "DT07": {
+    "symbol": "DT07",
+    "companyName": "Dixon Technolog",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electricals/dixontechnologies/DT07",
+    "sector": "electricals"
+  },
+  "D04": {
+    "symbol": "D04",
+    "companyName": "DLF",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingrealestate/dlf/D04",
+    "sector": "constructioncontractingrealestate"
+  },
+  "DIL04": {
+    "symbol": "DIL04",
+    "companyName": "DOMS Industries",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/printingstationery/domsindustries/DIL04",
+    "sector": "printingstationery"
+  },
+  "DLP01": {
+    "symbol": "DLP01",
+    "companyName": "Dr Lal PathLab",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/drlalpathlabs/DLP01",
+    "sector": "pharmaceuticals"
+  },
+  "DRL": {
+    "symbol": "DRL",
+    "companyName": "Dr Reddys Labs",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/drreddyslaboratories/DRL",
+    "sector": "pharmaceuticals"
+  },
+  "ES06": {
+    "symbol": "ES06",
+    "companyName": "eClerx Services",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftwaremediumsmall/eclerxservices/eS06",
+    "sector": "computerssoftwaremediumsmall"
+  },
+  "EM": {
+    "symbol": "EM",
+    "companyName": "Eicher Motors",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autolcvshcvs/eichermotors/EM",
+    "sector": "autolcvshcvs"
+  },
+  "EID": {
+    "symbol": "EID",
+    "companyName": "EID Parry",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/sugar/eidparryindia/EID",
+    "sector": "sugar"
+  },
+  "EIH": {
+    "symbol": "EIH",
+    "companyName": "EIH",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hotels/eih/EIH",
+    "sector": "hotels"
+  },
+  "EE01": {
+    "symbol": "EE01",
+    "companyName": "Elgi Equipments",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/compressors/elgiequipments/EE01",
+    "sector": "compressors"
+  },
+  "E06": {
+    "symbol": "E06",
+    "companyName": "Emami",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/emami/E06",
+    "sector": "personalcare"
+  },
+  "ET01": {
+    "symbol": "ET01",
+    "companyName": "Endurance Techn",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/auto23wheelers/endurancetechnologies/ET01",
+    "sector": "auto23wheelers"
+  },
+  "EI14": {
+    "symbol": "EI14",
+    "companyName": "Engineers India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engineersindia/engineersindia/EI14",
+    "sector": "engineersindia"
+  },
+  "EI06": {
+    "symbol": "EI06",
+    "companyName": "Esab India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electrodesgraphite/esabindia/EI06",
+    "sector": "electrodesgraphite"
+  },
+  "E": {
+    "symbol": "E",
+    "companyName": "Escorts Kubota",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/escortskubota/escortskubota/E",
+    "sector": "escortskubota"
+  },
+  "EI": {
+    "symbol": "EI",
+    "companyName": "Exide Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autoancillaries/exideindustries/EI",
+    "sector": "autoancillaries"
+  },
+  "FB": {
+    "symbol": "FB",
+    "companyName": "Federal Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/federalbank/FB",
+    "sector": "banksprivatesector"
+  },
+  "FOI": {
+    "symbol": "FOI",
+    "companyName": "Fine Organics",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/fineorganicsindustries/FOI",
+    "sector": "miscellaneous"
+  },
+  "FC01": {
+    "symbol": "FC01",
+    "companyName": "Finolex Cables",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cablestelephone/finolexcables/FC01",
+    "sector": "cablestelephone"
+  },
+  "FI": {
+    "symbol": "FI",
+    "companyName": "Finolex Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/petrochemicals/finolexindustries/FI",
+    "sector": "petrochemicals"
+  },
+  "FS07": {
+    "symbol": "FS07",
+    "companyName": "Firstsource Sol",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftwaremediumsmall/firstsourcesolutions/FS07",
+    "sector": "computerssoftwaremediumsmall"
+  },
+  "FH": {
+    "symbol": "FH",
+    "companyName": "Fortis Health",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hospitalsmedicalservices/fortishealthcare/FH",
+    "sector": "hospitalsmedicalservices"
+  },
+  "FEV": {
+    "symbol": "FEV",
+    "companyName": "FSN E-Co Nykaa",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/fsnecommerceventuresnykaa/FEV",
+    "sector": "miscellaneous"
+  },
+  "GAI": {
+    "symbol": "GAI",
+    "companyName": "GAIL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/oildrillingandexploration/gailindia/GAI",
+    "sector": "oildrillingandexploration"
+  },
+  "GSL06": {
+    "symbol": "GSL06",
+    "companyName": "Galaxy Surf",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/diversifiedchemicals/galaxysurfactants/GSL06",
+    "sector": "diversifiedchemicals"
+  },
+  "GRS01": {
+    "symbol": "GRS01",
+    "companyName": "Garden Reach Sh",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engineeringheavy/gardenreachshipbuildersengineers/GRS01",
+    "sector": "engineeringheavy"
+  },
+  "GWR": {
+    "symbol": "GWR",
+    "companyName": "Garware Technic",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/textilesgeneral/garwaretechnicalfibres/GWR",
+    "sector": "textilesgeneral"
+  },
+  "GES": {
+    "symbol": "GES",
+    "companyName": "GE Shipping",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/shipping/greateasternshippingcompany/GES",
+    "sector": "shipping"
+  },
+  "GIC12": {
+    "symbol": "GIC12",
+    "companyName": "General Insuran",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/diversified/generalinsurancecorporationindia/GIC12",
+    "sector": "diversified"
+  },
+  "GI22": {
+    "symbol": "GI22",
+    "companyName": "Gillette India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/gilletteindia/GI22",
+    "sector": "personalcare"
+  },
+  "GSK": {
+    "symbol": "GSK",
+    "companyName": "GlaxoSmithKline",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/glaxosmithklinepharmaceuticals/GSK",
+    "sector": "pharmaceuticals"
+  },
+  "GP08": {
+    "symbol": "GP08",
+    "companyName": "Glenmark",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/glenmarkpharma/GP08",
+    "sector": "pharmaceuticals"
+  },
+  "GI27": {
+    "symbol": "GI27",
+    "companyName": "GMR Airports",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/gmrairports/gmrairports/GI27",
+    "sector": "gmrairports"
+  },
+  "GNV": {
+    "symbol": "GNV",
+    "companyName": "GNFC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/gnfc/gujaratnarmadavalleyfertchem/GNV",
+    "sector": "gnfc"
+  },
+  "GPI": {
+    "symbol": "GPI",
+    "companyName": "Godfrey Phillip",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cigarettes/godfreyphillipsindia/GPI",
+    "sector": "cigarettes"
+  },
+  "GA03": {
+    "symbol": "GA03",
+    "companyName": "Godrej Agrovet",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/godrejagrovet/GA03",
+    "sector": "miscellaneous"
+  },
+  "GCP": {
+    "symbol": "GCP",
+    "companyName": "Godrej Consumer",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/godrejconsumerproducts/GCP",
+    "sector": "personalcare"
+  },
+  "GI23": {
+    "symbol": "GI23",
+    "companyName": "Godrej Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/godrejindustries/GI23",
+    "sector": "personalcare"
+  },
+  "GP11": {
+    "symbol": "GP11",
+    "companyName": "Godrej Prop",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingrealestate/godrejproperties/GP11",
+    "sector": "constructioncontractingrealestate"
+  },
+  "GI25": {
+    "symbol": "GI25",
+    "companyName": "Granules India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/granulesindia/GI25",
+    "sector": "pharmaceuticals"
+  },
+  "GI13": {
+    "symbol": "GI13",
+    "companyName": "Graphite India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electrodesgraphite/graphiteindia/GI13",
+    "sector": "electrodesgraphite"
+  },
+  "GI01": {
+    "symbol": "GI01",
+    "companyName": "Grasim",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/diversified/grasimindustries/GI01",
+    "sector": "diversified"
+  },
+  "GN": {
+    "symbol": "GN",
+    "companyName": "Grindwell Norto",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/abrasives/grindwellnorton/GN",
+    "sector": "abrasives"
+  },
+  "GSF": {
+    "symbol": "GSF",
+    "companyName": "GSFC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/fertilisers/gujaratstatefertilizerschemicals/GSF",
+    "sector": "fertilisers"
+  },
+  "GMD": {
+    "symbol": "GMD",
+    "companyName": "Guj Mineral",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miningminerals/gujaratmineraldevelopmentcorporation/GMD",
+    "sector": "miningminerals"
+  },
+  "GSP02": {
+    "symbol": "GSP02",
+    "companyName": "Guj State Petro",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/oildrillingandexploration/gujaratstatepetronet/GSP02",
+    "sector": "oildrillingandexploration"
+  },
+  "GUJAR54281": {
+    "symbol": "GUJAR54281",
+    "companyName": "Gujarat Fluoro",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/gujaratfluorochemicalslimited/GUJAR54281",
+    "sector": "chemicals"
+  },
+  "GGC": {
+    "symbol": "GGC",
+    "companyName": "Gujarat Gas",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/oildrillingandexploration/gujaratgas/GGC",
+    "sector": "oildrillingandexploration"
+  },
+  "HAP": {
+    "symbol": "HAP",
+    "companyName": "Hatsun Agro",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/foodprocessing/hatsunagroproducts/HAP",
+    "sector": "foodprocessing"
+  },
+  "HI01": {
+    "symbol": "HI01",
+    "companyName": "Havells India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electricequipment/havellsindia/HI01",
+    "sector": "electricequipment"
+  },
+  "HBL02": {
+    "symbol": "HBL02",
+    "companyName": "HBL Eng",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electricequipment/hblengineering/HBL02",
+    "sector": "electricequipment"
+  },
+  "HCL02": {
+    "symbol": "HCL02",
+    "companyName": "HCL Tech",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/hcltechnologies/HCL02",
+    "sector": "computerssoftware"
+  },
+  "HAM02": {
+    "symbol": "HAM02",
+    "companyName": "HDFC AMC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeinvestments/hdfcassetmanagementcompany/HAM02",
+    "sector": "financeinvestments"
+  },
+  "HDF01": {
+    "symbol": "HDF01",
+    "companyName": "HDFC Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/hdfcbank/HDF01",
+    "sector": "banksprivatesector"
+  },
+  "HSL01": {
+    "symbol": "HSL01",
+    "companyName": "HDFC Life",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/lifehealthinsurance/hdfclifeinsurancecompany/HSL01",
+    "sector": "lifehealthinsurance"
+  },
+  "HEG": {
+    "symbol": "HEG",
+    "companyName": "HEG",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electrodesgraphite/heg/HEG",
+    "sector": "electrodesgraphite"
+  },
+  "HHM": {
+    "symbol": "HHM",
+    "companyName": "Hero Motocorp",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/auto23wheelers/heromotocorp/HHM",
+    "sector": "auto23wheelers"
+  },
+  "HFC": {
+    "symbol": "HFC",
+    "companyName": "HFCL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunicationsequipment/hfcl/HFC",
+    "sector": "telecommunicationsequipment"
+  },
+  "HCI01": {
+    "symbol": "HCI01",
+    "companyName": "Himadri Special",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/himadrispecialitychemical/HCI01",
+    "sector": "chemicals"
+  },
+  "HC07": {
+    "symbol": "HC07",
+    "companyName": "Hind Copper",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/metalsnonferrous/hindustancopper/HC07",
+    "sector": "metalsnonferrous"
+  },
+  "HZ": {
+    "symbol": "HZ",
+    "companyName": "Hind Zinc",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/metalsnonferrous/hindustanzinc/HZ",
+    "sector": "metalsnonferrous"
+  },
+  "HI": {
+    "symbol": "HI",
+    "companyName": "Hindalco",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hindalco/hindalcoindustries/HI",
+    "sector": "hindalco"
+  },
+  "HPC": {
+    "symbol": "HPC",
+    "companyName": "HINDPETRO",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hindpetro/hindustanpetroleumcorporation/HPC",
+    "sector": "hindpetro"
+  },
+  "HA04": {
+    "symbol": "HA04",
+    "companyName": "Honeywell Autom",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunicationsequipment/honeywellautomation/HA04",
+    "sector": "telecommunicationsequipment"
+  },
+  "HUD": {
+    "symbol": "HUD",
+    "companyName": "HUDCO",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingrealestate/housingurbandevelopmentcorporation/HUD",
+    "sector": "constructioncontractingrealestate"
+  },
+  "HU": {
+    "symbol": "HU",
+    "companyName": "HUL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/hindustanunilever/HU",
+    "sector": "personalcare"
+  },
+  "HMI01": {
+    "symbol": "HMI01",
+    "companyName": "Hyundai Motor",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/automobilepassengercars/hyundaimotorindia/HMI01",
+    "sector": "automobilepassengercars"
+  },
+  "ICI02": {
+    "symbol": "ICI02",
+    "companyName": "ICICI Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/icicibank/ICI02",
+    "sector": "banksprivatesector"
+  },
+  "ILG": {
+    "symbol": "ILG",
+    "companyName": "ICICI Lombard",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/icicilombard/icicilombardgeneralinsurancecompany/ILG",
+    "sector": "icicilombard"
+  },
+  "IPL01": {
+    "symbol": "IPL01",
+    "companyName": "ICICI Prudentia",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financegeneral/iciciprudentiallifeinsurancecompany/IPL01",
+    "sector": "financegeneral"
+  },
+  "IDB05": {
+    "symbol": "IDB05",
+    "companyName": "IDBI Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/idbibank/idbibank/IDB05",
+    "sector": "idbibank"
+  },
+  "IDF01": {
+    "symbol": "IDF01",
+    "companyName": "IDFC First Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/idfcfirstbank/IDF01",
+    "sector": "banksprivatesector"
+  },
+  "IEE": {
+    "symbol": "IEE",
+    "companyName": "IEX",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/diversified/indianenergyexchange/IEE",
+    "sector": "diversified"
+  },
+  "IFC02": {
+    "symbol": "IFC02",
+    "companyName": "IFCI",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financetermlendinginstitutions/ifci/IFC02",
+    "sector": "financetermlendinginstitutions"
+  },
+  "IG04": {
+    "symbol": "IG04",
+    "companyName": "IGL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/oildrillingandexploration/indraprasthagas/IG04",
+    "sector": "oildrillingandexploration"
+  },
+  "II15": {
+    "symbol": "II15",
+    "companyName": "IIFL Finance",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financegeneral/iiflfinance/II15",
+    "sector": "financegeneral"
+  },
+  "IC": {
+    "symbol": "IC",
+    "companyName": "India Cements",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/indiacements/IC",
+    "sector": "cementmajor"
+  },
+  "II12": {
+    "symbol": "II12",
+    "companyName": "Indiamart Inter",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/indiamartinter/indiamartintermesh/II12",
+    "sector": "indiamartinter"
+  },
+  "IB04": {
+    "symbol": "IB04",
+    "companyName": "Indian Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/indianbank/IB04",
+    "sector": "bankspublicsector"
+  },
+  "IHC": {
+    "symbol": "IHC",
+    "companyName": "Indian Hotels",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hotels/indianhotelscompany/IHC",
+    "sector": "hotels"
+  },
+  "BI14": {
+    "symbol": "BI14",
+    "companyName": "INDUS TOWERS",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunicationsequipment/industowers/BI14",
+    "sector": "telecommunicationsequipment"
+  },
+  "IIB": {
+    "symbol": "IIB",
+    "companyName": "IndusInd Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/indusindbank/IIB",
+    "sector": "banksprivatesector"
+  },
+  "IEI01": {
+    "symbol": "IEI01",
+    "companyName": "Info Edge",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/infoedgeindia/IEI01",
+    "sector": "miscellaneous"
+  },
+  "IT": {
+    "symbol": "IT",
+    "companyName": "Infosys",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/infosys/IT",
+    "sector": "computerssoftware"
+  },
+  "IRI01": {
+    "symbol": "IRI01",
+    "companyName": "Ingersoll Rand",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/compressors/ingersollrandindia/IRI01",
+    "sector": "compressors"
+  },
+  "IW": {
+    "symbol": "IW",
+    "companyName": "Inox Wind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/inoxwind/IW",
+    "sector": "powergenerationdistribution"
+  },
+  "IDA": {
+    "symbol": "IDA",
+    "companyName": "Intellect Desig",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/intellectdesignarena/IDA",
+    "sector": "computerssoftware"
+  },
+  "IA04": {
+    "symbol": "IA04",
+    "companyName": "Interglobe Avi",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/transportlogistics/interglobeaviation/IA04",
+    "sector": "transportlogistics"
+  },
+  "IOB": {
+    "symbol": "IOB",
+    "companyName": "IOB",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/indianoverseasbank/IOB",
+    "sector": "bankspublicsector"
+  },
+  "IOC": {
+    "symbol": "IOC",
+    "companyName": "IOC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/refineries/indianoilcorporation/IOC",
+    "sector": "refineries"
+  },
+  "IL": {
+    "symbol": "IL",
+    "companyName": "Ipca Labs",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/ipcalaboratories/IL",
+    "sector": "pharmaceuticals"
+  },
+  "IID01": {
+    "symbol": "IID01",
+    "companyName": "IRB Infra",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/irbinfra/irbinfrastructuredevelopers/IID01",
+    "sector": "irbinfra"
+  },
+  "II07": {
+    "symbol": "II07",
+    "companyName": "Ircon Internati",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engineeringheavy/irconinternational/II07",
+    "sector": "engineeringheavy"
+  },
+  "IRC": {
+    "symbol": "IRC",
+    "companyName": "IRCTC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/irctcindianrailwaycateringtourismcorp/IRC",
+    "sector": "miscellaneous"
+  },
+  "ITC": {
+    "symbol": "ITC",
+    "companyName": "ITC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/itc/itc/ITC",
+    "sector": "itc"
+  },
+  "ITI": {
+    "symbol": "ITI",
+    "companyName": "ITI",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunicationsequipment/iti/ITI",
+    "sector": "telecommunicationsequipment"
+  },
+  "JKC03": {
+    "symbol": "JKC03",
+    "companyName": "J. K. Cement",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/jkcement/JKC03",
+    "sector": "cementmajor"
+  },
+  "JBC01": {
+    "symbol": "JBC01",
+    "companyName": "JB Chemicals",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/jbchemicalspharmaceuticals/JBC01",
+    "sector": "pharmaceuticals"
+  },
+  "JBM03": {
+    "symbol": "JBM03",
+    "companyName": "JBM Auto",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autoancillaries/jbmauto/JBM03",
+    "sector": "autoancillaries"
+  },
+  "JS08": {
+    "symbol": "JS08",
+    "companyName": "Jindal Saw",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steeltubespipes/jindalsaw/JS08",
+    "sector": "steeltubespipes"
+  },
+  "JSL01": {
+    "symbol": "JSL01",
+    "companyName": "Jindal Stainles",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steelmediumsmall/jindalstainless/JSL01",
+    "sector": "steelmediumsmall"
+  },
+  "JSP": {
+    "symbol": "JSP",
+    "companyName": "Jindal Steel",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/jindalsteel/jindalsteel/JSP",
+    "sector": "jindalsteel"
+  },
+  "JKB": {
+    "symbol": "JKB",
+    "companyName": "JK Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/jammukashmirbank/JKB",
+    "sector": "banksprivatesector"
+  },
+  "JKL01": {
+    "symbol": "JKL01",
+    "companyName": "JK Lakshmi Cem",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/jklakshmicement/JKL01",
+    "sector": "cementmajor"
+  },
+  "JMF": {
+    "symbol": "JMF",
+    "companyName": "JM Financial",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeinvestments/jmfinancial/JMF",
+    "sector": "financeinvestments"
+  },
+  "JE01": {
+    "symbol": "JE01",
+    "companyName": "JSW Energy",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/jswenergy/JE01",
+    "sector": "powergenerationdistribution"
+  },
+  "JSW": {
+    "symbol": "JSW",
+    "companyName": "JSW Holdings",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeinvestments/jswholdings/JSW",
+    "sector": "financeinvestments"
+  },
+  "JSW01": {
+    "symbol": "JSW01",
+    "companyName": "JSW Steel",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steellarge/jswsteel/JSW01",
+    "sector": "steellarge"
+  },
+  "JF04": {
+    "symbol": "JF04",
+    "companyName": "Jubilant Food",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/jubilantfoodworks/JF04",
+    "sector": "miscellaneous"
+  },
+  "JO03": {
+    "symbol": "JO03",
+    "companyName": "Jubilant Pharmo",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/jubilantpharmova/JO03",
+    "sector": "pharmaceuticals"
+  },
+  "CEB": {
+    "symbol": "CEB",
+    "companyName": "Jupiter Wagons",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engineering/jupiterwagons/CEB",
+    "sector": "engineering"
+  },
+  "JD": {
+    "symbol": "JD",
+    "companyName": "Just Dial",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/justdial/JD",
+    "sector": "miscellaneous"
+  },
+  "JL": {
+    "symbol": "JL",
+    "companyName": "Jyothy Labs",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/jyothylabs/JL",
+    "sector": "personalcare"
+  },
+  "JCA": {
+    "symbol": "JCA",
+    "companyName": "Jyoti CNC Auto",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/misccommercialservices/jyoticncautomation/JCA",
+    "sector": "misccommercialservices"
+  },
+  "KC06": {
+    "symbol": "KC06",
+    "companyName": "Kajaria Ceramic",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/ceramicsgranite/kajariaceramics/KC06",
+    "sector": "ceramicsgranite"
+  },
+  "SRF03": {
+    "symbol": "SRF03",
+    "companyName": "Kama Holdings",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/petrochemicals/kamaholdings/SRF03",
+    "sector": "petrochemicals"
+  },
+  "KNP": {
+    "symbol": "KNP",
+    "companyName": "Kansai Nerolac",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/paintsvarnishes/kansainerolacpaints/KNP",
+    "sector": "paintsvarnishes"
+  },
+  "KEC04": {
+    "symbol": "KEC04",
+    "companyName": "KEC Intl",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powertransmissionequipment/kecinternational/KEC04",
+    "sector": "powertransmissionequipment"
+  },
+  "KEI": {
+    "symbol": "KEI",
+    "companyName": "KEI Industries",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cablespowerothers/keiindustries/KEI",
+    "sector": "cablespowerothers"
+  },
+  "KIO": {
+    "symbol": "KIO",
+    "companyName": "KIOCL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steelspongeiron/kiocl/KIO",
+    "sector": "steelspongeiron"
+  },
+  "KB02": {
+    "symbol": "KB02",
+    "companyName": "Kirloskar Bros",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pumps/kirloskarbrothers/KB02",
+    "sector": "pumps"
+  },
+  "KOE03": {
+    "symbol": "KOE03",
+    "companyName": "Kirloskar Oil",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engines/kirloskaroilengines/KOE03",
+    "sector": "engines"
+  },
+  "KC13": {
+    "symbol": "KC13",
+    "companyName": "KNR Construct",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingcivil/knrconstructions/KC13",
+    "sector": "constructioncontractingcivil"
+  },
+  "KMB": {
+    "symbol": "KMB",
+    "companyName": "Kotak Mahindra",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/kotakmahindrabank/KMB",
+    "sector": "banksprivatesector"
+  },
+  "KPT": {
+    "symbol": "KPT",
+    "companyName": "KPIL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powertransmissionequipment/kalpataruprojectsinternational/KPT",
+    "sector": "powertransmissionequipment"
+  },
+  "KPITT54265": {
+    "symbol": "KPITT54265",
+    "companyName": "KPIT Tech",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/kpittech/kpittechnologies/KPITT54265",
+    "sector": "kpittech"
+  },
+  "M15": {
+    "symbol": "M15",
+    "companyName": "KPR Mill",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/textilesreadymadeapparels/kprmill/M15",
+    "sector": "textilesreadymadeapparels"
+  },
+  "LFH": {
+    "symbol": "LFH",
+    "companyName": "L&T Finance",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/ltfinance/ltfinance/LFH",
+    "sector": "ltfinance"
+  },
+  "LT": {
+    "symbol": "LT",
+    "companyName": "Larsen",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/infrastructuregeneral/larsentoubro/LT",
+    "sector": "infrastructuregeneral"
+  },
+  "LL05": {
+    "symbol": "LL05",
+    "companyName": "Laurus Labs",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/lauruslabs/LL05",
+    "sector": "pharmaceuticals"
+  },
+  "LIC": {
+    "symbol": "LIC",
+    "companyName": "LIC Housing Fin",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financehousing/lichousingfinance/LIC",
+    "sector": "financehousing"
+  },
+  "LIC09": {
+    "symbol": "LIC09",
+    "companyName": "LIC India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/licindia/lifeinsurancecorporationindia/LIC09",
+    "sector": "licindia"
+  },
+  "BOC": {
+    "symbol": "BOC",
+    "companyName": "Linde India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/lindeindia/BOC",
+    "sector": "chemicals"
+  },
+  "LME": {
+    "symbol": "LME",
+    "companyName": "Lloyds Metals",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steelspongeiron/lloydsmetalsenergy/LME",
+    "sector": "steelspongeiron"
+  },
+  "LMW": {
+    "symbol": "LMW",
+    "companyName": "LMW",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/textilesmachinery/lmw/LMW",
+    "sector": "textilesmachinery"
+  },
+  "MD03": {
+    "symbol": "MD03",
+    "companyName": "Lodha Developer",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/lodhadeveloper/lodhadevelopers/MD03",
+    "sector": "lodhadeveloper"
+  },
+  "LTS": {
+    "symbol": "LTS",
+    "companyName": "LT Technology",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/lttechnology/lttechnologyservices/LTS",
+    "sector": "lttechnology"
+  },
+  "LI12": {
+    "symbol": "LI12",
+    "companyName": "LTIMindtree",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/ltimindtree/LI12",
+    "sector": "computerssoftware"
+  },
+  "L": {
+    "symbol": "L",
+    "companyName": "Lupin",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/lupin/L",
+    "sector": "pharmaceuticals"
+  },
+  "MM": {
+    "symbol": "MM",
+    "companyName": "M&M",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autocarsjeeps/mm/MM",
+    "sector": "autocarsjeeps"
+  },
+  "MS01": {
+    "symbol": "MS01",
+    "companyName": "Mah Scooters",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/auto23wheelers/maharashtrascooters/MS01",
+    "sector": "auto23wheelers"
+  },
+  "MS02": {
+    "symbol": "MS02",
+    "companyName": "Mah Seamless",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steeltubespipes/maharashtraseamless/MS02",
+    "sector": "steeltubespipes"
+  },
+  "MG02": {
+    "symbol": "MG02",
+    "companyName": "Mahanagar Gas",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/refineries/mahanagargas/MG02",
+    "sector": "refineries"
+  },
+  "MGF01": {
+    "symbol": "MGF01",
+    "companyName": "Manappuram Fin",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeleasinghirepurchase/manappuramfinance/MGF01",
+    "sector": "financeleasinghirepurchase"
+  },
+  "M13": {
+    "symbol": "M13",
+    "companyName": "Marico",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/marico/M13",
+    "sector": "personalcare"
+  },
+  "MS24": {
+    "symbol": "MS24",
+    "companyName": "Maruti Suzuki",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autocarsjeeps/marutisuzukiindia/MS24",
+    "sector": "autocarsjeeps"
+  },
+  "M": {
+    "symbol": "M",
+    "companyName": "Mastek",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/mastek/M",
+    "sector": "computerssoftware"
+  },
+  "MI": {
+    "symbol": "MI",
+    "companyName": "Max Financial",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeinvestments/maxfinancialservices/MI",
+    "sector": "financeinvestments"
+  },
+  "MCE": {
+    "symbol": "MCE",
+    "companyName": "MCX India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/multicommodityexchangeindia/MCE",
+    "sector": "miscellaneous"
+  },
+  "MHS01": {
+    "symbol": "MHS01",
+    "companyName": "Medplus Health",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/fooddrugretailing/medplushealthservices/MHS01",
+    "sector": "fooddrugretailing"
+  },
+  "MH06": {
+    "symbol": "MH06",
+    "companyName": "Metropolis",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hospitalsmedicalservices/metropolishealthcare/MH06",
+    "sector": "hospitalsmedicalservices"
+  },
+  "MC23": {
+    "symbol": "MC23",
+    "companyName": "Minda Corp",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autoancillaries/mindacorporation/MC23",
+    "sector": "autoancillaries"
+  },
+  "MMT": {
+    "symbol": "MMT",
+    "companyName": "MMTC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/trading/mmtc/MMT",
+    "sector": "trading"
+  },
+  "MSS01": {
+    "symbol": "MSS01",
+    "companyName": "MOTHERSON",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/motherson/samvardhanamothersoninternational/MSS01",
+    "sector": "motherson"
+  },
+  "MSW": {
+    "symbol": "MSW",
+    "companyName": "Motherson SWI",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autoancillaries/mothersonsumiwiringindia/MSW",
+    "sector": "autoancillaries"
+  },
+  "MOF01": {
+    "symbol": "MOF01",
+    "companyName": "Motilal Oswal",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financegeneral/motilaloswalfinancialservices/MOF01",
+    "sector": "financegeneral"
+  },
+  "MB02": {
+    "symbol": "MB02",
+    "companyName": "MphasiS",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/mphasis/MB02",
+    "sector": "computerssoftware"
+  },
+  "MRF": {
+    "symbol": "MRF",
+    "companyName": "MRF",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/tyres/mrf/MRF",
+    "sector": "tyres"
+  },
+  "MRP": {
+    "symbol": "MRP",
+    "companyName": "MRPL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/refineries/mangalorerefinerypetrochemicals/MRP",
+    "sector": "refineries"
+  },
+  "MF10": {
+    "symbol": "MF10",
+    "companyName": "Muthoot Finance",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeinvestments/muthootfinance/MF10",
+    "sector": "financeinvestments"
+  },
+  "NAC": {
+    "symbol": "NAC",
+    "companyName": "NALCO",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/aluminium/nationalaluminiumcompany/NAC",
+    "sector": "aluminium"
+  },
+  "NH": {
+    "symbol": "NH",
+    "companyName": "Narayana Hruda",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hospitalsmedicalservices/narayanahrudayalaya/NH",
+    "sector": "hospitalsmedicalservices"
+  },
+  "NP07": {
+    "symbol": "NP07",
+    "companyName": "Natco Pharma",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/natcopharma/NP07",
+    "sector": "pharmaceuticals"
+  },
+  "NFI": {
+    "symbol": "NFI",
+    "companyName": "Navin Fluorine",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/navinfluorineinternational/NFI",
+    "sector": "chemicals"
+  },
+  "NBC01": {
+    "symbol": "NBC01",
+    "companyName": "NBCC (India)",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/infrastructuregeneral/nbccindia/NBC01",
+    "sector": "infrastructuregeneral"
+  },
+  "NCC01": {
+    "symbol": "NCC01",
+    "companyName": "NCC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingcivil/ncc/NCC01",
+    "sector": "constructioncontractingcivil"
+  },
+  "NI": {
+    "symbol": "NI",
+    "companyName": "Nestle",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/foodprocessing/nestleindia/NI",
+    "sector": "foodprocessing"
+  },
+  "NMI": {
+    "symbol": "NMI",
+    "companyName": "Network 18",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/mediaentertainment/network18mediainvestments/NMI",
+    "sector": "mediaentertainment"
+  },
+  "NL": {
+    "symbol": "NL",
+    "companyName": "Neuland Lab",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/neulandlaboratories/NL",
+    "sector": "pharmaceuticals"
+  },
+  "NIA": {
+    "symbol": "NIA",
+    "companyName": "New India Assur",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/newindiaassurancecompany/NIA",
+    "sector": "miscellaneous"
+  },
+  "NST01": {
+    "symbol": "NST01",
+    "companyName": "Newgen Software",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/newgensoftwaretechnologies/NST01",
+    "sector": "computerssoftware"
+  },
+  "N07": {
+    "symbol": "N07",
+    "companyName": "NHPC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/nhpc/N07",
+    "sector": "powergenerationdistribution"
+  },
+  "RNL": {
+    "symbol": "RNL",
+    "companyName": "Nippon",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/nipponlifeindiaassetmanagement/RNL",
+    "sector": "miscellaneous"
+  },
+  "NLC": {
+    "symbol": "NLC",
+    "companyName": "NLC India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/nlcindia/NLC",
+    "sector": "powergenerationdistribution"
+  },
+  "NMD02": {
+    "symbol": "NMD02",
+    "companyName": "NMDC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miningminerals/nmdc/NMD02",
+    "sector": "miningminerals"
+  },
+  "NS15": {
+    "symbol": "NS15",
+    "companyName": "NMDC Steel",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/ironsteel/nmdcsteel/NS15",
+    "sector": "ironsteel"
+  },
+  "NTP": {
+    "symbol": "NTP",
+    "companyName": "NTPC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/ntpc/NTP",
+    "sector": "powergenerationdistribution"
+  },
+  "OR": {
+    "symbol": "OR",
+    "companyName": "Oberoi Realty",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingrealestate/oberoirealty/OR",
+    "sector": "constructioncontractingrealestate"
+  },
+  "OI13": {
+    "symbol": "OI13",
+    "companyName": "Oil India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/oildrillingandexploration/oilindia/OI13",
+    "sector": "oildrillingandexploration"
+  },
+  "OEM": {
+    "symbol": "OEM",
+    "companyName": "Ola Electric",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autoancillariesbrakes/olaelectricmobility/OEM",
+    "sector": "autoancillariesbrakes"
+  },
+  "GI29": {
+    "symbol": "GI29",
+    "companyName": "Olectra Greente",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunicationsservice/olectragreentech/GI29",
+    "sector": "telecommunicationsservice"
+  },
+  "OC03": {
+    "symbol": "OC03",
+    "companyName": "One 97 Paytm",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/onlineservices/one97communicationspaytm/OC03",
+    "sector": "onlineservices"
+  },
+  "ONG": {
+    "symbol": "ONG",
+    "companyName": "ONGC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/oildrillingandexploration/oilnaturalgascorporation/ONG",
+    "sector": "oildrillingandexploration"
+  },
+  "OFS01": {
+    "symbol": "OFS01",
+    "companyName": "Oracle Fin Serv",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/oraclefinancialservicessoftware/OFS01",
+    "sector": "computerssoftware"
+  },
+  "PGH": {
+    "symbol": "PGH",
+    "companyName": "P and G",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/personalcare/proctergamblehygienehealthcare/PGH",
+    "sector": "personalcare"
+  },
+  "PI35": {
+    "symbol": "PI35",
+    "companyName": "Page Industries",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/textilesreadymadeapparels/pageindustries/PI35",
+    "sector": "textilesreadymadeapparels"
+  },
+  "RSI": {
+    "symbol": "RSI",
+    "companyName": "Patanjali Foods",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/patanjalifoods/patanjalifoods/RSI",
+    "sector": "patanjalifoods"
+  },
+  "PF14": {
+    "symbol": "PF14",
+    "companyName": "PB Fintech",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/multilineinsurancebrokers/pbfintech/PF14",
+    "sector": "multilineinsurancebrokers"
+  },
+  "PCB01": {
+    "symbol": "PCB01",
+    "companyName": "PCBL Chemical",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pcblchemical/pcblchemical/PCB01",
+    "sector": "pcblchemical"
+  },
+  "PS15": {
+    "symbol": "PS15",
+    "companyName": "Persistent",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/persistentsystems/PS15",
+    "sector": "computerssoftware"
+  },
+  "PLN": {
+    "symbol": "PLN",
+    "companyName": "Petronet LNG",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/oildrillingandexploration/petronetlng/PLN",
+    "sector": "oildrillingandexploration"
+  },
+  "P": {
+    "symbol": "P",
+    "companyName": "Pfizer",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/pfizer/P",
+    "sector": "pharmaceuticals"
+  },
+  "PE06": {
+    "symbol": "PE06",
+    "companyName": "PG Electroplast",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/consumergoodselectronic/pgelectroplast/PE06",
+    "sector": "consumergoodselectronic"
+  },
+  "PM02": {
+    "symbol": "PM02",
+    "companyName": "Phoenix Mills",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingrealestate/phoenixmills/PM02",
+    "sector": "constructioncontractingrealestate"
+  },
+  "PII": {
+    "symbol": "PII",
+    "companyName": "PI Industries",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pesticidesagrochemicals/piindustries/PII",
+    "sector": "pesticidesagrochemicals"
+  },
+  "PI11": {
+    "symbol": "PI11",
+    "companyName": "Pidilite Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/pidiliteindustries/PI11",
+    "sector": "chemicals"
+  },
+  "PNB05": {
+    "symbol": "PNB05",
+    "companyName": "PNB",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/punjabnationalbank/PNB05",
+    "sector": "bankspublicsector"
+  },
+  "PHF": {
+    "symbol": "PHF",
+    "companyName": "PNB Housing Fin",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financehousing/pnbhousingfinance/PHF",
+    "sector": "financehousing"
+  },
+  "PM06": {
+    "symbol": "PM06",
+    "companyName": "Poly Medicure",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/hospitalsmedicalservices/polymedicure/PM06",
+    "sector": "hospitalsmedicalservices"
+  },
+  "PI44": {
+    "symbol": "PI44",
+    "companyName": "Polycab",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cablespowerothers/polycabindia/PI44",
+    "sector": "cablespowerothers"
+  },
+  "MF20": {
+    "symbol": "MF20",
+    "companyName": "Poonawalla Fin",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financenbfc/poonawallafincorp/MF20",
+    "sector": "financenbfc"
+  },
+  "PFC02": {
+    "symbol": "PFC02",
+    "companyName": "Power Finance",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financetermlendinginstitutions/powerfinancecorporation/PFC02",
+    "sector": "financetermlendinginstitutions"
+  },
+  "PGC": {
+    "symbol": "PGC",
+    "companyName": "Power Grid Corp",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/powergridcorporationindia/PGC",
+    "sector": "powergenerationdistribution"
+  },
+  "PI17": {
+    "symbol": "PI17",
+    "companyName": "Praj Industries",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engineeringheavy/prajindustries/PI17",
+    "sector": "engineeringheavy"
+  },
+  "PEP02": {
+    "symbol": "PEP02",
+    "companyName": "Prestige Estate",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingrealestate/prestigeestatesprojects/PEP02",
+    "sector": "constructioncontractingrealestate"
+  },
+  "M12": {
+    "symbol": "M12",
+    "companyName": "Procter Gamble",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/proctergamblehealth/M12",
+    "sector": "pharmaceuticals"
+  },
+  "PTC03": {
+    "symbol": "PTC03",
+    "companyName": "PTC Industries",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engineeringheavy/ptcindustries/PTC03",
+    "sector": "engineeringheavy"
+  },
+  "PSB": {
+    "symbol": "PSB",
+    "companyName": "Punjab and Sind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/punjabsindbank/PSB",
+    "sector": "bankspublicsector"
+  },
+  "PVR": {
+    "symbol": "PVR",
+    "companyName": "PVR INOX",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/mediaentertainment/pvrinox/PVR",
+    "sector": "mediaentertainment"
+  },
+  "RK01": {
+    "symbol": "RK01",
+    "companyName": "Radico Khaitan",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/breweriesdistilleries/radicokhaitan/RK01",
+    "sector": "breweriesdistilleries"
+  },
+  "RVN": {
+    "symbol": "RVN",
+    "companyName": "Rail Vikas",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/railvikasnigam/RVN",
+    "sector": "miscellaneous"
+  },
+  "MC": {
+    "symbol": "MC",
+    "companyName": "Ramco Cements",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/theramcocements/MC",
+    "sector": "cementmajor"
+  },
+  "RF17": {
+    "symbol": "RF17",
+    "companyName": "RamkrishnaForge",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/castingsforgings/ramkrishnaforgings/RF17",
+    "sector": "castingsforgings"
+  },
+  "RCF01": {
+    "symbol": "RCF01",
+    "companyName": "Rashtriya Chem",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/fertilisers/rashtriyachemicalsfertilisers/RCF01",
+    "sector": "fertilisers"
+  },
+  "RMT": {
+    "symbol": "RMT",
+    "companyName": "Ratnamani Metal",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steeltubespipes/ratnamanimetalstubes/RMT",
+    "sector": "steeltubespipes"
+  },
+  "RB03": {
+    "symbol": "RB03",
+    "companyName": "RBL Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/rblbank/RB03",
+    "sector": "banksprivatesector"
+  },
+  "REC02": {
+    "symbol": "REC02",
+    "companyName": "REC",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financetermlendinginstitutions/rec/REC02",
+    "sector": "financetermlendinginstitutions"
+  },
+  "RI37": {
+    "symbol": "RI37",
+    "companyName": "Redington",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computershardware/redington/RI37",
+    "sector": "computershardware"
+  },
+  "RF07": {
+    "symbol": "RF07",
+    "companyName": "Relaxo Footwear",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/leatherproducts/relaxofootwears/RF07",
+    "sector": "leatherproducts"
+  },
+  "OR01": {
+    "symbol": "OR01",
+    "companyName": "RHI Magnesita",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementproductsbuildingmaterials/rhimagnesitaindia/OR01",
+    "sector": "cementproductsbuildingmaterials"
+  },
+  "R02": {
+    "symbol": "R02",
+    "companyName": "RITES",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/rites/rites/R02",
+    "sector": "rites"
+  },
+  "SIL27": {
+    "symbol": "SIL27",
+    "companyName": "Sagility",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/sagility/SIL27",
+    "sector": "miscellaneous"
+  },
+  "SAI": {
+    "symbol": "SAI",
+    "companyName": "SAIL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steellarge/steelauthorityindia/SAI",
+    "sector": "steellarge"
+  },
+  "IHF01": {
+    "symbol": "IHF01",
+    "companyName": "Sammaan Capital",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/sammaancapital/sammaancapital/IHF01",
+    "sector": "sammaancapital"
+  },
+  "AP26": {
+    "symbol": "AP26",
+    "companyName": "Sanofi India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/sanofiindia/AP26",
+    "sector": "pharmaceuticals"
+  },
+  "SEM": {
+    "symbol": "SEM",
+    "companyName": "Sarda Energy",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steelspongeiron/sardaenergyminerals/SEM",
+    "sector": "steelspongeiron"
+  },
+  "SBI": {
+    "symbol": "SBI",
+    "companyName": "SBI",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/statebankindia/SBI",
+    "sector": "bankspublicsector"
+  },
+  "SLI03": {
+    "symbol": "SLI03",
+    "companyName": "SBI Life Insura",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/sbilifeinsura/sbilifeinsurancecompany/SLI03",
+    "sector": "sbilifeinsura"
+  },
+  "FAG": {
+    "symbol": "FAG",
+    "companyName": "Schaeffler Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bearings/schaefflerindia/FAG",
+    "sector": "bearings"
+  },
+  "SEI04": {
+    "symbol": "SEI04",
+    "companyName": "Schneider Infra",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/schneiderelectricinfrastructure/SEI04",
+    "sector": "powergenerationdistribution"
+  },
+  "SF14": {
+    "symbol": "SF14",
+    "companyName": "Sheela Foam",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/sheelafoam/SF14",
+    "sector": "miscellaneous"
+  },
+  "SC12": {
+    "symbol": "SC12",
+    "companyName": "Shree Cements",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/shreecements/SC12",
+    "sector": "cementmajor"
+  },
+  "STF": {
+    "symbol": "STF",
+    "companyName": "Shriram Finance",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeleasinghirepurchase/shriramfinance/STF",
+    "sector": "financeleasinghirepurchase"
+  },
+  "SME05": {
+    "symbol": "SME05",
+    "companyName": "Shyam Metalics",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/ironsteel/shyammetalicsenergy/SME05",
+    "sector": "ironsteel"
+  },
+  "S": {
+    "symbol": "S",
+    "companyName": "Siemens",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/infrastructuregeneral/siemens/S",
+    "sector": "infrastructuregeneral"
+  },
+  "SIL24": {
+    "symbol": "SIL24",
+    "companyName": "SignatureGlobal",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/signatureglobal/signatureglobalindia/SIL24",
+    "sector": "signatureglobal"
+  },
+  "S11": {
+    "symbol": "S11",
+    "companyName": "SJVN",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/sjvn/S11",
+    "sector": "powergenerationdistribution"
+  },
+  "SKF01": {
+    "symbol": "SKF01",
+    "companyName": "SKF India",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bearings/skfindia/SKF01",
+    "sector": "bearings"
+  },
+  "SD6": {
+    "symbol": "SD6",
+    "companyName": "Sobha",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/constructioncontractingrealestate/sobha/SD6",
+    "sector": "constructioncontractingrealestate"
+  },
+  "SII04": {
+    "symbol": "SII04",
+    "companyName": "Solar Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/solarindustriesindia/SII04",
+    "sector": "chemicals"
+  },
+  "SBP04": {
+    "symbol": "SBP04",
+    "companyName": "Sona BLW",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autoancillariescastingsforgings/sonablwprecisionforgings/SBP04",
+    "sector": "autoancillariescastingsforgings"
+  },
+  "SS42": {
+    "symbol": "SS42",
+    "companyName": "Sonata",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftwaremediumsmall/sonatasoftware/SS42",
+    "sector": "computerssoftwaremediumsmall"
+  },
+  "SRF": {
+    "symbol": "SRF",
+    "companyName": "SRF",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/diversified/srf/SRF",
+    "sector": "diversified"
+  },
+  "SFC02": {
+    "symbol": "SFC02",
+    "companyName": "Star Cement",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/starcement/SFC02",
+    "sector": "cementmajor"
+  },
+  "SUMIC54292": {
+    "symbol": "SUMIC54292",
+    "companyName": "SUMITOMO",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/sumitomo/sumitomochemicalindialimite/SUMIC54292",
+    "sector": "sumitomo"
+  },
+  "SPI": {
+    "symbol": "SPI",
+    "companyName": "Sun Pharma",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/sunpharmaceuticalindustries/SPI",
+    "sector": "pharmaceuticals"
+  },
+  "STN01": {
+    "symbol": "STN01",
+    "companyName": "Sun TV Network",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/mediaentertainment/suntvnetwork/STN01",
+    "sector": "mediaentertainment"
+  },
+  "SF23": {
+    "symbol": "SF23",
+    "companyName": "Sundram",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/fasteners/sundramfasteners/SF23",
+    "sector": "fasteners"
+  },
+  "SI48": {
+    "symbol": "SI48",
+    "companyName": "Supreme Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/plastics/supremeindustries/SI48",
+    "sector": "plastics"
+  },
+  "SP": {
+    "symbol": "SP",
+    "companyName": "Supreme Petro",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/petrochemicals/supremepetrochem/SP",
+    "sector": "petrochemicals"
+  },
+  "SE17": {
+    "symbol": "SE17",
+    "companyName": "Suzlon Energy",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/suzlonenergy/SE17",
+    "sector": "powergenerationdistribution"
+  },
+  "SM09": {
+    "symbol": "SM09",
+    "companyName": "Swan Corp",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/trading/swancorp/SM09",
+    "sector": "trading"
+  },
+  "SI10": {
+    "symbol": "SI10",
+    "companyName": "Syngene Intl",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/syngeneinternational/SI10",
+    "sector": "miscellaneous"
+  },
+  "TS11": {
+    "symbol": "TS11",
+    "companyName": "Tanla Platforms",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftwaremediumsmall/tanlaplatforms/TS11",
+    "sector": "computerssoftwaremediumsmall"
+  },
+  "TC": {
+    "symbol": "TC",
+    "companyName": "Tata Chemicals",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/tatachemicals/TC",
+    "sector": "chemicals"
+  },
+  "TC17": {
+    "symbol": "TC17",
+    "companyName": "Tata Comm",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunicationsservice/tatacommunications/TC17",
+    "sector": "telecommunicationsservice"
+  },
+  "TT": {
+    "symbol": "TT",
+    "companyName": "TATA Cons. Prod",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/plantationsteacoffee/tataconsumerproducts/TT",
+    "sector": "plantationsteacoffee"
+  },
+  "TE": {
+    "symbol": "TE",
+    "companyName": "Tata Elxsi",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/tataelxsi/TE",
+    "sector": "computerssoftware"
+  },
+  "TIC": {
+    "symbol": "TIC",
+    "companyName": "Tata Inv Corp",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/financeinvestments/tatainvestmentcorporation/TIC",
+    "sector": "financeinvestments"
+  },
+  "TPC": {
+    "symbol": "TPC",
+    "companyName": "Tata Power",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/tatapower/thetatapowercompany/TPC",
+    "sector": "tatapower"
+  },
+  "TIS": {
+    "symbol": "TIS",
+    "companyName": "Tata Steel",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/tatasteel/tatasteel/TIS",
+    "sector": "tatasteel"
+  },
+  "TTM01": {
+    "symbol": "TTM01",
+    "companyName": "TataTeleservice",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunicationsservice/tatateleservicesmaharashtra/TTM01",
+    "sector": "telecommunicationsservice"
+  },
+  "TCS": {
+    "symbol": "TCS",
+    "companyName": "TCS",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/tataconsultancyservices/TCS",
+    "sector": "computerssoftware"
+  },
+  "TM4": {
+    "symbol": "TM4",
+    "companyName": "Tech Mahindra",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/techmahindra/TM4",
+    "sector": "computerssoftware"
+  },
+  "TN": {
+    "symbol": "TN",
+    "companyName": "Tejas Networks",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunicationsequipment/tejasnetworks/TN",
+    "sector": "telecommunicationsequipment"
+  },
+  "T": {
+    "symbol": "T",
+    "companyName": "Thermax",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/infrastructuregeneral/thermax/T",
+    "sector": "infrastructuregeneral"
+  },
+  "TI23": {
+    "symbol": "TI23",
+    "companyName": "Timken",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bearings/timkenindia/TI23",
+    "sector": "bearings"
+  },
+  "TW04": {
+    "symbol": "TW04",
+    "companyName": "TITAGARH",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/infrastructuregeneral/titagarhrailsystems/TW04",
+    "sector": "infrastructuregeneral"
+  },
+  "TI01": {
+    "symbol": "TI01",
+    "companyName": "Titan Company",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miscellaneous/titancompany/TI01",
+    "sector": "miscellaneous"
+  },
+  "TM03": {
+    "symbol": "TM03",
+    "companyName": "TMPV",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autolcvshcvs/tatamotorspassengervehicles/TM03",
+    "sector": "autolcvshcvs"
+  },
+  "TP06": {
+    "symbol": "TP06",
+    "companyName": "Torrent Pharma",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/torrentpharmaceuticals/TP06",
+    "sector": "pharmaceuticals"
+  },
+  "TP14": {
+    "symbol": "TP14",
+    "companyName": "Torrent Power",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/powergenerationdistribution/torrentpower/TP14",
+    "sector": "powergenerationdistribution"
+  },
+  "T04": {
+    "symbol": "T04",
+    "companyName": "Trent",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/retail/trent/T04",
+    "sector": "retail"
+  },
+  "AI01": {
+    "symbol": "AI01",
+    "companyName": "Trident",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/textilesspinningcottonblended/trident/AI01",
+    "sector": "textilesspinningcottonblended"
+  },
+  "TT14": {
+    "symbol": "TT14",
+    "companyName": "Triveni Turbine",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electricequipment/triveniturbine/TT14",
+    "sector": "electricequipment"
+  },
+  "TTK02": {
+    "symbol": "TTK02",
+    "companyName": "TTK Prestige",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/domesticappliances/ttkprestige/TTK02",
+    "sector": "domesticappliances"
+  },
+  "SC": {
+    "symbol": "SC",
+    "companyName": "TVS Holdings",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/autoancillaries/tvsholdings/SC",
+    "sector": "autoancillaries"
+  },
+  "TVS": {
+    "symbol": "TVS",
+    "companyName": "TVS Motor",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/auto23wheelers/tvsmotorcompany/TVS",
+    "sector": "auto23wheelers"
+  },
+  "UCO": {
+    "symbol": "UCO",
+    "companyName": "UCO Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/ucobank/UCO",
+    "sector": "bankspublicsector"
+  },
+  "UTC01": {
+    "symbol": "UTC01",
+    "companyName": "UltraTechCement",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/cementmajor/ultratechcement/UTC01",
+    "sector": "cementmajor"
+  },
+  "UBI01": {
+    "symbol": "UBI01",
+    "companyName": "Union Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/bankspublicsector/unionbankindia/UBI01",
+    "sector": "bankspublicsector"
+  },
+  "UB02": {
+    "symbol": "UB02",
+    "companyName": "United Brewerie",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/breweriesdistilleries/unitedbreweries/UB02",
+    "sector": "breweriesdistilleries"
+  },
+  "US": {
+    "symbol": "US",
+    "companyName": "United Spirits",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/breweriesdistilleries/unitedspirits/US",
+    "sector": "breweriesdistilleries"
+  },
+  "MI4": {
+    "symbol": "MI4",
+    "companyName": "UNO Minda",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/unominda/unominda/MI4",
+    "sector": "unominda"
+  },
+  "UP04": {
+    "symbol": "UP04",
+    "companyName": "UPL",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/upl/UP04",
+    "sector": "chemicals"
+  },
+  "UM01": {
+    "symbol": "UM01",
+    "companyName": "Usha Martin",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steelmediumsmall/ushamartin/UM01",
+    "sector": "steelmediumsmall"
+  },
+  "VI02": {
+    "symbol": "VI02",
+    "companyName": "V-Guard Ind",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electricequipment/vguardindustries/VI02",
+    "sector": "electricequipment"
+  },
+  "VT10": {
+    "symbol": "VT10",
+    "companyName": "Vardhman Text",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/textilesspinningcottonblended/vardhmantextiles/VT10",
+    "sector": "textilesspinningcottonblended"
+  },
+  "VE08": {
+    "symbol": "VE08",
+    "companyName": "Varroc Engineer",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/engineeringheavy/varrocengineering/VE08",
+    "sector": "engineeringheavy"
+  },
+  "VB05": {
+    "symbol": "VB05",
+    "companyName": "Varun Beverages",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/foodprocessing/varunbeverages/VB05",
+    "sector": "foodprocessing"
+  },
+  "VF04": {
+    "symbol": "VF04",
+    "companyName": "Vedant Fashions",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/retailing/vedantfashions/VF04",
+    "sector": "retailing"
+  },
+  "SG": {
+    "symbol": "SG",
+    "companyName": "Vedanta",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/miningminerals/vedanta/SG",
+    "sector": "miningminerals"
+  },
+  "VO01": {
+    "symbol": "VO01",
+    "companyName": "Vinati Organics",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/chemicals/vinatiorganics/VO01",
+    "sector": "chemicals"
+  },
+  "V": {
+    "symbol": "V",
+    "companyName": "Voltas",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/diversified/voltas/V",
+    "sector": "diversified"
+  },
+  "WGS": {
+    "symbol": "WGS",
+    "companyName": "Welspun Corp",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/steeltubespipes/welspuncorp/WGS",
+    "sector": "steeltubespipes"
+  },
+  "WI03": {
+    "symbol": "WI03",
+    "companyName": "Welspun Living",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/welspunliving/welspunliving/WI03",
+    "sector": "welspunliving"
+  },
+  "DIC": {
+    "symbol": "DIC",
+    "companyName": "Westlife Food",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/westlifefood/westlifefoodworld/DIC",
+    "sector": "westlifefood"
+  },
+  "WI": {
+    "symbol": "WI",
+    "companyName": "Whirlpool",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/consumergoodswhitegoods/whirlpoolindia/WI",
+    "sector": "consumergoodswhitegoods"
+  },
+  "W": {
+    "symbol": "W",
+    "companyName": "Wipro",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/wipro/W",
+    "sector": "computerssoftware"
+  },
+  "W05": {
+    "symbol": "W05",
+    "companyName": "Wockhardt",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/pharmaceuticals/wockhardt/W05",
+    "sector": "pharmaceuticals"
+  },
+  "YB": {
+    "symbol": "YB",
+    "companyName": "Yes Bank",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/banksprivatesector/yesbank/YB",
+    "sector": "banksprivatesector"
+  },
+  "ZEE": {
+    "symbol": "ZEE",
+    "companyName": "Zee Entertain",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/mediaentertainment/zeeentertainmententerprises/ZEE",
+    "sector": "mediaentertainment"
+  },
+  "ZT01": {
+    "symbol": "ZT01",
+    "companyName": "Zen Tech",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/zentech/zentechnologies/ZT01",
+    "sector": "zentech"
+  },
+  "ZT02": {
+    "symbol": "ZT02",
+    "companyName": "Zensar Tech",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/computerssoftware/zensartechnologies/ZT02",
+    "sector": "computerssoftware"
+  },
+  "WAB": {
+    "symbol": "WAB",
+    "companyName": "ZFCVINDIA",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/zfcvindia/zfcommercialvehiclecontrolsystemsindia/WAB",
+    "sector": "zfcvindia"
+  },
+  "CHC": {
+    "symbol": "CHC",
+    "companyName": "Zydus Life",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/zyduslife/zyduslifesciences/CHC",
+    "sector": "zyduslife"
+  },
+  "ZW01": {
+    "symbol": "ZW01",
+    "companyName": "Zydus Wellness",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/vanaspatioils/zyduswellness/ZW01",
+    "sector": "vanaspatioils"
+  },
+  "IE09": {
+    "symbol": "IE09",
+    "companyName": "Insolation Ener",
+    "url": "https://www.moneycontrol.com/india/stockpricequote/electronicscomponents/insolationener/IE09",
+    "sector": "electronicscomponents"
+  }
+}

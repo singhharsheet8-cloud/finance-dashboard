@@ -1,0 +1,596 @@
+{
+  "file": "IDBI India Top 100 Equity Fund - Direct Plan - Growth Risk Ratios _ IDBI Mutual Fund Risk Ratios - Moneycontrol.html",
+  "jsonData": [
+    {
+      "size": 656,
+      "keys": [
+        "@context",
+        "@type",
+        "name",
+        "description",
+        "keywords",
+        "speakable",
+        "url"
+      ],
+      "sample": "{\"@context\":\"https://schema.org/\",\"@type\":\"WebPage\",\"name\":\"IDBI India Top 100 Equity Fund - Direct Plan - Growth Risk Ratios | IDBI Mutual Fund Risk Ratios - Moneycontrol\",\"description\":\"Get risk adjusted return analysis for IDBI India Top 100 Equity Fund. Understand and compare data with category ratios. Get various ratios like beta, alpha, sharpe ratio, treynor ratio etc calculated on daily returns of last 3 years.\",\"keywords\":\"\",\"speakable\":{\"@type\":\"SpeakableSpecification\"},\"url\":\"https://w"
+    },
+    {
+      "size": 1101,
+      "keys": [
+        "@context",
+        "@type",
+        "itemListElement"
+      ],
+      "sample": "{\"@context\":\"http://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.moneycontrol.com/\",\"name\":\"Moneycontrol\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https://www.moneycontrol.com/mutualfundindia/\",\"name\":\"Mutual Funds\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/large-cap-fund.html\",\"name\":\"Large Cap Fund\"}},{\"@type\":\"ListItem\",\"position\":4,\"ite"
+    }
+  ],
+  "tables": [
+    {
+      "index": 0,
+      "rows": 1,
+      "headers": [],
+      "sampleRows": [
+        [
+          ""
+        ]
+      ]
+    }
+  ],
+  "metrics": {
+    "element_0": {
+      "tag": "CIRCLE",
+      "attrs": {
+        "data-name": "Ellipse 745 copy 2"
+      },
+      "text": ""
+    },
+    "element_1": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Shape 37 copy 2"
+      },
+      "text": ""
+    },
+    "element_2": {
+      "tag": "CIRCLE",
+      "attrs": {
+        "data-name": "Ellipse 745 copy 2"
+      },
+      "text": ""
+    },
+    "element_3": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Shape 37 copy 2"
+      },
+      "text": ""
+    },
+    "element_4": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Union 9"
+      },
+      "text": ""
+    },
+    "element_5": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_6": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_7": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_8": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_9": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_10": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_11": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_12": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_13": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_14": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_15": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_16": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_17": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_18": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_19": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_20": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_21": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_22": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_23": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_24": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_25": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_26": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_27": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_28": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_29": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_30": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_31": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_32": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_33": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_34": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_35": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_36": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_37": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_38": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_39": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_40": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_41": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_42": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_43": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_44": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_45": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_46": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_47": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_48": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_49": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_50": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_51": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Group 2"
+      },
+      "text": ""
+    },
+    "element_52": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 1"
+      },
+      "text": ""
+    },
+    "element_53": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 2"
+      },
+      "text": ""
+    },
+    "element_54": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Polygon 1"
+      },
+      "text": ""
+    },
+    "element_55": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 331"
+      },
+      "text": ""
+    },
+    "element_56": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 642"
+      },
+      "text": ""
+    },
+    "element_57": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 643"
+      },
+      "text": ""
+    },
+    "element_58": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 331"
+      },
+      "text": ""
+    },
+    "element_59": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 642"
+      },
+      "text": ""
+    },
+    "element_60": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 643"
+      },
+      "text": ""
+    },
+    "element_61": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 1532"
+      },
+      "text": ""
+    },
+    "element_62": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 1533"
+      },
+      "text": ""
+    },
+    "element_63": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 15"
+      },
+      "text": ""
+    },
+    "element_64": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 31"
+      },
+      "text": ""
+    },
+    "element_65": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Campaign Advertising"
+      },
+      "text": ""
+    },
+    "element_66": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1884"
+      },
+      "text": ""
+    },
+    "element_67": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1886"
+      },
+      "text": ""
+    },
+    "element_68": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1885"
+      },
+      "text": ""
+    },
+    "element_69": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 410"
+      },
+      "text": ""
+    },
+    "element_70": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3591"
+      },
+      "text": ""
+    },
+    "element_71": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1887"
+      },
+      "text": ""
+    },
+    "element_72": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3592"
+      },
+      "text": ""
+    },
+    "element_73": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3594"
+      },
+      "text": ""
+    },
+    "element_74": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3593"
+      },
+      "text": ""
+    },
+    "element_75": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3595"
+      },
+      "text": ""
+    },
+    "element_76": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3597"
+      },
+      "text": ""
+    },
+    "element_77": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3486"
+      },
+      "text": ""
+    }
+  },
+  "selectors": {
+    "NAV": {
+      "selector": "[class*=\"nav\"]",
+      "count": 39,
+      "sample": "English\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tHindi\n\t\t\t\t\t\t\t\tGujarati\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t",
+      "parent": "DIV",
+      "siblings": 7
+    }
+  }
+}

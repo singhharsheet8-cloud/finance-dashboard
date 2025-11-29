@@ -1,0 +1,1166 @@
+{
+  "file": "IDBI India Top 100 Equity Fund - Direct Plan - Growth Returns _ IDBI Mutual Fund Returns - Moneycontrol.html",
+  "jsonData": [
+    {
+      "size": 636,
+      "keys": [
+        "@context",
+        "@type",
+        "name",
+        "description",
+        "keywords",
+        "speakable",
+        "url"
+      ],
+      "sample": "{\"@context\":\"https://schema.org/\",\"@type\":\"WebPage\",\"name\":\"IDBI India Top 100 Equity Fund - Direct Plan - Growth Returns | IDBI Mutual Fund Returns - Moneycontrol\",\"description\":\"Get detailed performance analysis for IDBI India Top 100 Equity Fund. Analyse how fund performed during various bull and bear cycles. Compare Historic Returns, SIP Returns and Quarterly Returns with Nifty50 and category peers.\",\"keywords\":\"\",\"speakable\":{\"@type\":\"SpeakableSpecification\"},\"url\":\"https://www.moneycontrol"
+    },
+    {
+      "size": 1101,
+      "keys": [
+        "@context",
+        "@type",
+        "itemListElement"
+      ],
+      "sample": "{\"@context\":\"http://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.moneycontrol.com/\",\"name\":\"Moneycontrol\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https://www.moneycontrol.com/mutualfundindia/\",\"name\":\"Mutual Funds\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"https://www.moneycontrol.com/mutual-funds/performance-tracker/returns/large-cap-fund.html\",\"name\":\"Large Cap Fund\"}},{\"@type\":\"ListItem\",\"position\":4,\"ite"
+    }
+  ],
+  "tables": [
+    {
+      "index": 0,
+      "rows": 1,
+      "headers": [],
+      "sampleRows": [
+        [
+          ""
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "rows": 12,
+      "headers": [
+        "Period Invested for",
+        "₹10000 Invested on",
+        "Latest Value",
+        "Absolute Returns",
+        "Annualised Returns",
+        "Rank within Category"
+      ],
+      "sampleRows": [
+        [
+          "1 Week",
+          "21-Jul-23",
+          "10006.00",
+          "0.06%",
+          "-",
+          "19/31"
+        ],
+        [
+          "1 Month",
+          "28-Jun-23",
+          "10311.70",
+          "3.12%",
+          "-",
+          "26/31"
+        ],
+        [
+          "3 Month",
+          "28-Apr-23",
+          "10953.60",
+          "9.54%",
+          "-",
+          "26/31"
+        ],
+        [
+          "6 Month",
+          "27-Jan-23",
+          "11313.30",
+          "13.13%",
+          "-",
+          "21/31"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "rows": 6,
+      "headers": [
+        "Period Invested for",
+        "₹1000 SIP Started on",
+        "Investments",
+        "Latest Value",
+        "Absolute Returns",
+        "Annualised Returns"
+      ],
+      "sampleRows": [
+        [
+          "1 Year",
+          "28-Jul-22",
+          "12000",
+          "13360.08",
+          "11.33 %",
+          "21.69 %"
+        ],
+        [
+          "2 Year",
+          "28-Jul-21",
+          "24000",
+          "27506.29",
+          "14.61 %",
+          "13.73 %"
+        ],
+        [
+          "3 Year",
+          "28-Jul-20",
+          "36000",
+          "46360.22",
+          "28.78 %",
+          "17.15 %"
+        ],
+        [
+          "5 Year",
+          "27-Jul-18",
+          "60000",
+          "94116.38",
+          "56.86 %",
+          "18.06 %"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "rows": 8,
+      "headers": [
+        "Category",
+        "1 D",
+        "1 M",
+        "3 M",
+        "6 M",
+        "YTD",
+        "1 Y",
+        "2 Y",
+        "3 Y",
+        "5 Y"
+      ],
+      "sampleRows": [
+        [
+          "This Fund",
+          "0.12%",
+          "3.12%",
+          "9.54%",
+          "13.13%",
+          "9.44%",
+          "16.73%",
+          "12.52%",
+          "23.30%",
+          "14.00%"
+        ],
+        [
+          "Nifty 50",
+          "-0.07%",
+          "3.55%",
+          "9.66%",
+          "11.60%",
+          "8.51%",
+          "16.05%",
+          "11.83%",
+          "20.24%",
+          "11.73%"
+        ],
+        [
+          "Benchmark: Nifty 100 TRI",
+          "0.09%",
+          "3.70%",
+          "10.92%",
+          "11.95%",
+          "7.89%",
+          "15.11%",
+          "11.91%",
+          "21.16%",
+          "12.41%"
+        ],
+        [
+          "Category Average",
+          "0.09%",
+          "3.87%",
+          "10.80%",
+          "14.11%",
+          "10.62%",
+          "18.05%",
+          "11.87%",
+          "21.57%",
+          "12.61%"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "rows": 49,
+      "headers": [
+        "Period",
+        "This Fund",
+        "Nifty 50",
+        "Nifty 100 TRI",
+        "Category Average"
+      ],
+      "sampleRows": [
+        [
+          "2023",
+          "9.44%",
+          "19.48%",
+          "19.64%",
+          "23.31%"
+        ],
+        [
+          "Q4 - \n                                            --\n                                            11.33%\n                                            12.53%\n                                            --\n                                    \n                                                                                                                                                                                                                                                                                                \n                                            Q3 - 2023\n                                            2.01%\n                                            1.07%\n                                            1.40%\n                                            2.78%\n                                    \n                                                                                                                                                                                                                                                                                                \n                                            Q2 - 2023\n                                            11.87%\n                                            10.29%\n                                            10.88%\n                                            8.16%\n                                    \n                                                                                                                                                                                                                                                                                                \n                                            Q1 - 2023\n                                            -4.10%\n                                            -4.60%\n                                            -6.26%\n                                            -2.17%",
+          "Q4 -",
+          "--",
+          "11.33%",
+          "12.53%",
+          "--",
+          "Q3 - 2023",
+          "2.01%",
+          "1.07%",
+          "1.40%",
+          "2.78%",
+          "Q2 - 2023",
+          "11.87%",
+          "10.29%",
+          "10.88%",
+          "8.16%",
+          "Q1 - 2023",
+          "-4.10%",
+          "-4.60%",
+          "-6.26%",
+          "-2.17%"
+        ],
+        [
+          "Q4 -",
+          "--",
+          "11.33%",
+          "12.53%",
+          "--"
+        ],
+        [
+          "Q3 - 2023",
+          "2.01%",
+          "1.07%",
+          "1.40%",
+          "2.78%"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "rows": 4,
+      "headers": [],
+      "sampleRows": [
+        [
+          "Q4 -",
+          "--",
+          "11.33%",
+          "12.53%",
+          "--"
+        ],
+        [
+          "Q3 - 2023",
+          "2.01%",
+          "1.07%",
+          "1.40%",
+          "2.78%"
+        ],
+        [
+          "Q2 - 2023",
+          "11.87%",
+          "10.29%",
+          "10.88%",
+          "8.16%"
+        ],
+        [
+          "Q1 - 2023",
+          "-4.10%",
+          "-4.60%",
+          "-6.26%",
+          "-2.17%"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "rows": 4,
+      "headers": [],
+      "sampleRows": [
+        [
+          "Q4 - 2022",
+          "4.76%",
+          "7.76%",
+          "6.65%",
+          "0.47%"
+        ],
+        [
+          "Q3 - 2022",
+          "10.66%",
+          "8.52%",
+          "9.50%",
+          "3.91%"
+        ],
+        [
+          "Q2 - 2022",
+          "-11.07%",
+          "-10.70%",
+          "-10.91%",
+          "-7.26%"
+        ],
+        [
+          "Q1 - 2022",
+          "-0.21%",
+          "-0.91%",
+          "-1.20%",
+          "0.72%"
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "rows": 4,
+      "headers": [],
+      "sampleRows": [
+        [
+          "Q4 - 2021",
+          "0.14%",
+          "-1.02%",
+          "-0.90%",
+          "0.60%"
+        ],
+        [
+          "Q3 - 2021",
+          "13.43%",
+          "12.36%",
+          "12.04%",
+          "7.22%"
+        ],
+        [
+          "Q2 - 2021",
+          "9.48%",
+          "5.75%",
+          "6.45%",
+          "4.50%"
+        ],
+        [
+          "Q1 - 2021",
+          "5.60%",
+          "4.80%",
+          "4.74%",
+          "2.33%"
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "rows": 4,
+      "headers": [],
+      "sampleRows": [
+        [
+          "Q4 - 2020",
+          "20.43%",
+          "22.46%",
+          "22.04%",
+          "13.50%"
+        ],
+        [
+          "Q3 - 2020",
+          "8.12%",
+          "7.84%",
+          "7.42%",
+          "2.56%"
+        ],
+        [
+          "Q2 - 2020",
+          "20.51%",
+          "24.82%",
+          "24.78%",
+          "12.83%"
+        ],
+        [
+          "Q1 - 2020",
+          "-23.98%",
+          "-29.43%",
+          "-28.89%",
+          "-24.05%"
+        ]
+      ]
+    },
+    {
+      "index": 9,
+      "rows": 4,
+      "headers": [],
+      "sampleRows": [
+        [
+          "Q4 - 2019",
+          "5.37%",
+          "7.12%",
+          "6.70%",
+          "3.56%"
+        ],
+        [
+          "Q3 - 2019",
+          "1.57%",
+          "-3.30%",
+          "-2.88%",
+          "1.58%"
+        ],
+        [
+          "Q2 - 2019",
+          "1.88%",
+          "1.68%",
+          "1.06%",
+          "0.84%"
+        ],
+        [
+          "Q1 - 2019",
+          "4.30%",
+          "6.96%",
+          "6.13%",
+          "5.87%"
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "rows": 4,
+      "headers": [],
+      "sampleRows": [
+        [
+          "Q4 - 2018",
+          "3.13%",
+          "-1.32%",
+          "-0.78%",
+          "0.27%"
+        ],
+        [
+          "Q3 - 2018",
+          "-3.76%",
+          "3.29%",
+          "2.44%",
+          "-3.53%"
+        ],
+        [
+          "Q2 - 2018",
+          "1.75%",
+          "4.36%",
+          "3.15%",
+          "1.63%"
+        ],
+        [
+          "Q1 - 2018",
+          "-4.79%",
+          "-2.14%",
+          "-2.77%",
+          "-4.30%"
+        ]
+      ]
+    },
+    {
+      "index": 11,
+      "rows": 4,
+      "headers": [],
+      "sampleRows": [
+        [
+          "Q4 - 2017",
+          "4.61%",
+          "5.84%",
+          "6.61%",
+          "7.80%"
+        ],
+        [
+          "Q3 - 2017",
+          "2.92%",
+          "2.54%",
+          "2.87%",
+          "3.41%"
+        ],
+        [
+          "Q2 - 2017",
+          "6.02%",
+          "3.06%",
+          "3.22%",
+          "4.78%"
+        ],
+        [
+          "Q1 - 2017",
+          "14.15%",
+          "12.16%",
+          "12.85%",
+          "13.18%"
+        ]
+      ]
+    },
+    {
+      "index": 12,
+      "rows": 4,
+      "headers": [],
+      "sampleRows": [
+        [
+          "Q4 - 2016",
+          "-8.32%",
+          "-6.39%",
+          "-6.71%",
+          "-6.14%"
+        ],
+        [
+          "Q3 - 2016",
+          "6.08%",
+          "3.40%",
+          "4.42%",
+          "5.75%"
+        ],
+        [
+          "Q2 -",
+          "--",
+          "7.45%",
+          "7.75%",
+          "--"
+        ],
+        [
+          "Q1 -",
+          "--",
+          "-2.82%",
+          "-3.52%",
+          "--"
+        ]
+      ]
+    },
+    {
+      "index": 13,
+      "rows": 4,
+      "headers": [
+        "Period",
+        "This Fund",
+        "Nifty 50",
+        "Nifty 100 TRI",
+        "Category Average"
+      ],
+      "sampleRows": [
+        [
+          "Q2 - 2020",
+          "20.51%",
+          "24.82%",
+          "24.78%",
+          "12.83%"
+        ],
+        [
+          "Q4 - 2020",
+          "20.43%",
+          "22.46%",
+          "22.04%",
+          "13.5%"
+        ],
+        [
+          "Q1 - 2017",
+          "14.15%",
+          "12.16%",
+          "12.85%",
+          "13.18%"
+        ]
+      ]
+    },
+    {
+      "index": 14,
+      "rows": 4,
+      "headers": [
+        "Period",
+        "This Fund",
+        "Nifty 50",
+        "Nifty 100 TRI",
+        "Category Average"
+      ],
+      "sampleRows": [
+        [
+          "Q1 - 2020",
+          "-23.98%",
+          "-29.43%",
+          "-28.89%",
+          "-24.05%"
+        ],
+        [
+          "Q2 - 2022",
+          "-11.07%",
+          "-10.70%",
+          "-10.91%",
+          "-7.26%"
+        ],
+        [
+          "Q4 - 2016",
+          "-8.32%",
+          "-6.39%",
+          "-6.71%",
+          "-6.14%"
+        ]
+      ]
+    }
+  ],
+  "metrics": {
+    "element_0": {
+      "tag": "CIRCLE",
+      "attrs": {
+        "data-name": "Ellipse 745 copy 2"
+      },
+      "text": ""
+    },
+    "element_1": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Shape 37 copy 2"
+      },
+      "text": ""
+    },
+    "element_2": {
+      "tag": "CIRCLE",
+      "attrs": {
+        "data-name": "Ellipse 745 copy 2"
+      },
+      "text": ""
+    },
+    "element_3": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Shape 37 copy 2"
+      },
+      "text": ""
+    },
+    "element_4": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Union 9"
+      },
+      "text": ""
+    },
+    "element_5": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_6": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_7": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_8": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_9": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_10": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_11": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_12": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_13": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_14": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_15": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_16": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_17": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_18": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_19": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_20": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_21": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_22": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_23": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_24": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_25": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_26": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_27": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_28": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_29": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_30": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_31": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_32": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_33": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_34": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_35": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_36": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_37": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_38": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_39": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_40": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_41": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_42": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_43": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_44": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_45": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_46": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_47": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_48": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_49": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 2"
+      },
+      "text": ""
+    },
+    "element_50": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Layer 1"
+      },
+      "text": ""
+    },
+    "element_51": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Group 2"
+      },
+      "text": ""
+    },
+    "element_52": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 1"
+      },
+      "text": ""
+    },
+    "element_53": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 2"
+      },
+      "text": ""
+    },
+    "element_54": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Polygon 1"
+      },
+      "text": ""
+    },
+    "element_55": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 331"
+      },
+      "text": ""
+    },
+    "element_56": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 642"
+      },
+      "text": ""
+    },
+    "element_57": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 643"
+      },
+      "text": ""
+    },
+    "element_58": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 331"
+      },
+      "text": ""
+    },
+    "element_59": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 642"
+      },
+      "text": ""
+    },
+    "element_60": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 643"
+      },
+      "text": ""
+    },
+    "element_61": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 1532"
+      },
+      "text": ""
+    },
+    "element_62": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 1533"
+      },
+      "text": ""
+    },
+    "element_63": {
+      "tag": "LINE",
+      "attrs": {
+        "data-name": "Line 15"
+      },
+      "text": ""
+    },
+    "element_64": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 31"
+      },
+      "text": ""
+    },
+    "element_65": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Campaign Advertising"
+      },
+      "text": ""
+    },
+    "element_66": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1884"
+      },
+      "text": ""
+    },
+    "element_67": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1886"
+      },
+      "text": ""
+    },
+    "element_68": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1885"
+      },
+      "text": ""
+    },
+    "element_69": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Ellipse 410"
+      },
+      "text": ""
+    },
+    "element_70": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3591"
+      },
+      "text": ""
+    },
+    "element_71": {
+      "tag": "G",
+      "attrs": {
+        "data-name": "Rectangle 1887"
+      },
+      "text": ""
+    },
+    "element_72": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3592"
+      },
+      "text": ""
+    },
+    "element_73": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3594"
+      },
+      "text": ""
+    },
+    "element_74": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3593"
+      },
+      "text": ""
+    },
+    "element_75": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3595"
+      },
+      "text": ""
+    },
+    "element_76": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3597"
+      },
+      "text": ""
+    },
+    "element_77": {
+      "tag": "PATH",
+      "attrs": {
+        "data-name": "Path 3486"
+      },
+      "text": ""
+    }
+  },
+  "selectors": {
+    "NAV": {
+      "selector": "[class*=\"nav\"]",
+      "count": 39,
+      "sample": "English\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tHindi\n\t\t\t\t\t\t\t\tGujarati\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t",
+      "parent": "DIV",
+      "siblings": 7
+    },
+    "Returns": {
+      "selector": "[class*=\"return\"]",
+      "count": 2,
+      "sample": "Period Invested for\n          ₹10000 Invested on\n          Latest Value\n          Absolute Returns\n ",
+      "parent": "DIV",
+      "siblings": 5
+    }
+  }
+}
