@@ -268,3 +268,4 @@ curl "http://localhost:3000/api/nse/ipos" | jq '.[0] | {
 
 **Status**: MF data extraction confirmed ✅ | Stocks & IPOs testing in progress ⚠️
 
+

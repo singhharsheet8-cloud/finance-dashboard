@@ -220,3 +220,4 @@ curl "http://localhost:3000/api/stocks/detailed?symbol=SRF"
 
 **Status**: Ready to use! The scraper will automatically extract ALL metrics from Moneycontrol using Puppeteer.
 
+

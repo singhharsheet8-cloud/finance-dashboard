@@ -290,22 +290,22 @@ function extractBasicInfo($: cheerio.CheerioAPI, html: string, data: any) {
 
 function extractReturnsFromTables($: cheerio.CheerioAPI, data: any) {
   // Find returns table (from IDBI analysis: Table with headers like "1 M", "3 M", "1 Y", "3 Y", "5 Y")
-  $('table').each((_, table) => {
+  $('table').each((_: any, table: any) => {
     const $table = $(table);
     const headers: string[] = [];
-    $table.find('th').each((_, th) => {
+    $table.find('th').each((_: any, th: any) => {
       headers.push($(th).text().trim());
     });
     
     // Check if this is the returns comparison table
     if (headers.some(h => /1\s*M|3\s*M|1\s*Y|3\s*Y|5\s*Y/i.test(h))) {
-      $table.find('tr').each((_, row) => {
+      $table.find('tr').each((_: any, row: any) => {
         const $row = $(row);
         const rowText = $row.text();
         
         // Look for "This Fund" row
         if (/This Fund|Fund/i.test(rowText)) {
-          $row.find('td').each((j, cell) => {
+          $row.find('td').each((j, cell: any) => {
             const header = headers[j] || '';
             const value = $(cell).text().trim();
             const match = value.match(/([+-]?[\d.]+)%/);
@@ -328,7 +328,7 @@ function extractReturnsFromTables($: cheerio.CheerioAPI, data: any) {
   });
   
   // Also check for returns in divs with classes (from IDBI HTML)
-  $('.prcntreturn, .scheme_per_amt').each((_, el) => {
+  $('.prcntreturn, .scheme_per_amt').each((_: any, el: any) => {
     const $el = $(el);
     const text = $el.text();
     const match = text.match(/([+-]?[\d.]+)%/);
@@ -350,13 +350,13 @@ function extractReturnsFromTables($: cheerio.CheerioAPI, data: any) {
 
 function extractSIPReturnsFromTables($: cheerio.CheerioAPI, data: any) {
   // Find SIP returns table
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const rowText = $row.text();
     const cells = $row.find('td');
     
     if (/3\s*Year|3Y/i.test(rowText)) {
-      const annualised = cells.filter((_, cell) => {
+      const annualised = cells.filter((_, cell: any) => {
         const text = $(cell).text();
         return text.includes('%') && !text.includes('Rank');
       }).last().text();
@@ -365,7 +365,7 @@ function extractSIPReturnsFromTables($: cheerio.CheerioAPI, data: any) {
     }
     
     if (/5\s*Year|5Y/i.test(rowText)) {
-      const annualised = cells.filter((_, cell) => {
+      const annualised = cells.filter((_, cell: any) => {
         const text = $(cell).text();
         return text.includes('%') && !text.includes('Rank');
       }).last().text();
@@ -374,7 +374,7 @@ function extractSIPReturnsFromTables($: cheerio.CheerioAPI, data: any) {
     }
     
     if (/10\s*Year|10Y/i.test(rowText)) {
-      const annualised = cells.filter((_, cell) => {
+      const annualised = cells.filter((_, cell: any) => {
         const text = $(cell).text();
         return text.includes('%') && !text.includes('Rank');
       }).last().text();
@@ -386,7 +386,7 @@ function extractSIPReturnsFromTables($: cheerio.CheerioAPI, data: any) {
 
 function extractFromEmbeddedData($: cheerio.CheerioAPI, html: string, data: any) {
   // Look for JSON data in script tags
-  $('script').each((_, script) => {
+  $('script').each((_: any, script: any) => {
     const content = $(script).html() || '';
     if (content.includes('var') && content.includes('data')) {
       // Try to extract data from JavaScript variables
@@ -401,7 +401,7 @@ function extractFromEmbeddedData($: cheerio.CheerioAPI, html: string, data: any)
 
 function extractFromClassSelectors($: cheerio.CheerioAPI, data: any) {
   // Moneycontrol uses specific class patterns
-  $('[class*="return"], [class*="nav"], [class*="aum"]').each((_, el) => {
+  $('[class*="return"], [class*="nav"], [class*="aum"]').each((_: any, el: any) => {
     const $el = $(el);
     const text = $el.text();
     const classes = $el.attr('class') || '';
@@ -428,7 +428,7 @@ function extractReturnsFromReturnsPage($: cheerio.CheerioAPI, data: any) {
 
 function extractRiskRatiosFromRiskPage($: cheerio.CheerioAPI, data: any) {
   // Extract risk ratios from Risk Analysis page
-  $('table tr, .risk_ratio').each((_, row) => {
+  $('table tr, .risk_ratio').each((_: any, row: any) => {
     const $row = $(row);
     const rowText = $row.text();
     const cells = $row.find('td');
@@ -463,7 +463,7 @@ function extractRiskRatiosFromRiskPage($: cheerio.CheerioAPI, data: any) {
 
 function extractAllocationsFromPortfolioPage($: cheerio.CheerioAPI, data: any) {
   // Extract allocations from Portfolio page
-  $('table tr, .allocation').each((_, row) => {
+  $('table tr, .allocation').each((_: any, row: any) => {
     const $row = $(row);
     const rowText = $row.text();
     const cells = $row.find('td');
@@ -502,7 +502,7 @@ function extractStockBasicInfo($: cheerio.CheerioAPI, html: string, data: any) {
 }
 
 function extractStockPriceMetrics($: cheerio.CheerioAPI, data: any) {
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const rowText = $row.text();
     const cells = $row.find('td');
@@ -522,7 +522,7 @@ function extractStockPriceMetrics($: cheerio.CheerioAPI, data: any) {
 }
 
 function extractStockFundamentalRatios($: cheerio.CheerioAPI, data: any) {
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const rowText = $row.text();
     const cells = $row.find('td');
@@ -542,7 +542,7 @@ function extractStockFundamentalRatios($: cheerio.CheerioAPI, data: any) {
 }
 
 function extractStockFinancialRatios($: cheerio.CheerioAPI, data: any) {
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const rowText = $row.text();
     const cells = $row.find('td');
@@ -567,7 +567,7 @@ function extractStockFinancialRatios($: cheerio.CheerioAPI, data: any) {
 }
 
 function extractStockOwnership($: cheerio.CheerioAPI, data: any) {
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const rowText = $row.text();
     const cells = $row.find('td');
@@ -593,8 +593,3 @@ function extractStockCompanyInfo($: cheerio.CheerioAPI, data: any) {
   const description = $('.company_info, .about_company').first().text().trim();
   if (description) data.description = description;
 }
-
-
-// This scraper uses headless browser to handle JavaScript-rendered content
-
-import { logger } from './logger';

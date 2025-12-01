@@ -53,10 +53,11 @@ export async function GET(request: NextRequest) {
       cacheKey,
       async () => {
         const url = `https://www.moneycontrol.com/india/stockpricequote/${symbol}`;
-        const html = await fetchWithRetry(url, {
+        const response = await fetchWithRetry(url, {
           retry: { maxRetries: 2, initialDelay: 1000 },
         });
-        return parseMoneycontrolStock(html);
+        const html = await response.text();
+        return parseMoneycontrolStock(html, symbol);
       },
       3600000
     );

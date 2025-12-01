@@ -442,3 +442,4 @@ curl "http://localhost:3000/api/stocks/detailed?symbol=SRF" | jq 'keys'
 
 **Status**: ✅ Ready to test! Just run the API calls and tell me what you get.
 
+

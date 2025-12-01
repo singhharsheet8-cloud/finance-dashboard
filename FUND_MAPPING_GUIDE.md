@@ -222,3 +222,4 @@ The URL resolver (`moneycontrol-url-resolver.ts`) automatically uses this mappin
 2. The URL resolver will automatically use it
 3. All fund scraping will now have accurate URLs!
 
+

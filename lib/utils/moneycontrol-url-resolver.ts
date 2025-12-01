@@ -150,7 +150,7 @@ export async function getMoneycontrolURLs(schemeCode: string, fundName?: string)
   }
   
   // Strategy 2: Try to get fund slug from mappings
-  let fundSlug = FUND_NAME_MAPPINGS[schemeCode];
+  let fundSlug: string | null = FUND_NAME_MAPPINGS[schemeCode] || null;
   
   // If not in mapping, try to get from fund name or API
   if (!fundSlug) {
@@ -158,7 +158,7 @@ export async function getMoneycontrolURLs(schemeCode: string, fundName?: string)
       fundSlug = fundNameToSlug(fundName);
     } else {
       // Try to fetch from MFAPI.in
-      fundSlug = await getFundSlugFromName(schemeCode) || null;
+      fundSlug = await getFundSlugFromName(schemeCode);
     }
   }
   
@@ -189,16 +189,9 @@ export async function getMoneycontrolURLs(schemeCode: string, fundName?: string)
   if (mcSchemeCode !== schemeCode) {
     urls.push(`https://www.moneycontrol.com/mutual-funds/nav/${mcSchemeCode}`);
   }
-  
-  // Pattern 5: Try with different scheme code formats
-  if (mcSchemeCode !== schemeCode) {
-    urls.push(`https://www.moneycontrol.com/mutual-funds/nav/${mcSchemeCode}`);
-  }
 
   // Remove duplicates and return
-  return [...new Set(urls)];
-  
-  return urls;
+  return Array.from(new Set(urls));
 }
 
 /**

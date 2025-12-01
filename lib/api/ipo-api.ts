@@ -95,7 +95,7 @@ function getMockUpcomingIPOs(): IPOData[] {
       openDate: new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
       closeDate: new Date(Date.now() + 10 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
       listingDate: new Date(Date.now() + 20 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
-      status: 'upcoming',
+      status: 'upcoming' as const,
       sector: 'Technology',
     },
   ];
@@ -119,7 +119,7 @@ function getMockPastIPOs(limit: number): IPOData[] {
       },
       listingGain: 25.5,
       currentPrice: 238.50,
-      status: 'listed',
+      status: 'listed' as const,
       sector: 'Financial Services',
     },
   ].slice(0, limit);

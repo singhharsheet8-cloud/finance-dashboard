@@ -41,22 +41,22 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
   
   // ========== RETURNS TABLE (Table index 3 from analysis) ==========
   // Headers: Category, 1 D, 1 M, 3 M, 6 M, YTD, 1 Y, 2 Y, 3 Y, 5 Y
-  $('table').each((_, table) => {
+  $('table').each((_: any, table: any) => {
     const $table = $(table);
     const headers: string[] = [];
-    $table.find('th').each((_, th) => {
+    $table.find('th').each((_: any, th: any) => {
       headers.push($(th).text().trim());
     });
     
     // Check if this is the returns comparison table
     if (headers.some(h => /1\s*M|3\s*M|1\s*Y|3\s*Y|5\s*Y/i.test(h))) {
-      $table.find('tr').each((_, row) => {
+      $table.find('tr').each((_: any, row: any) => {
         const $row = $(row);
         const rowText = $row.text();
         
         // Look for "This Fund" row
         if (/This Fund|Fund/i.test(rowText) && !/Category|Benchmark|Nifty/i.test(rowText)) {
-          $row.find('td').each((j, cell) => {
+          $row.find('td').each((j, cell: any) => {
             const header = headers[j] || '';
             const value = $(cell).text().trim();
             const match = value.match(/([+-]?[\d.]+)%/);
@@ -81,16 +81,16 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
   
   // ========== SIP RETURNS TABLE (Table index 2 from analysis) ==========
   // Headers: Period Invested for, Annualised Returns
-  $('table').each((_, table) => {
+  $('table').each((_: any, table: any) => {
     const $table = $(table);
     const headers: string[] = [];
-    $table.find('th').each((_, th) => {
+    $table.find('th').each((_: any, th: any) => {
       headers.push($(th).text().trim());
     });
     
     // Check if this is the SIP returns table
     if (headers.some(h => /SIP|Annualised|Period Invested/i.test(h))) {
-      $table.find('tr').each((_, row) => {
+      $table.find('tr').each((_: any, row: any) => {
         const $row = $(row);
         const rowText = $row.text();
         const cells = $row.find('td');
@@ -123,7 +123,7 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
   
   // ========== ABSOLUTE RETURNS TABLE (Table index 1) ==========
   // Headers: Period Invested for, Annualised Returns
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const cells = $row.find('td');
     const rowText = $row.text();
@@ -142,7 +142,7 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
     for (const [period, key] of Object.entries(periodMap)) {
       if (rowText.includes(period)) {
         // Look for Annualised Returns column (usually last column)
-        const annualisedText = cells.filter((_, cell) => {
+        const annualisedText = cells.filter((_, cell: any) => {
           const text = $(cell).text();
           return text.includes('%') && !text.includes('Rank');
         }).last().text();
@@ -156,7 +156,7 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
   
   // ========== RETURNS FROM CLASS SELECTORS (from IDBI HTML) ==========
   // Classes like: .prcntreturn, .scheme_per_amt with period classes
-  $('.prcntreturn, .scheme_per_amt').each((_, el) => {
+  $('.prcntreturn, .scheme_per_amt').each((_: any, el: any) => {
     const $el = $(el);
     const text = $el.text();
     const match = text.match(/([+-]?[\d.]+)%/);
@@ -208,7 +208,7 @@ export function extractRiskRatiosFromIDBIStructure(html: string): any {
   
   // Method 1: Extract from ul.risk_ratios (common structure on Moneycontrol)
   // Structure: <ul class="risk_ratios"><li><h3>Label</h3><div class="percentage"><span>value</span>...</div></li></ul>
-  $('ul.risk_ratios li, ul[class*="risk"] li').each((_, li) => {
+  $('ul.risk_ratios li, ul[class*="risk"] li').each((_: any, li: any) => {
     const $li = $(li);
     
     // Get label from h3 element
@@ -254,8 +254,9 @@ export function extractRiskRatiosFromIDBIStructure(html: string): any {
     }
     
     // Fallback: Extract from text if percentage div structure not found
-    if (Object.keys(data).length === 0 || !$percentage.length) {
-      const text = $li.text();
+    // Also try if we didn't find the specific metric yet
+    const text = $li.text();
+    if (text) {
       const ratioMap: { [key: string]: string } = {
         'Beta': 'beta',
         'Sharpe': 'sharpeRatio',
@@ -275,9 +276,22 @@ export function extractRiskRatiosFromIDBIStructure(html: string): any {
       
       for (const [label, key] of Object.entries(ratioMap)) {
         if (text.includes(label) && !data[key]) {
-          const match = text.match(new RegExp(`${label.replace(/[()]/g, '\\$&')}[:\\s]*([+-]?[\\d.]+)`, 'i'));
-          if (match) {
-            data[key] = parseFloat(match[1]);
+          // Try multiple patterns
+          const patterns = [
+            new RegExp(`${label.replace(/[()]/g, '\\$&')}[:\\s]*([+-]?[\\d.]+)`, 'i'),
+            new RegExp(`${label.replace(/[()]/g, '\\$&')}[^0-9]*([+-]?[\\d.]+)`, 'i'),
+            new RegExp(`([+-]?[\\d.]+)[^0-9]*${label.replace(/[()]/g, '\\$&')}`, 'i'),
+          ];
+          
+          for (const pattern of patterns) {
+            const match = text.match(pattern);
+            if (match) {
+              const value = parseFloat(match[1]);
+              if (!isNaN(value)) {
+                data[key] = value;
+                break;
+              }
+            }
           }
         }
       }
@@ -285,7 +299,7 @@ export function extractRiskRatiosFromIDBIStructure(html: string): any {
   });
   
   // Method 2: Extract from tables (more reliable)
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const cells = $row.find('td, th');
     const rowText = $row.text();
@@ -311,7 +325,7 @@ export function extractRiskRatiosFromIDBIStructure(html: string): any {
     for (const [label, key] of Object.entries(ratioMap)) {
       if (rowText.includes(label) && !data[key]) {
         // Try to find value in cells
-        cells.each((i, cell) => {
+        cells.each((i: any, cell: any) => {
           const cellText = $(cell).text().trim();
           // Check if this cell contains the label
           if (cellText.includes(label)) {
@@ -343,7 +357,7 @@ export function extractRiskRatiosFromIDBIStructure(html: string): any {
   });
   
   // Method 3: Extract from divs with risk ratio classes
-  $('div[class*="risk"], div[class*="ratio"]').each((_, div) => {
+  $('div[class*="risk"], div[class*="ratio"]').each((_: any, div: any) => {
     const $div = $(div);
     const text = $div.text();
     
@@ -397,7 +411,7 @@ export function extractAllocationsFromIDBIStructure(html: string): any {
   const data: any = {};
   
   // Method 1: Extract from tables (most reliable)
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const cells = $row.find('td, th');
     const rowText = $row.text();
@@ -416,7 +430,7 @@ export function extractAllocationsFromIDBIStructure(html: string): any {
     for (const [label, key] of Object.entries(allocationMap)) {
       if (rowText.includes(label) && !data[key]) {
         // Try to find value in cells
-        cells.each((i, cell) => {
+        cells.each((i: any, cell: any) => {
           const cellText = $(cell).text().trim();
           if (cellText.includes(label)) {
             // Get value from next cell
@@ -451,7 +465,7 @@ export function extractAllocationsFromIDBIStructure(html: string): any {
     let top10Total = 0;
     let count = 0;
     
-    $('table tr').each((_, row) => {
+    $('table tr').each((_: any, row: any) => {
       const $row = $(row);
       const cells = $row.find('td');
       const rowText = $row.text();
@@ -459,7 +473,7 @@ export function extractAllocationsFromIDBIStructure(html: string): any {
       // Look for stock holdings table (has % of Total Holdings column)
       if (rowText.includes('% of Total Holdings') || rowText.includes('% of Total')) {
         // This is likely a holdings table
-        cells.each((i, cell) => {
+        cells.each((i: any, cell: any) => {
           const cellText = $(cell).text().trim();
           // Check if this cell contains percentage
           const percentMatch = cellText.match(/([\d.]+)%/);
@@ -470,7 +484,7 @@ export function extractAllocationsFromIDBIStructure(html: string): any {
         });
       } else {
         // Try to extract percentages from any cell
-        cells.each((_, cell) => {
+        cells.each((_: any, cell: any) => {
           const cellText = $(cell).text().trim();
           const percentMatch = cellText.match(/([\d.]+)%/);
           if (percentMatch && count < 10 && parseFloat(percentMatch[1]) > 0.1) {

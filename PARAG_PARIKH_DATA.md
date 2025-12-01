@@ -90,3 +90,4 @@
 4. **Defensive Strategy**: Low turnover (12%) and high large-cap allocation (49.8%) suggest a buy-and-hold approach
 5. **Strong Upside Capture**: 115% upside capture with only 65% downside capture shows excellent risk management
 
+

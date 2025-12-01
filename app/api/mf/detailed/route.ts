@@ -85,6 +85,10 @@ export async function GET(request: NextRequest) {
           // Try comprehensive scraper (fetches NAV, Risk Ratios, and Portfolio pages)
           parsed = await scrapeMoneycontrolComprehensive(schemeCode, fundName);
           
+          // Step 2: Skip Morningstar (user confirmed it's okay if it doesn't work)
+          // GPT web search will be used as fallback for any missing metrics
+          logger.debug(`Skipping Morningstar scraper - using GPT web search as fallback for missing metrics`);
+          
           // If comprehensive scraper didn't get NAV, try aggressive as fallback
           if (!parsed.nav || parsed.nav === 0) {
             logger.warn(`Comprehensive scraper didn't get NAV for ${schemeCode}, trying aggressive scraper`);
@@ -148,7 +152,11 @@ export async function GET(request: NextRequest) {
           shareOfCategoryAUM: parsed.shareOfCategoryAUM,
           expenseRatio: parsed.expenseRatio,
           
-          // Returns (Annualized)
+          // Returns (Annualized) - All periods
+          returns1M: parsed.returns1M || parsed.returns?.returns1M,
+          returns3M: parsed.returns3M || parsed.returns?.returns3M,
+          returns6M: parsed.returns6M || parsed.returns?.returns6M,
+          returns1Y: parsed.returns1Y || parsed.returns?.returns1Y,
           returns3Y: parsed.returns3Y || parsed.returns?.returns3Y,
           returns5Y: parsed.returns5Y || parsed.returns?.returns5Y,
           returns10Y: parsed.returns10Y || parsed.returns?.returns10Y,
@@ -184,6 +192,11 @@ export async function GET(request: NextRequest) {
           
           // Additional fields
           fundManager: parsed.fundManager,
+          launchDate: parsed.launchDate,
+          exitLoad: parsed.exitLoad,
+          minimumSIPAmount: parsed.minimumSIPAmount,
+          minimumInvestmentAmount: parsed.minimumInvestmentAmount,
+          topHoldings: parsed.topHoldings,
         };
         
         // Step: Calculate missing metrics using GPT if needed (ALWAYS try if metrics are missing)

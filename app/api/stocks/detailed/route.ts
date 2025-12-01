@@ -43,7 +43,7 @@ export async function GET(request: NextRequest) {
   
   try {
     // Check cache first (cache for 1 hour)
-    const cacheKey = generateCacheKey('moneycontrol:stock:detailed', symbol, companyName, sector);
+    const cacheKey = generateCacheKey('moneycontrol:stock:detailed', symbol, companyName || undefined, sector || undefined);
     const stockData = await getCachedOrFetch(
       cacheKey,
       async () => {

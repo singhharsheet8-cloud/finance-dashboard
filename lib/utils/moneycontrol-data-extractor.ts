@@ -19,7 +19,7 @@ export function extractJSONData(html: string): any {
   const $ = cheerio.load(html);
   
   // Look for JSON in script tags
-  $('script').each((_, script: any) => {
+  $('script').each((_: any, script: any) => {
     const content = $(script).html() || '';
     
     // Try to find JSON objects
@@ -55,7 +55,7 @@ export function extractDataAttributes($: any): any {
   const data: any = {};
   
   // Look for data attributes
-  $('[data-nav], [data-aum], [data-return], [data-sharpe]').each((_, el: any) => {
+  $('[data-nav], [data-aum], [data-return], [data-sharpe]').each((_: any, el: any) => {
     const $el = $(el);
     const nav = $el.attr('data-nav');
     const aum = $el.attr('data-aum');
@@ -78,11 +78,11 @@ export function extractFromTables($: any): any {
   const data: any = {};
   
   // Find all tables
-  $('table').each((_, table: any) => {
+  $('table').each((_: any, table: any) => {
     const $table = $(table);
     const rows = $table.find('tr');
     
-    rows.each((_, row: any) => {
+    rows.each((_: any, row: any) => {
       const $row = $(row);
       const cells = $row.find('td, th');
       
@@ -149,4 +149,5 @@ export function extractAllData(html: string): any {
   
   return data;
 }
+
 

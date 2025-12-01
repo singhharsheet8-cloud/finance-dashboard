@@ -44,3 +44,4 @@
 
 **Note**: Scraping endpoints may take 10-30 seconds due to external HTTP requests. This is normal and will work in production with Vercel's serverless functions.
 
+

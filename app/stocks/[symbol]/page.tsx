@@ -212,7 +212,7 @@ export default function StockDetailPage() {
         </div>
 
         {/* Charts */}
-        {returnsData && Object.keys(returnsData).some(k => returnsData[k]) && (
+         {returnsData && Object.keys(returnsData).some(k => returnsData[k as keyof typeof returnsData]) && (
           <div className="bg-white dark:bg-surface-dark rounded-card p-6 shadow-card mb-6">
             <h3 className="text-xl font-bold mb-4 text-text-primary-light dark:text-text-primary-dark">
               Returns Performance

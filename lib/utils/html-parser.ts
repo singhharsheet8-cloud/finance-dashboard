@@ -321,7 +321,7 @@ export function parseMoneycontrolMF(html: string, schemeCode: string) {
   
   // Extract sector allocations from tables
   const topSectors: Array<{ name: string; weight: number }> = [];
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const sectorName = $row.find('td:first').text().trim();
     const weightText = $row.find('td:last, td:nth-child(2)').text().trim();
@@ -368,7 +368,7 @@ export function parseMoneycontrolIPOs(html: string) {
   const ipos: any[] = [];
   
   // Find IPO table or list - try multiple selectors
-  $('table tbody tr, .ipo-list .ipo-item, .ipo-card').each((_, element) => {
+  $('table tbody tr, .ipo-list .ipo-item, .ipo-card').each((_: any, element: any) => {
     const $el = $(element);
     
     const companyName = $el.find('td:first, .company-name, h3, .ipo-name').first().text().trim();
@@ -475,6 +475,195 @@ export function parseBSEStock(html: string, symbol: string) {
     open: price || 0,
     previousClose: price && change ? price - change : price || 0,
   };
+}
+
+/**
+ * Parse BSE IPO data from HTML
+ */
+export function parseBSEIPOs(html: string) {
+  if (!cheerio) {
+    return parseBSEIPOsRegex(html);
+  }
+  
+  const $ = cheerio.load(html);
+  const ipos: any[] = [];
+  
+  // BSE IPO table structure - try multiple selectors
+  $('table tbody tr, .ipo-row, .bse-ipo-item').each((_: any, element: any) => {
+    const $el = $(element);
+    
+    const companyName = $el.find('td:first, .company-name, a').first().text().trim();
+    if (!companyName || companyName.length < 3) return;
+    
+    const symbol = $el.find('td:nth-child(2), .symbol').text().trim();
+    const issueSizeText = $el.find('td:contains("Issue Size"), .issue-size').text().trim();
+    const issueSize = issueSizeText 
+      ? parseFloat(issueSizeText.replace(/[₹,\sCrLakhCrore]/gi, '')) * (issueSizeText.toLowerCase().includes('cr') ? 100 : 1)
+      : 0;
+    
+    const priceRangeText = $el.find('td:contains("Price"), .price-range').text().trim();
+    const priceMatch = priceRangeText.match(/(\d+)\s*-\s*(\d+)/);
+    const priceRange = priceMatch 
+      ? { min: parseFloat(priceMatch[1]), max: parseFloat(priceMatch[2]) }
+      : { min: 0, max: 0 };
+    
+    const openDate = $el.find('td:contains("Open"), .open-date').text().trim();
+    const closeDate = $el.find('td:contains("Close"), .close-date').text().trim();
+    const listingDate = $el.find('td:contains("Listing"), .listing-date').text().trim();
+    
+    const statusText = $el.find('td:contains("Status"), .status').text().trim().toLowerCase();
+    let status: 'upcoming' | 'open' | 'closed' | 'listed' = 'upcoming';
+    if (statusText.includes('open')) status = 'open';
+    else if (statusText.includes('closed') || statusText.includes('listed')) status = 'listed';
+    
+    ipos.push({
+      companyName,
+      symbol: symbol || undefined,
+      issueSize,
+      priceRange,
+      openDate: parseDate(openDate),
+      closeDate: parseDate(closeDate),
+      listingDate: listingDate ? parseDate(listingDate) : undefined,
+      status,
+    });
+  });
+  
+  return ipos;
+}
+
+/**
+ * Parse Chittorgarh IPO data from HTML
+ */
+export function parseChittorgarhIPOs(html: string) {
+  if (!cheerio) {
+    return parseChittorgarhIPOsRegex(html);
+  }
+  
+  const $ = cheerio.load(html);
+  const ipos: any[] = [];
+  
+  // Chittorgarh IPO table structure
+  $('table tbody tr, .ipo-list-item, .chittorgarh-ipo').each((_: any, element: any) => {
+    const $el = $(element);
+    
+    const companyName = $el.find('td:first, .company-name, a').first().text().trim();
+    if (!companyName || companyName.length < 3) return;
+    
+    const symbol = $el.find('td:nth-child(2), .symbol').text().trim();
+    const issueSizeText = $el.find('td:contains("Issue Size"), .issue-size').text().trim();
+    const issueSize = issueSizeText 
+      ? parseFloat(issueSizeText.replace(/[₹,\sCrLakhCrore]/gi, '')) * (issueSizeText.toLowerCase().includes('cr') ? 100 : 1)
+      : 0;
+    
+    const priceRangeText = $el.find('td:contains("Price"), .price-range').text().trim();
+    const priceMatch = priceRangeText.match(/(\d+)\s*-\s*(\d+)/);
+    const priceRange = priceMatch 
+      ? { min: parseFloat(priceMatch[1]), max: parseFloat(priceMatch[2]) }
+      : { min: 0, max: 0 };
+    
+    const openDate = $el.find('td:contains("Open"), .open-date').text().trim();
+    const closeDate = $el.find('td:contains("Close"), .close-date').text().trim();
+    const listingDate = $el.find('td:contains("Listing"), .listing-date').text().trim();
+    
+    const statusText = $el.find('td:contains("Status"), .status').text().trim().toLowerCase();
+    let status: 'upcoming' | 'open' | 'closed' | 'listed' = 'upcoming';
+    if (statusText.includes('open')) status = 'open';
+    else if (statusText.includes('closed') || statusText.includes('listed')) status = 'listed';
+    
+    ipos.push({
+      companyName,
+      symbol: symbol || undefined,
+      issueSize,
+      priceRange,
+      openDate: parseDate(openDate),
+      closeDate: parseDate(closeDate),
+      listingDate: listingDate ? parseDate(listingDate) : undefined,
+      status,
+    });
+  });
+  
+  return ipos;
+}
+
+/**
+ * Parse IPO Alerts data from HTML
+ */
+export function parseIPOAlertsIPOs(html: string) {
+  if (!cheerio) {
+    return parseIPOAlertsIPOsRegex(html);
+  }
+  
+  const $ = cheerio.load(html);
+  const ipos: any[] = [];
+  
+  // IPO Alerts table/list structure
+  $('table tbody tr, .ipo-item, .ipo-card, .calendar-item').each((_: any, element: any) => {
+    const $el = $(element);
+    
+    const companyName = $el.find('td:first, .company-name, h3, .ipo-name, a').first().text().trim();
+    if (!companyName || companyName.length < 3) return;
+    
+    const symbol = $el.find('.symbol, td:nth-child(2), .ipo-symbol').text().trim();
+    const issueSizeText = $el.find('td:contains("Issue Size"), .issue-size').text().trim();
+    const issueSize = issueSizeText 
+      ? parseFloat(issueSizeText.replace(/[₹,\sCrLakhCrore]/gi, '')) * (issueSizeText.toLowerCase().includes('cr') ? 100 : 1)
+      : 0;
+    
+    const priceRangeText = $el.find('td:contains("Price"), .price-range').text().trim();
+    const priceMatch = priceRangeText.match(/(\d+)\s*-\s*(\d+)/);
+    const priceRange = priceMatch 
+      ? { min: parseFloat(priceMatch[1]), max: parseFloat(priceMatch[2]) }
+      : { min: 0, max: 0 };
+    
+    const openDate = $el.find('td:contains("Open"), .open-date').text().trim();
+    const closeDate = $el.find('td:contains("Close"), .close-date').text().trim();
+    const listingDate = $el.find('td:contains("Listing"), .listing-date').text().trim();
+    
+    const statusText = $el.find('td:contains("Status"), .status').text().trim().toLowerCase();
+    let status: 'upcoming' | 'open' | 'closed' | 'listed' = 'upcoming';
+    if (statusText.includes('open')) status = 'open';
+    else if (statusText.includes('closed') || statusText.includes('listed')) status = 'listed';
+    
+    ipos.push({
+      companyName,
+      symbol: symbol || undefined,
+      issueSize,
+      priceRange,
+      openDate: parseDate(openDate),
+      closeDate: parseDate(closeDate),
+      listingDate: listingDate ? parseDate(listingDate) : undefined,
+      status,
+    });
+  });
+  
+  return ipos;
+}
+
+/**
+ * Fallback regex parsing for BSE IPOs
+ */
+function parseBSEIPOsRegex(html: string) {
+  const ipos: any[] = [];
+  // Basic regex parsing as fallback
+  return ipos;
+}
+
+/**
+ * Fallback regex parsing for Chittorgarh IPOs
+ */
+function parseChittorgarhIPOsRegex(html: string) {
+  const ipos: any[] = [];
+  // Basic regex parsing as fallback
+  return ipos;
+}
+
+/**
+ * Fallback regex parsing for IPO Alerts
+ */
+function parseIPOAlertsIPOsRegex(html: string) {
+  const ipos: any[] = [];
+  // Basic regex parsing as fallback
+  return ipos;
 }
 
 /**

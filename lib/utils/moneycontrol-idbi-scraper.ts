@@ -13,23 +13,23 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
   
   // Extract from Returns table (Table index 3 from analysis)
   // Headers: Category, 1 D, 1 M, 3 M, 6 M, YTD, 1 Y, 2 Y, 3 Y, 5 Y
-  $('table').each((i, table) => {
+  $('table').each((i: any, table: any) => {
     const $table = $(table);
     const headers: string[] = [];
-    $table.find('th').each((_, th) => {
+    $table.find('th').each((_: any, th: any) => {
       headers.push($(th).text().trim());
     });
     
     // Check if this is the returns comparison table
     if (headers.some(h => h.includes('1 M') || h.includes('3 M') || h.includes('1 Y'))) {
-      $table.find('tr').each((_, row) => {
+      $table.find('tr').each((_: any, row: any) => {
         const $row = $(row);
         const cells = $row.find('td');
         const rowText = $row.text();
         
         // Look for "This Fund" row
         if (rowText.includes('This Fund') || rowText.includes('Fund')) {
-          cells.each((j, cell) => {
+          cells.each((j, cell: any) => {
             const header = headers[j] || '';
             const value = $(cell).text().trim();
             
@@ -70,14 +70,14 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
     // Check if this is the SIP returns table (Table index 2)
     // Headers: Period Invested for, Annualised Returns
     if (headers.some(h => h.includes('SIP') || h.includes('Annualised'))) {
-      $table.find('tr').each((_, row) => {
+      $table.find('tr').each((_: any, row: any) => {
         const $row = $(row);
         const cells = $row.find('td');
         const rowText = $row.text();
         
         // Look for period rows
         if (rowText.includes('3 Year') || rowText.includes('3Y')) {
-          const annualisedCell = cells.filter((_, cell) => {
+          const annualisedCell = cells.filter((_, cell: any) => {
             const idx = $(cell).index();
             return headers[idx]?.includes('Annualised') || idx === cells.length - 1;
           }).last();
@@ -85,7 +85,7 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
           if (match) data.sipReturns3Y = parseFloat(match[1]);
         }
         if (rowText.includes('5 Year') || rowText.includes('5Y')) {
-          const annualisedCell = cells.filter((_, cell) => {
+          const annualisedCell = cells.filter((_, cell: any) => {
             const idx = $(cell).index();
             return headers[idx]?.includes('Annualised') || idx === cells.length - 1;
           }).last();
@@ -93,7 +93,7 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
           if (match) data.sipReturns5Y = parseFloat(match[1]);
         }
         if (rowText.includes('10 Year') || rowText.includes('10Y')) {
-          const annualisedCell = cells.filter((_, cell) => {
+          const annualisedCell = cells.filter((_, cell: any) => {
             const idx = $(cell).index();
             return headers[idx]?.includes('Annualised') || idx === cells.length - 1;
           }).last();
@@ -106,7 +106,7 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
   
   // Extract from absolute returns table (Table index 1)
   // Headers: Period Invested for, Annualised Returns
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const cells = $row.find('td');
     const rowText = $row.text();
@@ -125,7 +125,7 @@ export function extractAllMetricsFromIDBIStructure(html: string, schemeCode: str
     for (const [period, key] of Object.entries(periodMap)) {
       if (rowText.includes(period)) {
         // Look for Annualised Returns column
-        const annualisedText = cells.filter((_, cell) => {
+        const annualisedText = cells.filter((_, cell: any) => {
           const text = $(cell).text();
           return text.includes('%') && !text.includes('Rank');
         }).last().text();
@@ -148,7 +148,7 @@ export function extractRiskRatiosFromIDBIStructure(html: string): any {
   const data: any = {};
   
   // Find all tables
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const cells = $row.find('td');
     const rowText = $row.text();
@@ -195,7 +195,7 @@ export function extractAllocationsFromIDBIStructure(html: string): any {
   const data: any = {};
   
   // Look for allocation tables
-  $('table tr').each((_, row) => {
+  $('table tr').each((_: any, row: any) => {
     const $row = $(row);
     const cells = $row.find('td');
     const rowText = $row.text();
@@ -225,4 +225,5 @@ export function extractAllocationsFromIDBIStructure(html: string): any {
   
   return data;
 }
+
 

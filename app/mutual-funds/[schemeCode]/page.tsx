@@ -195,7 +195,7 @@ export default function MFDetailPage() {
 
         {/* Charts */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
-          {returnsData && Object.keys(returnsData).some(k => returnsData[k]) && (
+          {returnsData && Object.keys(returnsData).some(k => returnsData[k as keyof typeof returnsData]) && (
             <div className="bg-white dark:bg-surface-dark rounded-card p-6 shadow-card">
               <h3 className="text-xl font-bold mb-4 text-text-primary-light dark:text-text-primary-dark">
                 Returns Performance
@@ -204,7 +204,7 @@ export default function MFDetailPage() {
             </div>
           )}
 
-          {riskRatiosData && Object.keys(riskRatiosData).some(k => riskRatiosData[k]) && (
+          {riskRatiosData && Object.keys(riskRatiosData).some(k => riskRatiosData[k as keyof typeof riskRatiosData]) && (
             <div className="bg-white dark:bg-surface-dark rounded-card p-6 shadow-card">
               <h3 className="text-xl font-bold mb-4 text-text-primary-light dark:text-text-primary-dark">
                 Risk Ratios
@@ -213,7 +213,7 @@ export default function MFDetailPage() {
             </div>
           )}
 
-          {allocationsData && Object.keys(allocationsData).some(k => allocationsData[k]) && (
+          {allocationsData && Object.keys(allocationsData).some(k => allocationsData[k as keyof typeof allocationsData]) && (
             <div className="bg-white dark:bg-surface-dark rounded-card p-6 shadow-card">
               <h3 className="text-xl font-bold mb-4 text-text-primary-light dark:text-text-primary-dark">
                 Portfolio Allocations

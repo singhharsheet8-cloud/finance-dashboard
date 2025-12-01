@@ -264,7 +264,7 @@ export async function scrapePerformanceTrackerPage(
       logger.warn(`No funds found in table structure, trying alternative parsing for ${category}`);
       
       // Look for all links to mutual fund pages
-      $('a[href*="/mutual-funds/nav/"], a[href*="/mutual-funds/"]').each((_, link: any) => {
+      $('a[href*="/mutual-funds/nav/"], a[href*="/mutual-funds/"]').each((_: any, link: any) => {
         try {
           const $link = $(link);
           const href = $link.attr('href');

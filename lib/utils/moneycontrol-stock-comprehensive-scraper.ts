@@ -302,13 +302,13 @@ function extractPriceMetrics($: any, html: string, data: any): void {
  */
 function extractFundamentalRatios($: any, html: string, data: any): void {
   // Market Cap - extract from tables with better matching
-  $('table tr, table tbody tr').each((_, row) => {
+  $('table tr, table tbody tr').each((_: any, row: any) => {
     const $row = $(row);
     const cells = $row.find('td, th');
     const rowText = $row.text();
     
     // Look for "Market Cap" in any cell
-    cells.each((i, cell) => {
+    cells.each((i: any, cell: any) => {
       const cellText = $(cell).text().trim();
       if (cellText.includes('Market Cap') || cellText.includes('Mkt Cap')) {
         // Get the value from next cell or last cell
@@ -538,7 +538,7 @@ function extractCompanyInfo($: any, html: string, data: any): void {
   }
   
   // Extract from tables (more reliable) - iterate through all tables
-  $('table tr, table tbody tr').each((_, row) => {
+  $('table tr, table tbody tr').each((_: any, row: any) => {
     const $row = $(row);
     const cells = $row.find('td, th');
     const rowText = $row.text();

@@ -93,3 +93,4 @@ Moneycontrol → Morningstar → GPT-5.1 → Final Data
 - **ET Money**: Good for returns and basic metrics
 - **Groww**: Simple but reliable for basic data
 
+

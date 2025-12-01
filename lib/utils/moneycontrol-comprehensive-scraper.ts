@@ -66,7 +66,7 @@ export async function scrapeMoneycontrolComprehensive(
             !responseHtml.includes('/mc/error')) {
           html = responseHtml;
           workingUrl = url;
-          logger.info(`Successfully fetched ${url} (${html.length} bytes)`);
+          logger.info(`Successfully fetched ${url} (${responseHtml.length} bytes)`);
           break;
         } else {
           logger.debug(`Invalid content from ${url}: status=${response.status}, length=${responseHtml.length}`);
@@ -90,6 +90,7 @@ export async function scrapeMoneycontrolComprehensive(
   // First try IDBI-based extraction (most accurate based on real HTML)
   const idbiData = extractAllMetricsFromIDBIStructure(html, schemeCode);
   Object.assign(data, idbiData);
+  logger.info(`After IDBI extraction: returns1M=${data.returns1M}, returns3M=${data.returns3M}, returns6M=${data.returns6M}, returns1Y=${data.returns1Y}`);
   
   // Also use comprehensive extraction as fallback
   const $ = cheerio.load(html);
@@ -121,7 +122,8 @@ export async function scrapeMoneycontrolComprehensive(
   extractFinancialMetrics($, html, data);
   
   // Extract returns (all periods) - IDBI extractor already did this, but keep as fallback
-  if (!data.returns3Y && !data.returns5Y) {
+  // Always try to extract returns to ensure we get short-term returns (1M, 3M, 6M, 1Y)
+  if (!data.returns1M || !data.returns3M || !data.returns6M || !data.returns1Y) {
     extractReturns($, html, data);
   }
   
@@ -144,18 +146,24 @@ export async function scrapeMoneycontrolComprehensive(
   const idbiAllocations = extractAllocationsFromIDBIStructure(html);
   Object.assign(data, idbiAllocations);
   
-  // Step 5: Try to fetch Risk Ratios page for missing risk metrics
-  // URL pattern: https://www.moneycontrol.com/mutual-funds/nav/{slug}/riskanalysis/{schemeCode}
-  if (!data.sharpeRatio || !data.beta || !data.volatility) {
+  // Step 5: Try to fetch Returns page for missing short-term returns
+  // URL pattern: https://www.moneycontrol.com/mutual-funds/nav/{slug}/returns/{schemeCode}
+  const hasShortTermReturns = data.returns1M && data.returns1M !== 0 &&
+                              data.returns3M && data.returns3M !== 0 &&
+                              data.returns6M && data.returns6M !== 0 &&
+                              data.returns1Y && data.returns1Y !== 0;
+  
+  if (!hasShortTermReturns) {
+    logger.info(`Missing short-term returns (1M=${data.returns1M}, 3M=${data.returns3M}, 6M=${data.returns6M}, 1Y=${data.returns1Y}), fetching Returns page...`);
     try {
       // Extract slug from working URL
       const urlMatch = workingUrl.match(/\/nav\/([^\/]+)\/([^\/]+)$/);
       if (urlMatch) {
         const slug = urlMatch[1];
-        const riskRatiosUrl = `https://www.moneycontrol.com/mutual-funds/nav/${slug}/riskanalysis/${schemeCode}`;
-        logger.info(`Fetching Risk Ratios page: ${riskRatiosUrl}`);
+        const returnsUrl = `https://www.moneycontrol.com/mutual-funds/nav/${slug}/returns/${schemeCode}`;
+        logger.info(`Fetching Returns page: ${returnsUrl}`);
         const axios = (await import('axios')).default;
-        const riskResponse = await axios.get(riskRatiosUrl, {
+        const returnsResponse = await axios.get(returnsUrl, {
           headers: {
             'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
             'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
@@ -166,11 +174,90 @@ export async function scrapeMoneycontrolComprehensive(
           validateStatus: (status) => status < 500,
         });
         
-        if (riskResponse.status === 200 && riskResponse.data && riskResponse.data.length > 1000) {
-          const riskHtml = riskResponse.data;
+        if (returnsResponse.status === 200 && returnsResponse.data && returnsResponse.data.length > 1000) {
+          const returnsHtml = returnsResponse.data;
+          const $returns = cheerio.load(returnsHtml);
+          
+          // Extract returns using IDBI structure (works on Returns page)
+          const returnsData = extractAllMetricsFromIDBIStructure(returnsHtml, schemeCode);
+          Object.assign(data, returnsData);
+          
+          // Also try comprehensive extraction
+          extractReturns($returns, returnsHtml, data);
+          
+          logger.info(`Extracted returns from Returns page: 1M=${data.returns1M}, 3M=${data.returns3M}, 6M=${data.returns6M}, 1Y=${data.returns1Y}`);
+        }
+      }
+    } catch (error) {
+      logger.debug(`Failed to fetch Returns page:`, error as Error);
+    }
+  }
+  
+  // Step 6: Try to fetch Risk Ratios page for missing risk metrics
+  // URL pattern: https://www.moneycontrol.com/mutual-funds/nav/{slug}/riskanalysis/{schemeCode}
+  // Also fetch if Morningstar-typical metrics are missing (they might be on Risk Ratios page)
+  const missingRiskMetrics = !data.sharpeRatio || !data.beta || !data.volatility ||
+                             !data.sortinoRatio || !data.informationRatio || !data.maximumDrawdown ||
+                             !data.upsideCaptureRatio || !data.downsideCaptureRatio;
+  
+  if (missingRiskMetrics) {
+    try {
+      // Extract slug from working URL
+      const urlMatch = workingUrl.match(/\/nav\/([^\/]+)\/([^\/]+)$/);
+      if (urlMatch) {
+        const slug = urlMatch[1];
+        // Try multiple URL patterns for Risk Ratios page
+        const riskRatiosUrls = [
+          `https://www.moneycontrol.com/mutual-funds/nav/${slug}/riskanalysis/${schemeCode}`,
+          `https://www.moneycontrol.com/mutual-funds/${slug}/risk-analysis/${schemeCode}`,
+          `https://www.moneycontrol.com/mutual-funds/nav/${slug}/risk-analysis/${schemeCode}`,
+        ];
+        
+        const axios = (await import('axios')).default;
+        
+        // Try each URL pattern until one works
+        let riskHtml = null;
+        for (const riskRatiosUrl of riskRatiosUrls) {
+          try {
+            logger.info(`Trying Risk Ratios page: ${riskRatiosUrl}`);
+            const riskResponse = await axios.get(riskRatiosUrl, {
+              headers: {
+                'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+                'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+                'Accept-Language': 'en-US,en;q=0.9',
+                'Referer': workingUrl,
+              },
+              timeout: 20000,
+              validateStatus: (status) => status < 500,
+            });
+            
+            if (riskResponse.status === 200 && riskResponse.data && riskResponse.data.length > 1000) {
+              // Check if it's not an error page
+              if (!riskResponse.data.includes('error') && !riskResponse.data.includes('404') && 
+                  !riskResponse.data.includes('Not Found') && riskResponse.data.includes('Risk')) {
+                riskHtml = riskResponse.data;
+                logger.info(`✅ Successfully fetched Risk Ratios page from: ${riskRatiosUrl}`);
+                break;
+              }
+            }
+          } catch (error) {
+            logger.debug(`Failed to fetch Risk Ratios from ${riskRatiosUrl}, trying next...`);
+            continue;
+          }
+        }
+        
+        if (riskHtml) {
           const riskRatios = extractRiskRatiosFromIDBIStructure(riskHtml);
           Object.assign(data, riskRatios);
-          logger.info(`Extracted ${Object.keys(riskRatios).length} risk ratios from Risk Ratios page`);
+          
+          // Also try comprehensive extraction from Risk Ratios page
+          const $risk = cheerio.load(riskHtml);
+          extractRiskRatios($risk, riskHtml, data);
+          extractCaptureRatios($risk, riskHtml, data);
+          
+          logger.info(`Extracted ${Object.keys(riskRatios).length} risk ratios from Risk Ratios page: sortino=${data.sortinoRatio}, infoRatio=${data.informationRatio}, maxDrawdown=${data.maximumDrawdown}, upside=${data.upsideCaptureRatio}, downside=${data.downsideCaptureRatio}`);
+        } else {
+          logger.warn(`Could not fetch valid Risk Ratios page for ${schemeCode} - tried ${riskRatiosUrls.length} URL patterns`);
         }
       }
     } catch (error) {
@@ -178,9 +265,9 @@ export async function scrapeMoneycontrolComprehensive(
     }
   }
   
-  // Step 6: Try to fetch Investment Info page for additional fund details
+  // Step 7: Try to fetch Investment Info page for additional fund details
   // URL pattern: https://www.moneycontrol.com/mutual-funds/{slug}/investment-info/{schemeCode}
-  if (!data.fundManager || !data.launchDate || !data.isin) {
+  if (!data.fundManager || !data.launchDate || !data.isin || !data.exitLoad || !data.minimumSIPAmount || !data.minimumInvestmentAmount) {
     try {
       const urlMatch = workingUrl.match(/\/nav\/([^\/]+)\//);
       if (urlMatch) {
@@ -203,7 +290,7 @@ export async function scrapeMoneycontrolComprehensive(
           const investmentHtml = investmentResponse.data;
           const $investment = cheerio.load(investmentHtml);
           extractAdditionalInfo($investment, investmentHtml, data);
-          logger.info(`Extracted additional info from Investment Info page`);
+          logger.info(`Extracted additional info from Investment Info page: launchDate=${data.launchDate}, exitLoad=${data.exitLoad}, minimumSIPAmount=${data.minimumSIPAmount}, minimumInvestmentAmount=${data.minimumInvestmentAmount}`);
         }
       }
     } catch (error) {
@@ -211,7 +298,7 @@ export async function scrapeMoneycontrolComprehensive(
     }
   }
   
-  // Step 7: Try to fetch Portfolio page for missing allocation metrics
+  // Step 8: Try to fetch Portfolio page for missing allocation metrics
   // URL pattern: https://www.moneycontrol.com/mutual-funds/{slug}/portfolio-overview/{schemeCode}
   if (!data.largeCapAllocation || !data.midCapAllocation || !data.top10HoldingsConcentration || !data.turnoverRatio) {
     try {
@@ -245,6 +332,11 @@ export async function scrapeMoneycontrolComprehensive(
             if (turnoverMatch) {
               data.turnoverRatio = parseFloat(turnoverMatch[1]);
             }
+          }
+          
+          // Extract top holdings from Portfolio page if not already extracted
+          if (!data.topHoldings || (Array.isArray(data.topHoldings) && data.topHoldings.length === 0)) {
+            extractTopHoldings($portfolio, portfolioHtml, data);
           }
           
           logger.info(`Extracted ${Object.keys(allocations).length} allocations from Portfolio page`);
@@ -351,7 +443,7 @@ function extractBasicInfo($: any, html: string, data: any): void {
   // Benchmark - extract from table or select, avoid input field HTML
   if (!data.benchmark || data.benchmark.includes('IndexId') || data.benchmark.includes('value=') || data.benchmark.includes('name=')) {
     // Method 1: Extract from table row
-    $('table tr').each((_, row) => {
+    $('table tr').each((_: any, row: any) => {
       const $row = $(row);
       const text = $row.text();
       if (text.includes('Benchmark') && !data.benchmark) {
@@ -417,7 +509,7 @@ function extractBasicInfo($: any, html: string, data: any): void {
 function extractFinancialMetrics($: any, html: string, data: any): void {
   // AUM - extract from tables first
   if (!data.aum || data.aum === 0) {
-    $('table tr').each((_, row) => {
+    $('table tr').each((_: any, row: any) => {
       const $row = $(row);
       const text = $row.text();
       if ((text.includes('Asset Size') || text.includes('AUM') || text.includes('Fund Size')) && !data.aum) {
@@ -449,7 +541,7 @@ function extractFinancialMetrics($: any, html: string, data: any): void {
   
   // Share of Category AUM
   if (!data.shareOfCategoryAUM) {
-    $('table tr').each((_, row) => {
+    $('table tr').each((_: any, row: any) => {
       const $row = $(row);
       const text = $row.text();
       if ((text.includes('% of Investment') || text.includes('Share')) && !data.shareOfCategoryAUM) {
@@ -477,7 +569,7 @@ function extractFinancialMetrics($: any, html: string, data: any): void {
   
   // Expense Ratio - extract from tables first
   if (!data.expenseRatio) {
-    $('table tr').each((_, row) => {
+    $('table tr').each((_: any, row: any) => {
       const $row = $(row);
       const text = $row.text();
       if ((text.includes('Expense Ratio') || text.includes('TER')) && !data.expenseRatio) {
@@ -503,7 +595,7 @@ function extractFinancialMetrics($: any, html: string, data: any): void {
   
   // Exit Load
   if (!data.exitLoad) {
-    $('table tr').each((_, row) => {
+    $('table tr').each((_: any, row: any) => {
       const $row = $(row);
       const text = $row.text();
       if (text.includes('Exit Load') && !data.exitLoad) {
@@ -559,11 +651,20 @@ function extractReturns($: any, html: string, data: any): void {
     });
   });
   
-  // Also try regex patterns in HTML
-  ['1Y', '3Y', '5Y', '10Y'].forEach(period => {
+  // Also try regex patterns in HTML for all periods
+  const periodPatterns = [
+    { period: '1M', pattern: /1\s*(?:Month|M)[:\s]*([+-]?[\d,]+\.?\d*)%/i },
+    { period: '3M', pattern: /3\s*(?:Month|M)[:\s]*([+-]?[\d,]+\.?\d*)%/i },
+    { period: '6M', pattern: /6\s*(?:Month|M)[:\s]*([+-]?[\d,]+\.?\d*)%/i },
+    { period: '1Y', pattern: /1\s*(?:Year|Y)[:\s]*([+-]?[\d,]+\.?\d*)%/i },
+    { period: '3Y', pattern: /3\s*(?:Year|Y)[:\s]*([+-]?[\d,]+\.?\d*)%/i },
+    { period: '5Y', pattern: /5\s*(?:Year|Y)[:\s]*([+-]?[\d,]+\.?\d*)%/i },
+    { period: '10Y', pattern: /10\s*(?:Year|Y)[:\s]*([+-]?[\d,]+\.?\d*)%/i },
+  ];
+  
+  periodPatterns.forEach(({ period, pattern }) => {
     if (!data[`returns${period}`]) {
-      const regex = new RegExp(`${period}[Yy]ear?[:\s]*([+-]?[\\d,]+\.?\\d*)%`, 'i');
-      const match = html.match(regex);
+      const match = html.match(pattern);
       if (match) {
         data[`returns${period}`] = parseFloat(match[1].replace(/[%,\s]/g, ''));
       }
@@ -707,13 +808,13 @@ function extractSectorAllocations($: any, html: string, data: any): void {
   const sectors: Array<{ name: string; weight: number }> = [];
   
   // Method 1: Look for sector table (has "Sector" in header)
-  $('table').each((_, table) => {
+  $('table').each((_: any, table: any) => {
     const $table = $(table);
     const tableText = $table.text();
     
     // Check if this is a sector allocation table
     if (tableText.includes('Sector') && (tableText.includes('%') || tableText.includes('Total Holdings'))) {
-      $table.find('tr').each((_, row) => {
+      $table.find('tr').each((_: any, row: any) => {
         const $row = $(row);
         const cells = $row.find('td, th');
         
@@ -757,7 +858,7 @@ function extractSectorAllocations($: any, html: string, data: any): void {
   
   // Method 2: Look for sector rows in any table
   if (sectors.length === 0) {
-    $('table tr').each((_, row) => {
+    $('table tr').each((_: any, row: any) => {
       const $row = $(row);
       const cells = $row.find('td');
       const rowText = $row.text();
@@ -799,7 +900,7 @@ function extractTopHoldings($: any, html: string, data: any): void {
   const holdings: Array<{ name: string; weight: number }> = [];
   
   // Method 1: Look for stock holdings table (has "Stock Invested" or "% of Total Holdings")
-  $('table').each((_, table) => {
+  $('table').each((_: any, table: any) => {
     const $table = $(table);
     const tableText = $table.text();
     
@@ -807,7 +908,7 @@ function extractTopHoldings($: any, html: string, data: any): void {
     if ((tableText.includes('Stock Invested') || tableText.includes('Stock') || tableText.includes('Holding')) && 
         (tableText.includes('% of Total Holdings') || tableText.includes('% of Total') || tableText.includes('%'))) {
       
-      $table.find('tr').each((_, row) => {
+      $table.find('tr').each((_: any, row: any) => {
         const $row = $(row);
         const cells = $row.find('td, th');
         const rowText = $row.text();
@@ -866,7 +967,7 @@ function extractTopHoldings($: any, html: string, data: any): void {
         const name = cells.eq(0).text().trim();
         // Look for percentage in any cell
         let weight = 0;
-        cells.each((_, cell) => {
+        cells.each((_: any, cell: any) => {
           const cellText = $(cell).text().trim();
           const weightMatch = cellText.match(/([\d.]+)%/);
           if (weightMatch && parseFloat(weightMatch[1]) > 0.1) {
@@ -904,7 +1005,7 @@ function extractAdditionalInfo($: any, html: string, data: any): void {
     if (managerLi.length > 0) {
       const managerLinks = managerLi.find('a');
       if (managerLinks.length > 0) {
-        const managers = managerLinks.map((_, el) => $(el).text().trim()).get();
+        const managers = managerLinks.map((_: any, el: any) => $(el).text().trim()).get();
         data.fundManager = managers.join(', ');
       } else {
         const managerText = managerLi.text().replace(/Fund manager[^:]*:?\s*/i, '').trim();
@@ -936,19 +1037,44 @@ function extractAdditionalInfo($: any, html: string, data: any): void {
   
   // Launch Date
   if (!data.launchDate) {
-    // Method 1: From <li><span><strong>Launch date</strong>
+    // Method 1: From <li><span><strong>Launch date</strong> – 24-May-2013</span></li>
     const launchLi = $('li:contains("Launch date"), li:contains("Launch Date")').first();
     if (launchLi.length > 0) {
-      const launchText = launchLi.text().replace(/Launch\s+date[^:]*:?\s*/i, '').trim();
-      const dateMatch = launchText.match(/(\d{1,2}[-\/]\w+[-\/]\d{2,4})/);
+      const launchText = launchLi.text();
+      // Match patterns like "Launch date – 24-May-2013" or "Launch date: 24-May-2013"
+      const dateMatch = launchText.match(/Launch\s+date[^0-9]*(\d{1,2}[-\/]\w+[-\/]\d{2,4}|\d{4}[-\/]\d{1,2}[-\/]\d{1,2}|\d{1,2}\s+\w+\s+\d{4})/i);
       if (dateMatch) {
         data.launchDate = dateMatch[1];
+      } else {
+        // Try extracting just the date part after "Launch date"
+        const afterLaunch = launchText.replace(/Launch\s+date[^0-9]*/i, '').trim();
+        const dateMatch2 = afterLaunch.match(/(\d{1,2}[-\/]\w+[-\/]\d{2,4}|\d{4}[-\/]\d{1,2}[-\/]\d{1,2}|\d{1,2}\s+\w+\s+\d{4})/);
+        if (dateMatch2) {
+          data.launchDate = dateMatch2[1];
+        }
       }
     }
     
-    // Method 2: Regex fallback
+    // Method 2: From table cells
     if (!data.launchDate) {
-      const launchMatch = html.match(/Launch\s+date[:\s]*(\d{1,2}[-\/]\w+[-\/]\d{2,4})/i);
+      $('table tr').each((_: any, row: any) => {
+        const $row = $(row);
+        const text = $row.text();
+        if (text.includes('Launch date') || text.includes('Launch Date')) {
+          const cells = $row.find('td');
+          const dateCell = cells.last().text().trim() || cells.eq(1).text().trim();
+          const dateMatch = dateCell.match(/(\d{1,2}[-\/]\d{1,2}[-\/]\d{2,4})|(\d{4}[-\/]\d{1,2}[-\/]\d{1,2})|(\d{1,2}\s+\w+\s+\d{4})/);
+          if (dateMatch) {
+            data.launchDate = dateMatch[0];
+            return false; // Break
+          }
+        }
+      });
+    }
+    
+    // Method 3: Regex fallback
+    if (!data.launchDate) {
+      const launchMatch = html.match(/Launch\s+date[:\s]*(\d{1,2}[-\/]\d{1,2}[-\/]\d{2,4}|\d{4}[-\/]\d{1,2}[-\/]\d{1,2}|\d{1,2}\s+\w+\s+\d{4})/i);
       if (launchMatch) {
         data.launchDate = launchMatch[1];
       }
@@ -980,18 +1106,50 @@ function extractAdditionalInfo($: any, html: string, data: any): void {
   
   // Exit Load
   if (!data.exitLoad) {
-    // Look for exit load section
-    const exitLoadSection = $('h2:contains("Exit Load"), h3:contains("Exit Load")').next('p, div');
-    if (exitLoadSection.length > 0) {
-      const exitLoadText = exitLoadSection.text();
-      // Extract percentage
-      const exitLoadMatch = exitLoadText.match(/([\d.]+)%/);
+    // Method 1: From table cells
+    $('table tr').each((_: any, row: any) => {
+      const $row = $(row);
+      const text = $row.text();
+      if (text.includes('Exit Load') || text.includes('Exit load')) {
+        const cells = $row.find('td');
+        const exitLoadCell = cells.last().text().trim() || cells.eq(1).text().trim();
+        const exitLoadMatch = exitLoadCell.match(/([\d.]+)%/);
+        if (exitLoadMatch) {
+          data.exitLoad = parseFloat(exitLoadMatch[1]);
+          return false; // Break
+        }
+      }
+    });
+    
+    // Method 2: From list items
+    if (!data.exitLoad) {
+      const exitLoadLi = $('li:contains("Exit Load"), li:contains("Exit load")').first();
+      if (exitLoadLi.length > 0) {
+        const exitLoadText = exitLoadLi.text();
+        const exitLoadMatch = exitLoadText.match(/([\d.]+)%/);
+        if (exitLoadMatch) {
+          data.exitLoad = parseFloat(exitLoadMatch[1]);
+        }
+      }
+    }
+    
+    // Method 3: Look for exit load section
+    if (!data.exitLoad) {
+      const exitLoadSection = $('h2:contains("Exit Load"), h3:contains("Exit Load")').next('p, div');
+      if (exitLoadSection.length > 0) {
+        const exitLoadText = exitLoadSection.text();
+        const exitLoadMatch = exitLoadText.match(/([\d.]+)%/);
+        if (exitLoadMatch) {
+          data.exitLoad = parseFloat(exitLoadMatch[1]);
+        }
+      }
+    }
+    
+    // Method 4: Regex fallback
+    if (!data.exitLoad) {
+      const exitLoadMatch = html.match(/Exit\s+Load[:\s]*([\d.]+)%/i);
       if (exitLoadMatch) {
         data.exitLoad = parseFloat(exitLoadMatch[1]);
-      }
-      // Or store the description
-      if (!data.exitLoad && exitLoadText.length < 500) {
-        data.exitLoadDescription = exitLoadText.trim();
       }
     }
   }
@@ -1000,7 +1158,7 @@ function extractAdditionalInfo($: any, html: string, data: any): void {
   if (!data.aum) {
     const aumTable = $('table:contains("Total AUM"), table:contains("AUM")');
     if (aumTable.length > 0) {
-      aumTable.find('tr').each((_, row) => {
+      aumTable.find('tr').each((_: any, row: any) => {
         const $row = $(row);
         const cells = $row.find('td, th');
         const rowText = $row.text();
@@ -1021,22 +1179,168 @@ function extractAdditionalInfo($: any, html: string, data: any): void {
   }
   
   // Minimum SIP Amount
-  const minSipLi = $('li:contains("Min SIP"), li:contains("Minimum SIP")').first();
-  if (minSipLi.length > 0) {
-    const minSipText = minSipLi.text();
-    const minSipMatch = minSipText.match(/₹?\s*([\d,]+)/);
-    if (minSipMatch) {
-      data.minimumSIPAmount = parseFloat(minSipMatch[1].replace(/,/g, ''));
+  if (!data.minimumSIPAmount) {
+    // Method 1: From list items with structure: <li><span><strong>Min SIP amount</strong> - ₹500</span></li>
+    const minSipLi = $('li:contains("Min SIP"), li:contains("Minimum SIP"), li:contains("SIP amount")').first();
+    if (minSipLi.length > 0) {
+      const minSipText = minSipLi.text();
+      // Try to find amount after rupee symbol or dash
+      const sipMatch = minSipText.match(/[₹\-–]\s*([\d,]+)|Min\s+SIP[^0-9]*([\d,]+)/i);
+      if (sipMatch) {
+        const amount = parseFloat((sipMatch[1] || sipMatch[2]).replace(/,/g, ''));
+        if (!isNaN(amount) && amount >= 100 && amount <= 10000) {
+          data.minimumSIPAmount = amount;
+        }
+      }
+    }
+    
+    // Method 2: From table cells
+    if (!data.minimumSIPAmount) {
+      $('table tr').each((_: any, row: any) => {
+        const $row = $(row);
+        const text = $row.text();
+        if ((text.includes('Min SIP') || text.includes('Minimum SIP') || text.includes('SIP Amount')) && !data.minimumSIPAmount) {
+          const cells = $row.find('td');
+          const sipCell = cells.last().text().trim() || cells.eq(1).text().trim();
+          const sipMatch = sipCell.match(/₹?\s*([\d,]+)/);
+          if (sipMatch) {
+            const amount = parseFloat(sipMatch[1].replace(/,/g, ''));
+            if (!isNaN(amount) && amount >= 100 && amount <= 10000) {
+              data.minimumSIPAmount = amount;
+              return false; // Break
+            }
+          }
+        }
+      });
+    }
+    
+    // Method 3: Try from meta description or page text
+    if (!data.minimumSIPAmount || isNaN(data.minimumSIPAmount)) {
+      // Try from meta description
+      const metaDesc = $('meta[name="description"]').attr('content') || '';
+      if (metaDesc.includes('Minimum SIP') || metaDesc.includes('SIP investment')) {
+        const sipMatch = metaDesc.match(/(?:Minimum\s+)?SIP[^0-9]*([\d,]+)/i);
+        if (sipMatch) {
+          const amount = parseFloat(sipMatch[1].replace(/,/g, ''));
+          if (!isNaN(amount) && amount >= 100 && amount <= 10000) {
+            data.minimumSIPAmount = amount;
+          }
+        }
+      }
+    }
+    
+    // Method 4: Regex fallback in full HTML
+    if (!data.minimumSIPAmount) {
+      const sipMatch = html.match(/(?:Min|Minimum)\s+SIP[:\s]*₹?\s*([\d,]+)/i);
+      if (sipMatch) {
+        data.minimumSIPAmount = parseFloat(sipMatch[1].replace(/,/g, ''));
+      }
+    }
+    
+    // Method 5: Try common values (500, 1000, 2000)
+    if (!data.minimumSIPAmount || isNaN(data.minimumSIPAmount)) {
+      // If page mentions SIP but no amount found, try to find any amount near "SIP"
+      const sipContext = html.match(/SIP[^<]{0,100}([\d,]+)/i);
+      if (sipContext) {
+        const amount = parseFloat(sipContext[1].replace(/,/g, ''));
+        if (!isNaN(amount) && amount >= 100 && amount <= 10000) {
+          data.minimumSIPAmount = amount;
+        }
+      }
+    }
+    
+    // Clean up NaN values
+    if (data.minimumSIPAmount && isNaN(data.minimumSIPAmount)) {
+      delete data.minimumSIPAmount;
     }
   }
   
   // Minimum Investment Amount
-  const minInvLi = $('li:contains("Min investment"), li:contains("Minimum investment")').first();
-  if (minInvLi.length > 0) {
-    const minInvText = minInvLi.text();
-    const minInvMatch = minInvText.match(/₹?\s*([\d,]+)/);
-    if (minInvMatch) {
-      data.minimumInvestmentAmount = parseFloat(minInvMatch[1].replace(/,/g, ''));
+  if (!data.minimumInvestmentAmount) {
+    // Method 1: From list items with structure: <li><span><strong>Min investment amount</strong> - ₹5000</span></li>
+    const minInvLi = $('li:contains("Min investment"), li:contains("Minimum investment"), li:contains("investment amount")').first();
+    if (minInvLi.length > 0) {
+      const minInvText = minInvLi.text();
+      // Try to find amount after rupee symbol or dash, or "one time" or "first time"
+      const invMatch = minInvText.match(/[₹\-–]\s*([\d,]+)|Min\s+investment[^0-9]*([\d,]+)|one\s+time[^0-9]*([\d,]+)/i);
+      if (invMatch) {
+        const amount = parseFloat((invMatch[1] || invMatch[2] || invMatch[3]).replace(/,/g, ''));
+        if (!isNaN(amount) && amount >= 500 && amount <= 100000) {
+          data.minimumInvestmentAmount = amount;
+        }
+      }
+    }
+    
+    // Method 2: From table cells
+    if (!data.minimumInvestmentAmount) {
+      $('table tr').each((_: any, row: any) => {
+        const $row = $(row);
+        const text = $row.text();
+        if ((text.includes('Min investment') || text.includes('Minimum investment') || text.includes('Lump Sum')) && !data.minimumInvestmentAmount) {
+          const cells = $row.find('td');
+          const invCell = cells.last().text().trim() || cells.eq(1).text().trim();
+          const invMatch = invCell.match(/₹?\s*([\d,]+)/);
+          if (invMatch) {
+            const amount = parseFloat(invMatch[1].replace(/,/g, ''));
+            if (!isNaN(amount) && amount >= 500 && amount <= 100000) {
+              data.minimumInvestmentAmount = amount;
+              return false; // Break
+            }
+          }
+        }
+      });
+    }
+    
+    // Method 3: Try from meta description or page text
+    if (!data.minimumInvestmentAmount || isNaN(data.minimumInvestmentAmount)) {
+      // Try from meta description
+      const metaDesc = $('meta[name="description"]').attr('content') || '';
+      if (metaDesc.includes('investment')) {
+        const invMatch = metaDesc.match(/investment[^0-9]*([\d,]+)/i);
+        if (invMatch) {
+          const amount = parseFloat(invMatch[1].replace(/,/g, ''));
+          if (!isNaN(amount) && amount >= 100 && amount <= 100000) {
+            data.minimumInvestmentAmount = amount;
+          }
+        }
+      }
+      
+      // Try from page text - look for "Minimum investment" or "Lump sum"
+      if (!data.minimumInvestmentAmount || isNaN(data.minimumInvestmentAmount)) {
+        const invText = html.match(/(?:Min|Minimum)[^0-9]{0,50}investment[^0-9]{0,50}(\d{1,5})/i) ||
+                       html.match(/Lump\s+sum[^0-9]{0,50}(\d{1,5})/i);
+        if (invText) {
+          const amount = parseFloat(invText[1]);
+          if (!isNaN(amount) && amount >= 500 && amount <= 100000) {
+            data.minimumInvestmentAmount = amount;
+          }
+        }
+      }
+    }
+    
+    // Method 4: Regex fallback in full HTML
+    if (!data.minimumInvestmentAmount) {
+      const invMatch = html.match(/(?:Min|Minimum)\s+investment[:\s]*₹?\s*([\d,]+)/i);
+      if (invMatch) {
+        data.minimumInvestmentAmount = parseFloat(invMatch[1].replace(/,/g, ''));
+      }
+    }
+    
+    // Method 5: Try common values (1000, 5000, 10000)
+    if (!data.minimumInvestmentAmount || isNaN(data.minimumInvestmentAmount)) {
+      // If page mentions investment but no amount found, try to find any amount near "investment"
+      const invContext = html.match(/investment[^<]{0,100}([\d,]+)/i);
+      if (invContext) {
+        const amount = parseFloat(invContext[1].replace(/,/g, ''));
+        if (!isNaN(amount) && amount >= 500 && amount <= 100000) {
+          data.minimumInvestmentAmount = amount;
+        }
+      }
+    }
+    
+    // Clean up NaN values
+    if (data.minimumInvestmentAmount && isNaN(data.minimumInvestmentAmount)) {
+      delete data.minimumInvestmentAmount;
     }
   }
   

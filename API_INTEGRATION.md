@@ -240,3 +240,4 @@ export async function getStockQuote(symbol: string, exchange: 'NSE' | 'BSE' = 'N
 - Some APIs may require CORS proxy for browser requests
 - Consider using a backend API route to proxy requests if needed
 
+

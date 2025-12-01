@@ -53,10 +53,11 @@ export async function GET(request: NextRequest) {
       cacheKey,
       async () => {
         const url = `https://www.bseindia.com/stock-share-price/${symbol}`;
-        const html = await fetchWithRetry(url, {
+        const response = await fetchWithRetry(url, {
           retry: { maxRetries: 2, initialDelay: 1000 },
         });
-        return parseBSEStock(html);
+        const html = await response.text();
+        return parseBSEStock(html, symbol);
       },
       3600000
     );

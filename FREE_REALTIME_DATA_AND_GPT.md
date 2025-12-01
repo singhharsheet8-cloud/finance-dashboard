@@ -440,3 +440,4 @@ export async function fetchMarketIndices(): Promise<any> {
 
 **Best Approach:** Pre-fetch free real-time data, then pass to GPT for intelligent calculation.
 
+

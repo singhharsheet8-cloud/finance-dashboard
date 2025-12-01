@@ -2,10 +2,24 @@
 
 import { NextResponse } from 'next/server';
 import { validateEnv } from '@/lib/utils/env';
-import { logger } from '@/lib/utils/logger';
 
 export async function GET() {
-  const health = {
+  const health: {
+    status: string;
+    timestamp: string;
+    uptime: number;
+    environment: string;
+    version: string;
+    checks: {
+      env: ReturnType<typeof validateEnv>;
+      memory: {
+        used: number;
+        total: number;
+        unit: string;
+      };
+      openai?: { status: string; message?: string };
+    };
+  } = {
     status: 'healthy',
     timestamp: new Date().toISOString(),
     uptime: process.uptime(),

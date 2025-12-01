@@ -280,3 +280,4 @@ This document lists ALL data that can be extracted from the provided Moneycontro
 2. Use GPT-5 to calculate/infer missing metrics based on available data
 3. Combine both sources for comprehensive metric coverage
 
+

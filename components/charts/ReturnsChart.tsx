@@ -71,3 +71,4 @@ export default function ReturnsChart({ data, type }: ReturnsChartProps) {
   );
 }
 
+

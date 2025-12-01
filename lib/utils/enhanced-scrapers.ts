@@ -631,7 +631,7 @@ export function extractSectorAllocations($: any, html: string): Array<{ name: st
   ];
   
   for (const selector of tableSelectors) {
-    $(selector).each((_, row: any) => {
+    $(selector).each((_: any, row: any) => {
       if (sectors.length >= 5) return false; // Stop if we have 5
       
       const $row = $(row);
@@ -666,7 +666,7 @@ export function extractSectorAllocations($: any, html: string): Array<{ name: st
 export function extractTopHoldings($: any, html: string): Array<{ name: string; weight: number }> {
   const holdings: Array<{ name: string; weight: number }> = [];
   
-  $('table.holdings tr, .holdings-table tr').each((_, row: any) => {
+  $('table.holdings tr, .holdings-table tr').each((_: any, row: any) => {
     const $row = $(row);
     const name = $row.find('td:first').text().trim();
     const weightText = $row.find('td:nth-child(2)').text().trim();

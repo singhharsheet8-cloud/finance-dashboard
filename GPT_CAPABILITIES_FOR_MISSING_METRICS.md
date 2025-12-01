@@ -252,3 +252,4 @@ Step 4: Returns calculated value or null if data unavailable
 
 **For those, GPT returns `null`** and the system gracefully handles it.
 
+

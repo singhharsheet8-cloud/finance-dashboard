@@ -21,7 +21,7 @@ export function extractStockURLsFromHTML(html: string): StockLink[] {
   const $ = cheerio.load(html);
   
   // Pattern: <a href="https://www.moneycontrol.com/india/stockpricequote/{sector}/{company}/{symbol}" title="Company Name">
-  $('a[href*="stockpricequote"]').each((i, element) => {
+  $('a[href*="stockpricequote"]').each((i: any, element: any) => {
     const $link = $(element);
     const href = $link.attr('href');
     const title = $link.attr('title') || $link.text().trim();

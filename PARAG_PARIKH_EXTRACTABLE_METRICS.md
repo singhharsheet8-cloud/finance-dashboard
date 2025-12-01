@@ -136,3 +136,4 @@ These metrics are calculated by GPT using financial formulas and industry standa
 - **GPT Calculation**: 100% (all metrics calculated)
 - **Overall Coverage**: 100% of CSV metrics
 
+

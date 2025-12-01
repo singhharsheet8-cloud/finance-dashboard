@@ -53,16 +53,43 @@ export async function calculateMissingMFMetrics(
   
   const allMetrics = [...allCSVMetrics, ...additionalMetrics];
   
+  // Metrics that should come from Moneycontrol/Morningstar (don't calculate with GPT if missing)
+  const scraperMetrics = [
+    // Returns - should be from Moneycontrol Returns page
+    'returns1M', 'returns3M', 'returns6M', 'returns1Y', 'returns3Y', 'returns5Y', 'returns10Y',
+    // SIP Returns - should be from Moneycontrol
+    'sipReturns3Y', 'sipReturns5Y', 'sipReturns10Y',
+    // Risk Ratios - should be from Moneycontrol Risk Ratios page or Morningstar
+    'beta', 'volatility', 'sharpeRatio', 'sortinoRatio', 'jensensAlpha', 'treynorRatio', 
+    'informationRatio', 'maximumDrawdown',
+    // Capture Ratios - should be from Morningstar
+    'upsideCaptureRatio', 'downsideCaptureRatio',
+    // Allocations - should be from Moneycontrol Portfolio page
+    'largeCapAllocation', 'midCapAllocation', 'smallCapAllocation', 
+    'top10HoldingsConcentration', 'turnoverRatio',
+    // Investment Info - should be from Moneycontrol Investment Info page
+    'launchDate', 'exitLoad', 'minimumSIPAmount', 'minimumInvestmentAmount',
+    // Portfolio - should be from Moneycontrol Portfolio page
+    'topSectors', 'topHoldings',
+  ];
+  
   const missing = allMetrics.filter(metric => {
     const value = mfData[metric as keyof MutualFund];
-    // Only consider missing if truly undefined/null (not 0, as 0 is a valid value for some metrics)
-    if (value === undefined || value === null) {
+    const isScraperMetric = scraperMetrics.includes(metric);
+    
+    // Check if value exists and is not 0 (for numeric metrics)
+    // For returns, 0 might be valid, but very small values like 0.01 might indicate missing
+    const hasValue = value !== undefined && value !== null && 
+                     (typeof value !== 'number' || (value !== 0 && Math.abs(value) > 0.001));
+    
+    if (!hasValue) {
+      // For scraper metrics, log that they should be scraped but are missing
+      if (isScraperMetric) {
+        logger.debug(`Metric ${metric} should be from scraper but is missing (value: ${value}) - will calculate with GPT as fallback`);
+      }
       return true;
     }
-    // For returns and ratios, 0 might indicate missing data
-    if (metric.includes('return') || metric.includes('Ratio') || metric.includes('Alpha') || metric.includes('Beta')) {
-      return value === 0;
-    }
+    
     return false;
   });
   
@@ -278,7 +305,7 @@ Be VERY accurate and use real-time data from web search when available. Use real
       for (const metric of missing) {
         const value = calculated[metric];
         if (value !== null && value !== undefined && value !== 'null' && value !== 'N/A' && !isNaN(Number(value))) {
-          missingMetrics[metric as keyof MutualFund] = Number(value);
+          (missingMetrics as any)[metric] = Number(value);
           filledCount++;
         }
       }
@@ -297,7 +324,7 @@ Be VERY accurate and use real-time data from web search when available. Use real
         const regex = new RegExp(`["']?${metric}["']?[":\\s]*([-\\d.]+)`, 'i');
         const match = response.match(regex);
         if (match && !isNaN(parseFloat(match[1]))) {
-          missingMetrics[metric as keyof MutualFund] = parseFloat(match[1]);
+          (missingMetrics as any)[metric] = parseFloat(match[1]);
         }
       }
     }

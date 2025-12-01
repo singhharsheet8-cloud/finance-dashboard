@@ -1,36 +1,61 @@
 // IPO Alerts scraping route
 
 import { NextRequest, NextResponse } from 'next/server';
+import { logger } from '@/lib/utils/logger';
+import { getCachedOrFetch, generateCacheKey } from '@/lib/utils/cache';
+import { fetchWithRetry } from '@/lib/utils/retry';
+import { parseIPOAlertsIPOs } from '@/lib/utils/html-parser';
 
 export async function GET(request: NextRequest) {
   try {
-    const url = 'https://ipoalerts.in/ipo-calendar';
-    
-    const response = await fetch(url, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0',
-        'Accept': 'text/html',
+    // Check cache first
+    const cacheKey = generateCacheKey('ipoalerts:ipos');
+    const ipos = await getCachedOrFetch(
+      cacheKey,
+      async () => {
+        // IPO Alerts pages - try multiple URLs
+        const urls = [
+          'https://ipoalerts.in/ipo-calendar',
+          'https://ipoalerts.in/upcoming-ipos',
+          'https://ipoalerts.in/',
+        ];
+        
+        for (const url of urls) {
+          try {
+            const response = await fetchWithRetry(url, {
+              headers: {
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+                'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+                'Accept-Language': 'en-US,en;q=0.5',
+                'Referer': 'https://ipoalerts.in/',
+              },
+              retry: { maxRetries: 2, initialDelay: 1000 },
+              signal: AbortSignal.timeout(15000),
+            });
+            
+            if (response.ok) {
+              const html = await response.text();
+              const parsed = parseIPOAlertsIPOs(html);
+              if (parsed && parsed.length > 0) {
+                return parsed;
+              }
+            }
+          } catch (error) {
+            logger.debug(`Failed to fetch from ${url}`, error as Error);
+            continue;
+          }
+        }
+        
+        return [];
       },
-      next: { revalidate: 3600 },
-    });
-    
-    if (!response.ok) {
-      throw new Error(`IPO Alerts returned ${response.status}`);
-    }
-    
-    const html = await response.text();
-    
-    // Parse IPO Alerts HTML
-    const ipos: any[] = [];
-    
-    // Extract IPO data from HTML
-    // Adjust parsing logic based on actual structure
+      3600000 // Cache for 1 hour
+    );
     
     return NextResponse.json(ipos);
   } catch (error) {
-    console.error('IPO Alerts API error:', error);
+    logger.error('IPO Alerts API error', error as Error);
     return NextResponse.json(
-      { error: 'Failed to fetch from IPO Alerts' },
+      { error: 'Failed to fetch from IPO Alerts', message: error instanceof Error ? error.message : 'Unknown error' },
       { status: 500 }
     );
   }

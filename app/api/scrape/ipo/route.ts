@@ -42,9 +42,10 @@ export async function GET(request: NextRequest) {
         
         for (const url of urlPatterns) {
           try {
-            const html = await fetchWithRetry(url, {
+            const response = await fetchWithRetry(url, {
               retry: { maxRetries: 2, initialDelay: 1000 },
             });
+            const html = await response.text();
             const parsed = parseMoneycontrolIPOs(html);
             if (parsed && parsed.length > 0) {
               return parsed;

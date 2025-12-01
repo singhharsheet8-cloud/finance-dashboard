@@ -172,3 +172,4 @@ curl "http://localhost:3000/api/mf/detailed?schemeCode=<SCHEME_CODE>"
 3. **Enhance GPT prompts** for more accurate calculations
 4. **Add more extraction methods** for edge cases
 
+

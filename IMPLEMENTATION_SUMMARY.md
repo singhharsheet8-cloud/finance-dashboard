@@ -238,3 +238,4 @@ import AIInsightCard from '@/components/insights/AIInsightCard';
 - **Accessibility**: Keyboard navigable
 - **Responsive**: Works on all screen sizes
 
+

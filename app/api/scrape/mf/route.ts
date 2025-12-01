@@ -53,10 +53,11 @@ export async function GET(request: NextRequest) {
       cacheKey,
       async () => {
         const url = `https://www.moneycontrol.com/mutual-funds/nav/${schemeCode}`;
-        const html = await fetchWithRetry(url, {
+        const response = await fetchWithRetry(url, {
           retry: { maxRetries: 2, initialDelay: 1000 },
         });
-        return parseMoneycontrolMF(html);
+        const html = await response.text();
+        return parseMoneycontrolMF(html, schemeCode);
       },
       3600000
     );

@@ -107,6 +107,7 @@ export interface MutualFund {
   exitLoad?: number;
   exitLoadDescription?: string; // Full exit load description
   fundManager?: string;
+  launchDate?: string; // Launch date of the fund
   aum?: number; // AUM (₹ Cr)
   shareOfCategoryAUM?: number; // % Share of Category AUM
   turnoverRatio?: number; // Turnover Ratio (%)
@@ -114,12 +115,6 @@ export interface MutualFund {
   isin?: string; // ISIN code
   minimumSIPAmount?: number; // Minimum SIP investment amount
   minimumInvestmentAmount?: number; // Minimum one-time investment amount
-  
-  // Additional Returns (if available)
-  returns1M?: number;
-  returns3M?: number;
-  returns6M?: number;
-  returns1Y?: number;
   
   // Sector Allocations
   topSectors?: Array<{
